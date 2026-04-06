@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>ML Arena — Model Comparator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --bg:      #050810;
+  --surf:    #090d18;
+  --card:    #0d1220;
+  --card2:   #111827;
+  --border:  #1a2540;
+  --border2: #243050;
+  --blue:    #2563eb;
+  --blue2:   #3b82f6;
+  --amber:   #f59e0b;
+  --green:   #10b981;
+  --red:     #ef4444;
+  --purple:  #8b5cf6;
+  --cyan:    #06b6d4;
+  --text:    #e2e8f0;
+  --muted:   #4b5880;
+  --muted2:  #6b7eb0;
+  --glow:    rgba(37,99,235,0.18);
+  --font-head: 'Syne', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --sidebar: 230px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:14px;overflow:hidden}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar{width:4px;height:4px}
+::-webkit-scrollbar-track{background:var(--surf)}
+::-webkit-scrollbar-thumb{background:var(--border2);border-radius:2px}
+
+/* ── Layout ── */
+#app{display:flex;height:100vh;overflow:hidden}
+
+/* ── Sidebar ── */
+#sidebar{
+  width:var(--sidebar);flex-shrink:0;
+  background:var(--surf);
+  border-right:1px solid var(--border);
+  display:flex;flex-direction:column;
+  padding:0;overflow:hidden;
+  position:relative;z-index:10;
+}
+.sidebar-logo{
+  padding:24px 20px 20px;
+  border-bottom:1px solid var(--border);
+  display:flex;align-items:center;gap:10px;
+}
+.sidebar-logo .icon{
+  width:34px;height:34px;border-radius:8px;
+  background:linear-gradient(135deg,var(--blue),var(--purple));
+  display:flex;align-items:center;justify-content:center;
+  font-size:16px;flex-shrink:0;
+}
+.sidebar-logo .brand{font-family:var(--font-head);font-size:1.1rem;font-weight:800;letter-spacing:-0.02em}
+.sidebar-logo .brand span{color:var(--blue2)}
+
+.nav-section{padding:16px 0;border-bottom:1px solid var(--border)}
+.nav-label{font-size:10px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.12em;padding:0 20px 8px}
+.nav-item{
+  display:flex;align-items:center;gap:10px;
+  padding:9px 20px;cursor:pointer;
+  font-size:13px;font-weight:500;color:var(--muted2);
+  transition:all .15s;position:relative;
+  border-left:3px solid transparent;
+}
+.nav-item:hover{color:var(--text);background:rgba(37,99,235,.06);border-left-color:var(--border2)}
+.nav-item.active{color:var(--text);background:rgba(37,99,235,.1);border-left-color:var(--blue2)}
+.nav-item .nav-icon{font-size:15px;width:20px;text-align:center}
+.nav-item .nav-check{
+  margin-left:auto;width:16px;height:16px;border-radius:50%;
+  background:var(--green);display:flex;align-items:center;justify-content:center;
+  font-size:9px;opacity:0;transition:opacity .2s;
+}
+.nav-item.done .nav-check{opacity:1}
+
+.sidebar-status{padding:16px 20px;border-bottom:1px solid var(--border)}
+.status-row{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:11px;color:var(--muted)}
+.status-dot{width:6px;height:6px;border-radius:50%;background:var(--border2);flex-shrink:0}
+.status-dot.active{background:var(--green);box-shadow:0 0 6px var(--green)}
+
+.sidebar-bottom{
+  margin-top:auto;padding:16px 20px;
+  border-top:1px solid var(--border);
+  font-size:10px;color:var(--muted);
+  font-family:var(--font-mono);
+}
+
+/* ── Main Content ── */
+#main{flex:1;overflow-y:auto;overflow-x:hidden;display:flex;flex-direction:column}
+
+/* ── Page ── */
+.page{display:none;flex:1;padding:32px 40px;animation:fadeIn .2s ease}
+.page.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+
+/* ── Page Header ── */
+.page-header{margin-bottom:32px}
+.page-header h1{font-family:var(--font-head);font-size:1.8rem;font-weight:800;letter-spacing:-.03em;margin-bottom:6px}
+.page-header p{color:var(--muted2);font-size:13.5px}
+.page-header .accent{color:var(--blue2)}
+
+/* ── Section ── */
+.section{margin-bottom:28px}
+.section-title{
+  font-family:var(--font-head);font-size:11px;font-weight:700;
+  text-transform:uppercase;letter-spacing:.12em;color:var(--muted);
+  margin-bottom:12px;
+}
+
+/* ── Cards ── */
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:20px}
+.card2{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:16px}
+
+/* ── Buttons ── */
+.btn{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:9px 20px;border-radius:8px;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:13px;font-weight:500;
+  transition:all .15s;text-decoration:none;
+}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue2);transform:translateY(-1px);box-shadow:0 6px 20px rgba(37,99,235,.35)}
+.btn-primary:disabled{opacity:.4;cursor:not-allowed;transform:none;box-shadow:none}
+.btn-outline{background:transparent;color:var(--muted2);border:1px solid var(--border)}
+.btn-outline:hover{border-color:var(--border2);color:var(--text)}
+.btn-ghost{background:transparent;color:var(--muted2)}
+.btn-ghost:hover{color:var(--text);background:rgba(255,255,255,.04)}
+.btn-lg{padding:12px 28px;font-size:14px;font-weight:600;border-radius:10px}
+.btn-full{width:100%;justify-content:center}
+
+/* ── Tags ── */
+.tag{
+  display:inline-block;padding:3px 8px;border-radius:4px;
+  font-size:10px;font-weight:600;font-family:var(--font-mono);
+  border:1px solid;
+}
+.tag-blue{background:rgba(37,99,235,.12);color:var(--blue2);border-color:rgba(37,99,235,.25)}
+.tag-green{background:rgba(16,185,129,.12);color:var(--green);border-color:rgba(16,185,129,.25)}
+.tag-amber{background:rgba(245,158,11,.12);color:var(--amber);border-color:rgba(245,158,11,.25)}
+.tag-purple{background:rgba(139,92,246,.12);color:var(--purple);border-color:rgba(139,92,246,.25)}
+.tag-gray{background:rgba(75,88,128,.12);color:var(--muted2);border-color:rgba(75,88,128,.25)}
+
+/* ── Input ── */
+.form-group{margin-bottom:14px}
+.form-label{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:6px}
+.form-input{
+  width:100%;background:var(--card);border:1px solid var(--border);
+  color:var(--text);border-radius:8px;padding:8px 12px;
+  font-family:var(--font-body);font-size:13px;
+  transition:border-color .15s;outline:none;
+}
+.form-input:focus{border-color:var(--blue2);box-shadow:0 0 0 3px rgba(37,99,235,.12)}
+.form-input:hover{border-color:var(--border2)}
+select.form-input option{background:var(--card)}
+input[type=range]{
+  -webkit-appearance:none;width:100%;height:4px;
+  background:var(--border);border-radius:2px;outline:none;cursor:pointer;
+}
+input[type=range]::-webkit-slider-thumb{
+  -webkit-appearance:none;width:16px;height:16px;border-radius:50%;
+  background:var(--blue);cursor:pointer;border:2px solid var(--bg);
+}
+
+/* ── Toggle ── */
+.toggle-wrap{display:flex;align-items:center;gap:10px;cursor:pointer}
+.toggle{
+  width:36px;height:20px;border-radius:10px;background:var(--border);
+  position:relative;transition:background .2s;cursor:pointer;
+}
+.toggle::after{
+  content:'';position:absolute;top:3px;left:3px;
+  width:14px;height:14px;border-radius:50%;background:#fff;
+  transition:transform .2s;
+}
+.toggle.on{background:var(--blue)}
+.toggle.on::after{transform:translateX(16px)}
+
+/* ── Metric number ── */
+.metric-val{
+  font-family:var(--font-mono);font-size:1.6rem;font-weight:600;
+  background:linear-gradient(135deg,var(--blue2),var(--cyan));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.metric-label{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+
+/* ── Table ── */
+.data-table{width:100%;border-collapse:collapse;font-size:12px}
+.data-table th{
+  padding:9px 12px;text-align:left;
+  font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;
+  color:var(--muted);border-bottom:1px solid var(--border);
+  font-family:var(--font-mono);
+}
+.data-table td{padding:8px 12px;border-bottom:1px solid rgba(26,37,64,.5);color:var(--muted2);font-family:var(--font-mono)}
+.data-table tr:hover td{background:rgba(37,99,235,.04);color:var(--text)}
+.data-table .best{color:var(--amber);font-weight:600}
+
+/* ── Progress ── */
+.progress-bar{height:3px;background:var(--border);border-radius:2px;overflow:hidden;margin:4px 0}
+.progress-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:2px;transition:width .4s ease}
+
+/* ── Alert ── */
+.alert{padding:12px 16px;border-radius:8px;font-size:13px;margin-bottom:16px;display:flex;align-items:center;gap:8px}
+.alert-error{background:rgba(239,68,68,.1);border:1px solid rgba(239,68,68,.25);color:#fca5a5}
+.alert-success{background:rgba(16,185,129,.1);border:1px solid rgba(16,185,129,.25);color:#6ee7b7}
+.alert-info{background:rgba(37,99,235,.1);border:1px solid rgba(37,99,235,.25);color:#93c5fd}
+
+/* ── Grid helpers ── */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid-3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
+.grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.flex{display:flex}
+.flex-col{flex-direction:column}
+.items-center{align-items:center}
+.justify-between{justify-content:space-between}
+.gap-8{gap:8px}
+.gap-12{gap:12px}
+.gap-16{gap:16px}
+.mt-8{margin-top:8px}
+.mt-12{margin-top:12px}
+.mt-16{margin-top:16px}
+.mt-24{margin-top:24px}
+.mb-8{margin-bottom:8px}
+.mb-16{margin-bottom:16px}
+
+/* ── Divider ── */
+hr.divider{border:none;border-top:1px solid var(--border);margin:20px 0}
+
+/* ── Tabs ── */
+.tab-bar{display:flex;gap:4px;border-bottom:1px solid var(--border);margin-bottom:20px}
+.tab{
+  padding:8px 16px;cursor:pointer;font-size:12px;font-weight:600;
+  color:var(--muted);border-bottom:2px solid transparent;
+  transition:all .15s;margin-bottom:-1px;
+}
+.tab:hover{color:var(--text)}
+.tab.active{color:var(--blue2);border-bottom-color:var(--blue2)}
+.tab-panel{display:none}
+.tab-panel.active{display:block}
+
+/* ─────────────────────────────────
+   HOME PAGE
+───────────────────────────────── */
+.hero{
+  min-height:calc(100vh - 64px);
+  display:flex;flex-direction:column;justify-content:center;
+  padding:40px;position:relative;overflow:hidden;
+}
+.hero::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse 60% 50% at 70% 40%,rgba(37,99,235,.07),transparent),
+             radial-gradient(ellipse 40% 60% at 20% 80%,rgba(139,92,246,.05),transparent);
+  pointer-events:none;
+}
+.hero-eyebrow{
+  font-family:var(--font-mono);font-size:11px;font-weight:600;
+  color:var(--blue2);text-transform:uppercase;letter-spacing:.15em;
+  margin-bottom:16px;display:flex;align-items:center;gap:8px;
+}
+.hero-eyebrow::before{content:'';width:24px;height:1px;background:var(--blue2)}
+.hero h1{
+  font-family:var(--font-head);font-size:3.4rem;font-weight:800;
+  line-height:1.05;letter-spacing:-.04em;margin-bottom:20px;
+  max-width:700px;
+}
+.hero h1 .grad{
+  background:linear-gradient(135deg,var(--blue2) 0%,var(--cyan) 50%,var(--purple) 100%);
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+}
+.hero p{color:var(--muted2);font-size:15px;line-height:1.6;max-width:480px;margin-bottom:32px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+
+.feature-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;max-width:860px}
+.feat-card{
+  background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:20px;transition:all .2s;
+}
+.feat-card:hover{border-color:var(--border2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.feat-icon{font-size:1.6rem;margin-bottom:12px}
+.feat-card h3{font-family:var(--font-head);font-size:.95rem;font-weight:700;margin-bottom:6px}
+.feat-card p{font-size:12px;color:var(--muted);line-height:1.5}
+
+/* ─────────────────────────────────
+   DATASET PAGE
+───────────────────────────────── */
+.ds-tabs{display:flex;gap:8px;margin-bottom:20px}
+.ds-tab{
+  padding:8px 20px;border-radius:8px;cursor:pointer;
+  font-size:12px;font-weight:600;
+  border:1px solid var(--border);color:var(--muted2);
+  transition:all .15s;
+}
+.ds-tab:hover{border-color:var(--border2);color:var(--text)}
+.ds-tab.active{background:rgba(37,99,235,.12);border-color:var(--blue2);color:var(--blue2)}
+.ds-content{display:none}
+.ds-content.active{display:block}
+
+.sample-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.sample-card{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:16px;cursor:pointer;transition:all .15s;
+}
+.sample-card:hover{border-color:var(--border2);transform:translateY(-1px);box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.sample-card.selected{border-color:var(--blue2);background:rgba(37,99,235,.06);box-shadow:0 0 0 1px var(--blue2)}
+.sample-card h4{font-family:var(--font-head);font-size:.88rem;font-weight:700;margin-bottom:4px}
+.sample-card p{font-size:11px;color:var(--muted);line-height:1.4;margin-bottom:10px}
+.sample-stats{display:flex;gap:8px;flex-wrap:wrap}
+.sample-stat{font-family:var(--font-mono);font-size:10px;color:var(--muted2)}
+.sample-tasks{display:flex;gap:4px;flex-wrap:wrap;margin-top:8px}
+
+.upload-zone{
+  border:2px dashed var(--border);border-radius:12px;
+  padding:48px;text-align:center;cursor:pointer;
+  transition:all .2s;
+}
+.upload-zone:hover,.upload-zone.drag{border-color:var(--blue2);background:rgba(37,99,235,.04)}
+.upload-zone p{color:var(--muted);font-size:13px;margin-top:8px}
+.upload-zone .upload-icon{font-size:2.5rem;margin-bottom:8px}
+
+.preview-wrap{margin-top:20px;overflow:hidden;border-radius:10px;border:1px solid var(--border)}
+.preview-header{
+  background:var(--card2);padding:10px 16px;
+  font-family:var(--font-mono);font-size:11px;color:var(--muted);
+  border-bottom:1px solid var(--border);display:flex;justify-content:space-between;
+}
+.preview-scroll{overflow-x:auto;max-height:240px;overflow-y:auto}
+
+/* ─────────────────────────────────
+   MODELS PAGE
+───────────────────────────────── */
+.task-selector{display:flex;gap:10px;margin-bottom:24px}
+.task-btn{
+  flex:1;padding:14px 20px;border-radius:10px;cursor:pointer;
+  border:1px solid var(--border);background:var(--card);
+  text-align:center;transition:all .15s;
+}
+.task-btn:hover{border-color:var(--border2)}
+.task-btn.selected{border-color:var(--blue2);background:rgba(37,99,235,.08);box-shadow:0 0 0 1px var(--blue2)}
+.task-btn .task-icon{font-size:1.5rem;margin-bottom:6px}
+.task-btn h4{font-family:var(--font-head);font-size:.85rem;font-weight:700;margin-bottom:2px}
+.task-btn p{font-size:10px;color:var(--muted)}
+
+.model-count{
+  font-family:var(--font-mono);font-size:11px;color:var(--muted);
+  margin-bottom:12px;
+}
+.model-count span{color:var(--blue2);font-weight:600}
+
+.models-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:24px}
+.model-card{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:14px;cursor:pointer;transition:all .15s;position:relative;
+  user-select:none;
+}
+.model-card:hover{border-color:var(--border2);transform:translateY(-1px)}
+.model-card.selected{
+  border-color:var(--blue2);background:rgba(37,99,235,.07);
+  box-shadow:0 0 0 1px var(--blue2),0 4px 16px rgba(37,99,235,.15);
+}
+.model-check{
+  position:absolute;top:10px;right:10px;
+  width:18px;height:18px;border-radius:50%;
+  background:var(--border);display:flex;align-items:center;justify-content:center;
+  font-size:9px;transition:all .15s;
+}
+.model-card.selected .model-check{background:var(--blue2);color:#fff}
+.model-icon{font-size:1.3rem;margin-bottom:8px}
+.model-name{font-family:var(--font-head);font-size:.82rem;font-weight:700;margin-bottom:4px}
+.model-desc{font-size:10px;color:var(--muted);line-height:1.4;margin-bottom:8px}
+.model-tags{display:flex;gap:4px;flex-wrap:wrap}
+
+.config-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.range-val{font-family:var(--font-mono);color:var(--blue2);font-size:13px;font-weight:600}
+
+.train-cta{
+  background:linear-gradient(135deg,rgba(37,99,235,.15),rgba(139,92,246,.1));
+  border:1px solid rgba(37,99,235,.25);border-radius:12px;
+  padding:20px;margin-top:8px;
+}
+
+/* ─────────────────────────────────
+   TRAINING MODAL / OVERLAY
+───────────────────────────────── */
+#train-overlay{
+  display:none;position:fixed;inset:0;z-index:100;
+  background:rgba(5,8,16,.85);backdrop-filter:blur(4px);
+  align-items:center;justify-content:center;
+}
+#train-overlay.show{display:flex}
+.train-modal{
+  background:var(--card);border:1px solid var(--border);
+  border-radius:16px;padding:36px;width:440px;text-align:center;
+}
+.train-modal h3{font-family:var(--font-head);font-size:1.2rem;font-weight:700;margin-bottom:6px}
+.train-modal p{color:var(--muted);font-size:12px;margin-bottom:24px}
+.train-steps{text-align:left;margin-bottom:20px}
+.train-step{
+  display:flex;align-items:center;gap:10px;
+  padding:8px 0;font-size:12px;color:var(--muted);
+  border-bottom:1px solid rgba(26,37,64,.5);
+}
+.train-step:last-child{border:none}
+.step-dot{
+  width:20px;height:20px;border-radius:50%;flex-shrink:0;
+  background:var(--border);display:flex;align-items:center;justify-content:center;
+  font-size:9px;font-weight:700;transition:all .3s;
+}
+.step-dot.done{background:var(--green);color:#fff}
+.step-dot.active{background:var(--blue);color:#fff;box-shadow:0 0 12px rgba(37,99,235,.5)}
+.overall-bar{height:6px;background:var(--border);border-radius:3px;overflow:hidden}
+.overall-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));width:0%;transition:width .4s}
+
+/* ─────────────────────────────────
+   RESULTS PAGE
+───────────────────────────────── */
+.winner-banner{
+  background:linear-gradient(135deg,rgba(245,158,11,.12),rgba(245,158,11,.05));
+  border:1px solid rgba(245,158,11,.3);border-radius:12px;
+  padding:20px 24px;margin-bottom:24px;
+  display:flex;align-items:center;gap:16px;
+}
+.winner-trophy{font-size:2rem}
+.winner-title{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--amber);margin-bottom:4px;font-weight:600}
+.winner-name{font-family:var(--font-head);font-size:1.4rem;font-weight:800}
+.winner-score{margin-left:auto;text-align:right}
+.winner-score .score-val{font-family:var(--font-mono);font-size:1.6rem;font-weight:700;color:var(--amber)}
+.winner-score .score-label{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+
+.metrics-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;margin-bottom:24px}
+.metric-card{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:16px;text-align:center;
+}
+.metric-card .metric-val{font-size:1.3rem}
+
+.chart-container{position:relative;height:260px;width:100%}
+.chart-container-sm{position:relative;height:180px;width:100%}
+
+.cm-wrap{display:grid;gap:10px}
+.cm-grid{display:inline-grid;gap:3px;margin:0 auto}
+.cm-cell{
+  width:48px;height:48px;border-radius:4px;
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-mono);font-size:13px;font-weight:600;
+}
+.cm-title{font-family:var(--font-head);font-size:.8rem;font-weight:700;margin-bottom:8px;text-align:center}
+.cm-label{font-size:9px;color:var(--muted);text-align:center;padding:4px}
+
+.fi-row{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.fi-label{font-family:var(--font-mono);font-size:11px;color:var(--muted2);width:160px;flex-shrink:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fi-bar{flex:1;height:8px;background:var(--border);border-radius:4px;overflow:hidden}
+.fi-fill{height:100%;border-radius:4px;background:linear-gradient(90deg,var(--blue),var(--cyan));transition:width .8s ease}
+.fi-val{font-family:var(--font-mono);font-size:10px;color:var(--muted);width:40px;text-align:right}
+
+/* ─────────────────────────────────
+   PREDICT PAGE
+───────────────────────────────── */
+.pred-form-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px;margin-bottom:20px}
+
+.pred-results{margin-top:24px}
+.pred-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px;margin-bottom:20px}
+.pred-card{
+  background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:16px;text-align:center;transition:all .2s;
+}
+.pred-card.winner{border-color:var(--amber);box-shadow:0 0 16px rgba(245,158,11,.15)}
+.pred-model{font-size:11px;color:var(--muted);margin-bottom:6px;font-family:var(--font-mono)}
+.pred-val{font-family:var(--font-head);font-size:1.3rem;font-weight:800;margin-bottom:4px}
+.pred-conf{font-size:10px;color:var(--muted)}
+
+.prob-row{margin-bottom:8px}
+.prob-class{font-family:var(--font-mono);font-size:11px;color:var(--muted2);margin-bottom:3px;display:flex;justify-content:space-between}
+.prob-bar{height:6px;background:var(--border);border-radius:3px;overflow:hidden}
+.prob-fill{height:100%;border-radius:3px;transition:width .6s ease}
+
+/* ── Spinner ── */
+.spinner{
+  width:20px;height:20px;border:2px solid var(--border);
+  border-top-color:var(--blue2);border-radius:50%;
+  animation:spin .7s linear infinite;display:inline-block;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* ── Empty state ── */
+.empty-state{
+  text-align:center;padding:60px 20px;
+  border:2px dashed var(--border);border-radius:12px;
+}
+.empty-state .empty-icon{font-size:2.5rem;margin-bottom:12px}
+.empty-state h3{font-family:var(--font-head);font-size:1rem;font-weight:700;margin-bottom:8px}
+.empty-state p{font-size:12px;color:var(--muted);max-width:320px;margin:0 auto}
+
+/* ── Responsive ── */
+@media(max-width:1100px){.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:800px){
+  #sidebar{width:56px}
+  .sidebar-logo .brand,.nav-item span.nav-text,.nav-item .nav-check,.sidebar-status,.sidebar-bottom{display:none}
+  .nav-item{padding:12px;justify-content:center}
+  .nav-item .nav-icon{width:auto}
+  .page{padding:20px}
+  .hero h1{font-size:2rem}
+  .feature-cards,.grid-2,.grid-3,.config-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="app">
+
+<!-- ══════════════════ SIDEBAR ══════════════════ -->
+<nav id="sidebar">
+  <div class="sidebar-logo">
+    <div class="icon">⚡</div>
+    <div class="brand">ML<span>Arena</span></div>
+  </div>
+
+  <div class="nav-section">
+    <div class="nav-label">Navigation</div>
+    <div class="nav-item active" data-page="home">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-text">Home</span>
+    </div>
+    <div class="nav-item" data-page="dataset">
+      <span class="nav-icon">📦</span>
+      <span class="nav-text">Dataset</span>
+      <div class="nav-check">✓</div>
+    </div>
+    <div class="nav-item" data-page="models">
+      <span class="nav-icon">🤖</span>
+      <span class="nav-text">Models</span>
+      <div class="nav-check">✓</div>
+    </div>
+    <div class="nav-item" data-page="results">
+      <span class="nav-icon">📊</span>
+      <span class="nav-text">Results</span>
+      <div class="nav-check">✓</div>
+    </div>
+    <div class="nav-item" data-page="predict">
+      <span class="nav-icon">🎯</span>
+      <span class="nav-text">Predict</span>
+      <div class="nav-check">✓</div>
+    </div>
+  </div>
+
+  <div class="sidebar-status">
+    <div class="status-row">
+      <div class="status-dot" id="dot-dataset"></div>
+      <span id="status-dataset">No dataset loaded</span>
+    </div>
+    <div class="status-row">
+      <div class="status-dot" id="dot-models"></div>
+      <span id="status-models">No models trained</span>
+    </div>
+  </div>
+
+  <div class="sidebar-bottom">v1.0 · ML Arena</div>
+</nav>
+
+<!-- ══════════════════ MAIN ══════════════════ -->
+<div id="main">
+
+<!-- ══ PAGE: HOME ══ -->
+<div class="page active" id="page-home">
+  <div class="hero">
+    <div class="hero-eyebrow">Machine Learning Comparison Platform</div>
+    <h1>Compare models.<br><span class="grad">Find the winner.</span></h1>
+    <p>Upload your dataset, pick any combination of ML models, and see side-by-side training results — metrics, charts, and live predictions all in one place.</p>
+    <div class="hero-btns">
+      <button class="btn btn-primary btn-lg" onclick="navigate('dataset')">Get Started →</button>
+      <button class="btn btn-outline btn-lg" onclick="navigate('dataset');switchDsTab('upload')">Upload CSV</button>
+    </div>
+    <div class="feature-cards">
+      <div class="feat-card">
+        <div class="feat-icon">⚡</div>
+        <h3>Parallel Training</h3>
+        <p>Train multiple models simultaneously and compare results the moment they finish.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">📊</div>
+        <h3>Rich Analytics</h3>
+        <p>Accuracy, F1, confusion matrices, feature importance, actual vs predicted — all rendered instantly.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon">🎯</div>
+        <h3>Live Prediction</h3>
+        <p>Enter custom values and get predictions from every trained model simultaneously.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE: DATASET ══ -->
+<div class="page" id="page-dataset">
+  <div class="page-header">
+    <h1>Dataset</h1>
+    <p>Choose a sample dataset or upload your own CSV file</p>
+  </div>
+
+  <div class="ds-tabs">
+    <div class="ds-tab active" onclick="switchDsTab('sample')">Sample Datasets</div>
+    <div class="ds-tab" onclick="switchDsTab('upload')">Upload CSV</div>
+  </div>
+
+  <!-- Sample -->
+  <div class="ds-content active" id="ds-sample">
+    <div class="sample-grid" id="sample-grid">
+      <!-- filled by JS -->
+    </div>
+    <div class="mt-16" id="sample-target-wrap" style="display:none">
+      <div class="card">
+        <div class="grid-2">
+          <div class="form-group">
+            <label class="form-label">Target Column</label>
+            <select class="form-input" id="sample-target-sel"></select>
+          </div>
+          <div style="display:flex;align-items:flex-end">
+            <button class="btn btn-primary btn-full" id="load-sample-btn" onclick="loadSampleDataset()">Load Dataset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Upload -->
+  <div class="ds-content" id="ds-upload">
+    <div class="upload-zone" id="upload-zone" onclick="document.getElementById('file-input').click()" ondragover="event.preventDefault();this.classList.add('drag')" ondragleave="this.classList.remove('drag')" ondrop="handleDrop(event)">
+      <div class="upload-icon">📂</div>
+      <div style="font-size:14px;font-weight:600">Drop your CSV here</div>
+      <p>or click to browse — any CSV with a header row works</p>
+    </div>
+    <input type="file" id="file-input" accept=".csv" style="display:none" onchange="handleFileSelect(event)"/>
+    <div id="upload-target-wrap" style="display:none;margin-top:16px">
+      <div class="card">
+        <div class="grid-2">
+          <div class="form-group" style="margin:0">
+            <label class="form-label">Target Column (leave blank for clustering)</label>
+            <select class="form-input" id="upload-target-sel"></select>
+          </div>
+          <div style="display:flex;align-items:flex-end">
+            <button class="btn btn-primary btn-full" onclick="confirmUploadTarget()">Confirm →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Preview -->
+  <div id="dataset-preview" style="display:none;margin-top:24px">
+    <hr class="divider"/>
+    <div class="section-title">Dataset Preview</div>
+    <div class="grid-4 mb-16" id="ds-stats-row"></div>
+    <div class="preview-wrap">
+      <div class="preview-header">
+        <span id="preview-label">preview</span>
+        <span>scroll horizontally to see all columns →</span>
+      </div>
+      <div class="preview-scroll">
+        <table class="data-table" id="preview-table"></table>
+      </div>
+    </div>
+    <div class="mt-16" style="text-align:right">
+      <button class="btn btn-primary" onclick="navigate('models')">Choose Models →</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE: MODELS ══ -->
+<div class="page" id="page-models">
+  <div class="page-header">
+    <h1>Models</h1>
+    <p>Select task type, pick 2 or more models, then configure and train</p>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Task Type</div>
+    <div class="task-selector" id="task-selector">
+      <div class="task-btn selected" data-task="Classification" onclick="selectTask('Classification')">
+        <div class="task-icon">🔵</div>
+        <h4>Classification</h4>
+        <p>Predict a category</p>
+      </div>
+      <div class="task-btn" data-task="Regression" onclick="selectTask('Regression')">
+        <div class="task-icon">📈</div>
+        <h4>Regression</h4>
+        <p>Predict a number</p>
+      </div>
+      <div class="task-btn" data-task="Clustering" onclick="selectTask('Clustering')">
+        <div class="task-icon">🔵</div>
+        <h4>Clustering</h4>
+        <p>Group unlabeled data</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Select Models</div>
+    <div class="model-count">Selected: <span id="sel-count">0</span> / <span id="total-count">0</span> · minimum 2 required</div>
+    <div class="models-grid" id="models-grid"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-title">Configuration</div>
+    <div class="card">
+      <div class="config-grid">
+        <div id="target-col-wrap" class="form-group" style="margin:0">
+          <label class="form-label">Target Column</label>
+          <select class="form-input" id="target-col-sel"></select>
+        </div>
+        <div class="form-group" style="margin:0">
+          <label class="form-label">Test Split: <span class="range-val" id="split-val">20%</span></label>
+          <input type="range" min="10" max="40" value="20" id="split-range"
+            oninput="document.getElementById('split-val').textContent=this.value+'%'"/>
+        </div>
+        <div id="clusters-wrap" class="form-group" style="margin:0;display:none">
+          <label class="form-label">Number of Clusters: <span class="range-val" id="cluster-val">3</span></label>
+          <input type="range" min="2" max="10" value="3" id="cluster-range"
+            oninput="document.getElementById('cluster-val').textContent=this.value"/>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px">
+          <label class="form-label" style="margin:0">5-Fold Cross Validation</label>
+          <div class="toggle" id="cv-toggle" onclick="this.classList.toggle('on')"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="train-cta">
+    <div class="flex items-center justify-between">
+      <div>
+        <div style="font-family:var(--font-head);font-size:.95rem;font-weight:700;margin-bottom:4px">Ready to Train?</div>
+        <div style="font-size:12px;color:var(--muted)">Select at least 2 models and click Train</div>
+      </div>
+      <button class="btn btn-primary btn-lg" id="train-btn" onclick="startTraining()">⚡ Train Models</button>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE: RESULTS ══ -->
+<div class="page" id="page-results">
+  <div class="page-header">
+    <h1>Results</h1>
+    <p>Side-by-side comparison of all trained models</p>
+  </div>
+  <div id="results-body">
+    <div class="empty-state">
+      <div class="empty-icon">📊</div>
+      <h3>No Results Yet</h3>
+      <p>Train some models first to see the comparison dashboard here.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ══ PAGE: PREDICT ══ -->
+<div class="page" id="page-predict">
+  <div class="page-header">
+    <h1>Live Prediction</h1>
+    <p>Enter feature values — all trained models predict simultaneously</p>
+  </div>
+  <div id="predict-body">
+    <div class="empty-state">
+      <div class="empty-icon">🎯</div>
+      <h3>Train Models First</h3>
+      <p>Go to the Models page, select models, and train them before making predictions.</p>
+    </div>
+  </div>
+</div>
+
+</div><!-- /#main -->
+</div><!-- /#app -->
+
+<!-- ══════════════════ TRAINING OVERLAY ══════════════════ -->
+<div id="train-overlay">
+  <div class="train-modal">
+    <div style="font-size:2rem;margin-bottom:12px">⚙️</div>
+    <h3>Training Models</h3>
+    <p>Please wait while your models are being trained...</p>
+    <div class="train-steps" id="train-steps"></div>
+    <div class="overall-bar"><div class="overall-fill" id="overall-fill"></div></div>
+    <div style="margin-top:8px;font-size:11px;color:var(--muted);font-family:var(--font-mono)" id="train-status">Initializing...</div>
+  </div>
+</div>
+<script>
+// ═══════════════════════════════════════════
+//  STATE
+// ═══════════════════════════════════════════
+const S = {
+  sessionId: null,
+  colInfo: null,
+  columns: [],
+  targetCol: null,
+  taskType: 'Classification',
+  selectedModels: [],
+  results: null,
+  bestModel: null,
+  selectedSample: null,
+};
+
+const COLORS = ['#2563eb','#8b5cf6','#06b6d4','#10b981','#f59e0b','#ef4444','#ec4899','#14b8a6'];
+
+// ═══════════════════════════════════════════
+//  NAVIGATION
+// ═══════════════════════════════════════════
+function navigate(page) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.getElementById('page-'+page).classList.add('active');
+  document.querySelectorAll('.nav-item').forEach(n => {
+    n.classList.toggle('active', n.dataset.page === page);
+  });
+}
+document.querySelectorAll('.nav-item[data-page]').forEach(el => {
+  el.addEventListener('click', () => navigate(el.dataset.page));
+});
+
+// ═══════════════════════════════════════════
+//  DATASET PAGE
+// ═══════════════════════════════════════════
+function switchDsTab(tab) {
+  document.querySelectorAll('.ds-tab').forEach((t,i) => t.classList.toggle('active', (i===0&&tab==='sample')||(i===1&&tab==='upload')));
+  document.getElementById('ds-sample').classList.toggle('active', tab==='sample');
+  document.getElementById('ds-upload').classList.toggle('active', tab==='upload');
+}
+
+async function initSampleGrid() {
+  const res = await fetch('/api/samples');
+  const meta = await res.json();
+  const grid = document.getElementById('sample-grid');
+  grid.innerHTML = '';
+  for (const [key, m] of Object.entries(meta)) {
+    const taskTags = m.tasks.map(t => `<span class="tag tag-blue">${t}</span>`).join('');
+    const div = document.createElement('div');
+    div.className = 'sample-card';
+    div.dataset.key = key;
+    div.innerHTML = `
+      <h4>${m.name}</h4>
+      <p>${m.desc}</p>
+      <div class="sample-stats">
+        <span class="sample-stat">${m.rows.toLocaleString()} rows</span>
+        <span class="sample-stat">·</span>
+        <span class="sample-stat">${m.features} features</span>
+      </div>
+      <div class="sample-tasks mt-8">${taskTags}</div>`;
+    div.addEventListener('click', () => selectSample(key, m));
+    grid.appendChild(div);
+  }
+}
+
+function selectSample(key, meta) {
+  S.selectedSample = key;
+  document.querySelectorAll('.sample-card').forEach(c => c.classList.toggle('selected', c.dataset.key === key));
+  // Show target selector if not clustering-only
+  const wrap = document.getElementById('sample-target-wrap');
+  const sel = document.getElementById('sample-target-sel');
+  // We'll load the dataset to get columns; for now show load button directly
+  wrap.style.display = 'block';
+  sel.innerHTML = '<option value="">— loading columns... —</option>';
+  // Pre-populate based on known dataset
+  const targetGuesses = {
+    customer_churn: ['churn','customer_lifetime_value'],
+    iris: ['target'], wine: ['target'], breast_cancer: ['target'],
+    diabetes: ['target'], california_housing: ['target'], blobs: []
+  };
+  const targets = targetGuesses[key] || [];
+  sel.innerHTML = targets.length ? targets.map(t => `<option>${t}</option>`).join('') : '<option value="">None (Clustering)</option>';
+}
+
+async function loadSampleDataset() {
+  if (!S.selectedSample) return;
+  const btn = document.getElementById('load-sample-btn');
+  btn.disabled = true; btn.textContent = 'Loading...';
+  try {
+    const res = await fetch('/api/sample', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({name: S.selectedSample})});
+    const data = await res.json();
+    S.sessionId = data.session_id;
+    S.colInfo = data.col_info;
+    S.columns = data.columns;
+    const tgt = document.getElementById('sample-target-sel').value;
+    S.targetCol = tgt || null;
+    renderDatasetPreview(data);
+    updateSidebarStatus();
+    populateTargetSelectors();
+  } catch(e) { showAlert('error', 'Failed to load dataset: '+e.message); }
+  finally { btn.disabled = false; btn.textContent = 'Load Dataset'; }
+}
+
+function handleDrop(e) {
+  e.preventDefault();
+  document.getElementById('upload-zone').classList.remove('drag');
+  const file = e.dataTransfer.files[0];
+  if (file) uploadFile(file);
+}
+function handleFileSelect(e) { if (e.target.files[0]) uploadFile(e.target.files[0]); }
+
+async function uploadFile(file) {
+  const zone = document.getElementById('upload-zone');
+  zone.innerHTML = `<div class="spinner"></div><div style="margin-top:12px;font-size:13px">Uploading ${file.name}...</div>`;
+  const fd = new FormData(); fd.append('file', file);
+  try {
+    const res = await fetch('/api/upload', {method:'POST', body: fd});
+    const data = await res.json();
+    if (data.detail) throw new Error(data.detail);
+    S.sessionId = data.session_id;
+    S.colInfo = data.col_info;
+    S.columns = data.columns;
+    // Show target selector
+    const sel = document.getElementById('upload-target-sel');
+    sel.innerHTML = data.columns.map(c => `<option>${c}</option>`).join('');
+    document.getElementById('upload-target-wrap').style.display = 'block';
+    zone.innerHTML = `<div style="font-size:1.5rem">✅</div><div style="font-size:13px;margin-top:6px">${file.name} uploaded (${data.shape[0].toLocaleString()} × ${data.shape[1]})</div>`;
+    window._pendingData = data;
+  } catch(e) {
+    zone.innerHTML = `<div class="upload-icon">📂</div><div>Drop your CSV here</div><p>or click to browse</p>`;
+    showAlert('error', 'Upload failed: '+e.message);
+  }
+}
+function confirmUploadTarget() {
+  const tgt = document.getElementById('upload-target-sel').value;
+  S.targetCol = tgt || null;
+  if (window._pendingData) { renderDatasetPreview(window._pendingData); updateSidebarStatus(); populateTargetSelectors(); }
+}
+
+function renderDatasetPreview(data) {
+  const preview = document.getElementById('dataset-preview');
+  preview.style.display = 'block';
+  // Stats row
+  const numCols = Object.values(data.col_info).filter(c=>c.type==='numeric').length;
+  const catCols = Object.values(data.col_info).filter(c=>c.type==='categorical').length;
+  document.getElementById('ds-stats-row').innerHTML = [
+    ['Rows', data.shape[0].toLocaleString(),'var(--blue2)'],
+    ['Columns', data.shape[1],'var(--cyan)'],
+    ['Numeric', numCols,'var(--green)'],
+    ['Categorical', catCols,'var(--amber)'],
+  ].map(([l,v,c])=>`<div class="metric-card"><div class="metric-label">${l}</div><div class="metric-val" style="background:${c};-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent">${v}</div></div>`).join('');
+  // Preview table
+  const tbl = document.getElementById('preview-table');
+  const cols = data.columns;
+  tbl.innerHTML = `<thead><tr>${cols.map(c=>`<th>${c}</th>`).join('')}</tr></thead><tbody>${data.preview.map(row=>`<tr>${cols.map(c=>`<td>${row[c]??''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  document.getElementById('preview-label').textContent = `showing first ${data.preview.length} of ${data.shape[0].toLocaleString()} rows`;
+}
+
+function populateTargetSelectors() {
+  const sel = document.getElementById('target-col-sel');
+  const opts = S.columns.map(c => `<option${c===S.targetCol?' selected':''}>${c}</option>`).join('');
+  sel.innerHTML = opts;
+}
+
+function updateSidebarStatus() {
+  if (S.sessionId) {
+    document.getElementById('dot-dataset').classList.add('active');
+    document.getElementById('status-dataset').textContent = `${S.columns.length} columns loaded`;
+    document.querySelector('[data-page="dataset"]').classList.add('done');
+  }
+  if (S.results) {
+    document.getElementById('dot-models').classList.add('active');
+    document.getElementById('status-models').textContent = `${S.selectedModels.length} models trained`;
+    document.querySelector('[data-page="models"]').classList.add('done');
+    document.querySelector('[data-page="results"]').classList.add('done');
+    document.querySelector('[data-page="predict"]').classList.add('done');
+  }
+}
+
+// ═══════════════════════════════════════════
+//  MODELS PAGE
+// ═══════════════════════════════════════════
+async function selectTask(task) {
+  S.taskType = task;
+  S.selectedModels = [];
+  document.querySelectorAll('.task-btn').forEach(b => b.classList.toggle('selected', b.dataset.task===task));
+  document.getElementById('clusters-wrap').style.display = task==='Clustering' ? 'block' : 'none';
+  document.getElementById('target-col-wrap').style.display = task==='Clustering' ? 'none' : 'block';
+  await loadModelCards(task);
+}
+
+async function loadModelCards(task) {
+  const res = await fetch(`/api/models/${task}`);
+  const models = await res.json();
+  const grid = document.getElementById('models-grid');
+  grid.innerHTML = '';
+  document.getElementById('total-count').textContent = models.length;
+  document.getElementById('sel-count').textContent = 0;
+  for (const m of models) {
+    const tags = m.tags.map(t=>`<span class="tag tag-gray">${t}</span>`).join('');
+    const div = document.createElement('div');
+    div.className = 'model-card';
+    div.dataset.name = m.name;
+    div.innerHTML = `
+      <div class="model-check">✓</div>
+      <div class="model-icon">${m.icon}</div>
+      <div class="model-name">${m.name}</div>
+      <div class="model-desc">${m.desc}</div>
+      <div class="model-tags">${tags}</div>`;
+    div.addEventListener('click', () => toggleModel(div, m.name));
+    grid.appendChild(div);
+  }
+}
+
+function toggleModel(card, name) {
+  const isSelected = card.classList.toggle('selected');
+  if (isSelected) { S.selectedModels.push(name); }
+  else { S.selectedModels = S.selectedModels.filter(n=>n!==name); }
+  document.getElementById('sel-count').textContent = S.selectedModels.length;
+}
+
+async function startTraining() {
+  if (S.selectedModels.length < 2) {
+    showAlert('error', 'Please select at least 2 models to compare.'); return;
+  }
+  if (!S.sessionId) {
+    showAlert('error', 'Please load a dataset first.'); return;
+  }
+  const task = S.taskType;
+  const targetCol = task !== 'Clustering' ? document.getElementById('target-col-sel').value : null;
+  const testSize = parseInt(document.getElementById('split-range').value) / 100;
+  const crossVal = document.getElementById('cv-toggle').classList.contains('on');
+  const nClusters = parseInt(document.getElementById('cluster-range').value);
+
+  // Show overlay
+  showTrainOverlay(S.selectedModels);
+
+  try {
+    const res = await fetch('/api/train', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({
+        session_id: S.sessionId, task_type: task,
+        models: S.selectedModels, target_col: targetCol,
+        test_size: testSize, cross_val: crossVal, n_clusters: nClusters
+      })
+    });
+    const data = await res.json();
+    if (data.detail) throw new Error(data.detail);
+    S.results = data.results;
+    S.bestModel = data.best_model;
+    hideTrainOverlay();
+    updateSidebarStatus();
+    renderResults(data);
+    renderPredictForm();
+    navigate('results');
+  } catch(e) {
+    hideTrainOverlay();
+    showAlert('error', 'Training failed: '+e.message);
+  }
+}
+
+// ═══════════════════════════════════════════
+//  TRAINING OVERLAY
+// ═══════════════════════════════════════════
+function showTrainOverlay(models) {
+  const overlay = document.getElementById('train-overlay');
+  overlay.classList.add('show');
+  const steps = document.getElementById('train-steps');
+  steps.innerHTML = [
+    {id:'s-preprocess', label:'Preprocessing data'},
+    ...models.map(m=>({id:'s-'+m.replace(/\s/g,'_'), label:`Training ${m}`})),
+    {id:'s-metrics', label:'Calculating metrics'}
+  ].map((s,i)=>`
+    <div class="train-step" id="${s.id}">
+      <div class="step-dot" id="${s.id}-dot">${i+1}</div>
+      <span>${s.label}</span>
+    </div>`).join('');
+  // Animate steps
+  let i = 0;
+  const allSteps = [{id:'s-preprocess'},...models.map(m=>({id:'s-'+m.replace(/\s/g,'_')})),{id:'s-metrics'}];
+  const total = allSteps.length;
+  function tick() {
+    if (i >= total) return;
+    const dot = document.getElementById(allSteps[i].id+'-dot');
+    if (i > 0) { const prev = document.getElementById(allSteps[i-1].id+'-dot'); if(prev){prev.classList.remove('active');prev.classList.add('done');prev.textContent='✓';} }
+    if (dot) { dot.classList.add('active'); }
+    document.getElementById('overall-fill').style.width = `${((i+1)/total)*100}%`;
+    document.getElementById('train-status').textContent = i===0?'Preprocessing features...':(i===total-1?'Finalizing metrics...`':'Training model '+(i)+'/'+models.length+'...');
+    i++;
+    if (i < total) setTimeout(tick, 600 + Math.random()*400);
+  }
+  tick();
+}
+
+function hideTrainOverlay() {
+  // Complete all steps
+  document.querySelectorAll('.step-dot').forEach(d=>{d.classList.remove('active');d.classList.add('done');d.textContent='✓';});
+  document.getElementById('overall-fill').style.width='100%';
+  document.getElementById('train-status').textContent='Complete!';
+  setTimeout(()=>document.getElementById('train-overlay').classList.remove('show'), 600);
+}
+
+// ═══════════════════════════════════════════
+//  RESULTS RENDERING
+// ═══════════════════════════════════════════
+function renderResults(data) {
+  const task = data.task_type;
+  const results = data.results;
+  const best = data.best_model;
+  const names = Object.keys(results);
+  const body = document.getElementById('results-body');
+
+  // Primary metric
+  let pm, pmLabel;
+  if (task==='Classification') { pm='accuracy'; pmLabel='Accuracy'; }
+  else if (task==='Regression') { pm='r2'; pmLabel='R² Score'; }
+  else { pm='silhouette'; pmLabel='Silhouette'; }
+
+  const bestScore = results[best][pm] ?? 0;
+
+  body.innerHTML = `
+    <!-- Winner -->
+    <div class="winner-banner">
+      <div class="winner-trophy">🏆</div>
+      <div>
+        <div class="winner-title">Best Model</div>
+        <div class="winner-name">${best}</div>
+      </div>
+      <div class="winner-score">
+        <div class="score-val">${(bestScore*100).toFixed(1)}${pm==='r2'?'':pm==='silhouette'?'':''}%</div>
+        <div class="score-label">${pmLabel}</div>
+      </div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tab-bar">
+      <div class="tab active" onclick="switchTab(this,'tab-overview')">Overview</div>
+      <div class="tab" onclick="switchTab(this,'tab-charts')">Charts</div>
+      ${task==='Classification'?'<div class="tab" onclick="switchTab(this,\'tab-confusion\')">Confusion Matrices</div>':''}
+      ${task!=='Clustering'?'<div class="tab" onclick="switchTab(this,\'tab-fi\')">Feature Importance</div>':''}
+      ${task==='Clustering'?'<div class="tab" onclick="switchTab(this,\'tab-clusters\')">Cluster View</div>':''}
+    </div>
+
+    <!-- Overview tab -->
+    <div class="tab-panel active" id="tab-overview">
+      ${renderOverviewTable(results, task, best)}
+    </div>
+
+    <!-- Charts tab -->
+    <div class="tab-panel" id="tab-charts">
+      ${renderChartsHTML(results, task, best)}
+    </div>
+
+    ${task==='Classification'?`<div class="tab-panel" id="tab-confusion">${renderConfusionMatrices(results,best)}</div>`:''}
+    ${task!=='Clustering'?`<div class="tab-panel" id="tab-fi">${renderFeatureImportanceHTML(results,best)}</div>`:''}
+    ${task==='Clustering'?`<div class="tab-panel" id="tab-clusters">${renderClusterViewHTML(results)}</div>`:''}
+  `;
+
+  // Draw charts after DOM is ready
+  setTimeout(()=>{ initCharts(results, task, best); initFICharts(results, best); }, 50);
+}
+
+function switchTab(el, panel) {
+  el.closest('.tab-bar').querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  el.classList.add('active');
+  const body = document.getElementById('results-body');
+  body.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  const target = body.querySelector('#'+panel);
+  if (target) target.classList.add('active');
+}
+
+function renderOverviewTable(results, task, best) {
+  const names = Object.keys(results);
+  let cols, rows;
+  if (task==='Classification') {
+    cols = ['Model','Accuracy','F1','Precision','Recall','ROC-AUC','Time (ms)'];
+    rows = names.map(n=>{
+      const r=results[n];
+      return [n, r.accuracy, r.f1, r.precision, r.recall, r.roc_auc, r.train_time_ms];
+    });
+  } else if (task==='Regression') {
+    cols = ['Model','R²','RMSE','MAE','Time (ms)'];
+    rows = names.map(n=>{
+      const r=results[n];
+      return [n, r.r2, r.rmse, r.mae, r.train_time_ms];
+    });
+  } else {
+    cols = ['Model','Clusters','Silhouette','Davies-Bouldin','Time (ms)'];
+    rows = names.map(n=>{
+      const r=results[n];
+      return [n, r.n_clusters, r.silhouette, r.davies_bouldin, r.train_time_ms];
+    });
+  }
+
+  const headerHTML = cols.map(c=>`<th>${c}</th>`).join('');
+  const rowsHTML = rows.map(row=>{
+    const isWinner = row[0]===best;
+    const cells = row.map((v,i)=>{
+      if (i===0) return `<td style="color:var(--text);font-weight:${isWinner?'700':'400'}">${v}${isWinner?' 🏆':''}</td>`;
+      if (v===null||v===undefined) return `<td style="color:var(--muted)">—</td>`;
+      const fmt = typeof v==='number' ? (v>100?v.toFixed(1):v.toFixed(4)) : v;
+      return `<td class="${isWinner?'best':''}">${fmt}</td>`;
+    }).join('');
+    return `<tr>${cells}</tr>`;
+  }).join('');
+
+  let cvHTML = '';
+  const hasCv = Object.values(results).some(r=>r.cv_mean!==undefined);
+  if (hasCv) {
+    cvHTML = `<div class="mt-16">
+      <div class="section-title">Cross-Validation (5-fold)</div>
+      <div class="card">
+        <table class="data-table"><thead><tr><th>Model</th><th>CV Mean</th><th>CV Std</th></tr></thead>
+        <tbody>${names.filter(n=>results[n].cv_mean!==undefined).map(n=>`<tr><td>${n}</td><td class="${n===best?'best':''}">${results[n].cv_mean.toFixed(4)}</td><td>${results[n].cv_std.toFixed(4)}</td></tr>`).join('')}</tbody></table>
+      </div></div>`;
+  }
+
+  return `<div class="preview-wrap"><div class="preview-scroll"><table class="data-table"><thead><tr>${headerHTML}</tr></thead><tbody>${rowsHTML}</tbody></table></div></div>${cvHTML}`;
+}
+
+function renderChartsHTML(results, task, best) {
+  const names = Object.keys(results);
+  if (task==='Classification') {
+    return `
+      <div class="grid-2 mb-16">
+        <div class="card"><div class="section-title">Accuracy</div><div class="chart-container"><canvas id="chart-accuracy"></canvas></div></div>
+        <div class="card"><div class="section-title">F1 Score</div><div class="chart-container"><canvas id="chart-f1"></canvas></div></div>
+      </div>
+      <div class="grid-2">
+        <div class="card"><div class="section-title">Precision & Recall</div><div class="chart-container"><canvas id="chart-pr"></canvas></div></div>
+        <div class="card"><div class="section-title">Training Time (ms)</div><div class="chart-container"><canvas id="chart-time"></canvas></div></div>
+      </div>`;
+  } else if (task==='Regression') {
+    return `
+      <div class="grid-2 mb-16">
+        <div class="card"><div class="section-title">R² Score</div><div class="chart-container"><canvas id="chart-r2"></canvas></div></div>
+        <div class="card"><div class="section-title">RMSE</div><div class="chart-container"><canvas id="chart-rmse"></canvas></div></div>
+      </div>
+      <div class="grid-2">
+        <div class="card"><div class="section-title">MAE</div><div class="chart-container"><canvas id="chart-mae"></canvas></div></div>
+        <div class="card"><div class="section-title">Training Time (ms)</div><div class="chart-container"><canvas id="chart-time"></canvas></div></div>
+      </div>`;
+  } else {
+    return `<div class="card"><div class="section-title">Silhouette Score (higher = better)</div><div class="chart-container"><canvas id="chart-sil"></canvas></div></div>`;
+  }
+}
+
+function chartOpts(label) {
+  return {
+    responsive:true, maintainAspectRatio:false,
+    plugins:{legend:{display:false},tooltip:{callbacks:{label:ctx=>`${ctx.dataset.label||''}: ${(+ctx.raw).toFixed(4)}`}}},
+    scales:{
+      x:{ticks:{color:'#4b5880',font:{size:11}},grid:{color:'rgba(26,37,64,.5)'},border:{color:'#1a2540'}},
+      y:{ticks:{color:'#4b5880',font:{size:10}},grid:{color:'rgba(26,37,64,.5)'},border:{color:'#1a2540'},beginAtZero:false}
+    }
+  };
+}
+
+function barChart(id, labels, values, highlight) {
+  const canvas = document.getElementById(id);
+  if (!canvas) return;
+  const colors = labels.map((l,i) => l===highlight ? '#f59e0b' : COLORS[i%COLORS.length]);
+  new Chart(canvas, {
+    type:'bar', data:{
+      labels, datasets:[{data:values, backgroundColor:colors, borderRadius:6, borderSkipped:false}]
+    }, options:{...chartOpts(), animation:{duration:700}}
+  });
+}
+
+function initCharts(results, task, best) {
+  const names = Object.keys(results);
+  if (task==='Classification') {
+    barChart('chart-accuracy', names, names.map(n=>results[n].accuracy), best);
+    barChart('chart-f1', names, names.map(n=>results[n].f1), best);
+    // Grouped bar
+    const prCanvas = document.getElementById('chart-pr');
+    if (prCanvas) new Chart(prCanvas, {type:'bar', data:{
+      labels:names,
+      datasets:[
+        {label:'Precision',data:names.map(n=>results[n].precision),backgroundColor:'rgba(37,99,235,.7)',borderRadius:4},
+        {label:'Recall',data:names.map(n=>results[n].recall),backgroundColor:'rgba(6,182,212,.7)',borderRadius:4}
+      ]},options:{...chartOpts(),plugins:{legend:{display:true,labels:{color:'#4b5880',font:{size:11}}}}}});
+    barChart('chart-time', names, names.map(n=>results[n].train_time_ms), null);
+  } else if (task==='Regression') {
+    barChart('chart-r2', names, names.map(n=>results[n].r2), best);
+    barChart('chart-rmse', names, names.map(n=>results[n].rmse), null);
+    barChart('chart-mae', names, names.map(n=>results[n].mae), null);
+    barChart('chart-time', names, names.map(n=>results[n].train_time_ms), null);
+  } else {
+    const valid = names.filter(n=>results[n].silhouette!==null);
+    barChart('chart-sil', valid, valid.map(n=>results[n].silhouette), best);
+  }
+}
+
+function renderConfusionMatrices(results, best) {
+  const names = Object.keys(results).filter(n=>results[n].confusion_matrix);
+  return `<div style="display:flex;flex-wrap:wrap;gap:16px">${names.map((name,i)=>{
+    const cm = results[name].confusion_matrix;
+    const color = name===best?'#f59e0b':COLORS[i%COLORS.length];
+    const max = Math.max(...cm.flat());
+    const cells = cm.map((row,ri)=>row.map((v,ci)=>{
+      const intensity = max>0?v/max:0;
+      const bg = ri===ci ? `rgba(16,185,129,${0.15+intensity*0.55})` : `rgba(239,68,68,${0.05+intensity*0.4})`;
+      return `<div class="cm-cell" style="background:${bg};width:${Math.max(40,240/cm.length)}px;height:${Math.max(40,240/cm.length)}px">${v}</div>`;
+    }).join('')).join('');
+    return `<div class="card" style="text-align:center;border-color:${name===best?'rgba(245,158,11,.3)':'var(--border)'}">
+      <div class="cm-title" style="color:${color}">${name}</div>
+      <div style="display:inline-grid;grid-template-columns:repeat(${cm[0].length},1fr);gap:3px">${cells}</div>
+      <div style="font-size:10px;color:var(--muted);margin-top:8px">↓ Actual / → Predicted</div>
+    </div>`;
+  }).join('')}</div>`;
+}
+
+function renderFeatureImportanceHTML(results, best) {
+  const withFI = Object.entries(results).filter(([,r])=>r.feature_importance);
+  if (!withFI.length) return `<div class="empty-state"><div class="empty-icon">📊</div><h3>No Feature Importance</h3><p>Selected models don't provide feature importance scores.</p></div>`;
+  return `<div class="grid-2">${withFI.map(([name,r],i)=>{
+    const color = name===best?'var(--amber)':COLORS[i%COLORS.length];
+    const fi = r.feature_importance;
+    const max = Math.max(...Object.values(fi));
+    const rows = Object.entries(fi).slice(0,10).map(([k,v])=>`
+      <div class="fi-row">
+        <div class="fi-label">${k}</div>
+        <div class="fi-bar"><div class="fi-fill" style="width:${(v/max*100).toFixed(1)}%;background:${color}"></div></div>
+        <div class="fi-val">${(v*100).toFixed(1)}%</div>
+      </div>`).join('');
+    return `<div class="card"><div class="cm-title" style="color:${color};margin-bottom:12px">${name}</div>${rows}</div>`;
+  }).join('')}</div>`;
+}
+
+function renderClusterViewHTML(results) {
+  const names = Object.keys(results).filter(n=>results[n].x);
+  return `<div class="grid-2">${names.map((name,i)=>{
+    const r = results[name];
+    return `<div class="card"><div class="cm-title" style="color:${COLORS[i%COLORS.length]}">${name} — ${r.n_clusters} clusters</div><canvas id="cluster-chart-${i}" height="220"></canvas><div style="font-size:11px;color:var(--muted);margin-top:8px;text-align:center">Silhouette: ${r.silhouette!==null?r.silhouette.toFixed(4):'N/A'}</div></div>`;
+  }).join('')}`;
+}
+
+function initFICharts(results, best) {
+  // Draw cluster scatter charts
+  const names = Object.keys(results).filter(n=>results[n].x);
+  names.forEach((name,i)=>{
+    const canvas = document.getElementById('cluster-chart-'+i);
+    if (!canvas) return;
+    const r = results[name];
+    const uniqueLabels = [...new Set(r.labels)].sort((a,b)=>a-b);
+    const datasets = uniqueLabels.map(label=>{
+      const pts = r.x.map((x,idx)=>({x,y:r.y[idx]})).filter((_,idx)=>r.labels[idx]===label);
+      return {label:`Cluster ${label}`,data:pts,backgroundColor:COLORS[label%COLORS.length]+'99',pointRadius:3,pointHoverRadius:5};
+    });
+    new Chart(canvas,{type:'scatter',data:{datasets},options:{responsive:true,maintainAspectRatio:false,
+      plugins:{legend:{display:true,labels:{color:'#4b5880',font:{size:10}}}},
+      scales:{x:{ticks:{color:'#4b5880',font:{size:10}},grid:{color:'rgba(26,37,64,.4)'}},
+              y:{ticks:{color:'#4b5880',font:{size:10}},grid:{color:'rgba(26,37,64,.4)'}}}
+    }});
+  });
+}
+
+// ═══════════════════════════════════════════
+//  PREDICT PAGE
+// ═══════════════════════════════════════════
+function renderPredictForm() {
+  if (!S.results || !S.colInfo) return;
+  const task = S.taskType;
+  const featCols = task==='Clustering' ? Object.keys(S.colInfo).filter(c=>S.colInfo[c].type==='numeric')
+                                       : Object.keys(S.colInfo).filter(c=>c!==S.targetCol);
+  const body = document.getElementById('predict-body');
+  const inputsHTML = featCols.map(col => {
+    const info = S.colInfo[col];
+    if (!info) return '';
+    if (info.type==='categorical') {
+      const opts = info.values.map(v=>`<option>${v}</option>`).join('');
+      return `<div class="form-group"><label class="form-label">${col}</label><select class="form-input" id="pred-${col}">${opts}</select></div>`;
+    } else {
+      const step = info.is_int ? '1' : 'any';
+      return `<div class="form-group"><label class="form-label">${col}</label><input type="number" class="form-input" id="pred-${col}" min="${info.min.toFixed(4)}" max="${info.max.toFixed(4)}" value="${info.median.toFixed(info.is_int?0:4)}" step="${step}"/></div>`;
+    }
+  }).join('');
+
+  body.innerHTML = `
+    <div class="card mb-16">
+      <div class="section-title">Feature Values</div>
+      <div class="pred-form-grid">${inputsHTML}</div>
+      <button class="btn btn-primary btn-lg btn-full" onclick="runPrediction()">⚡ Predict with All Models</button>
+    </div>
+    <div id="pred-output"></div>`;
+
+  // Pre-fill with a sample row
+  featCols.forEach(col=>{
+    const el = document.getElementById('pred-'+col);
+    if (!el) return;
+    const info = S.colInfo[col];
+    if (info && info.type==='numeric') el.value = info.median.toFixed(info.is_int?0:4);
+  });
+}
+
+async function runPrediction() {
+  if (!S.sessionId) { showAlert('error','No session'); return; }
+  const task = S.taskType;
+  const featCols = task==='Clustering' ? Object.keys(S.colInfo).filter(c=>S.colInfo[c].type==='numeric')
+                                       : Object.keys(S.colInfo).filter(c=>c!==S.targetCol);
+  const values = {};
+  for (const col of featCols) {
+    const el = document.getElementById('pred-'+col);
+    if (!el) continue;
+    const info = S.colInfo[col];
+    values[col] = info.type==='categorical' ? el.value : parseFloat(el.value);
+  }
+
+  const output = document.getElementById('pred-output');
+  output.innerHTML = `<div style="text-align:center;padding:20px"><div class="spinner"></div></div>`;
+
+  try {
+    const res = await fetch('/api/predict', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session_id:S.sessionId,values})});
+    const data = await res.json();
+    if (data.detail) throw new Error(data.detail);
+    renderPredictions(data);
+  } catch(e) {
+    output.innerHTML = `<div class="alert alert-error">⚠️ ${e.message}</div>`;
+  }
+}
+
+function renderPredictions(data) {
+  const preds = data.predictions;
+  const task = data.task_type;
+  const names = Object.keys(preds);
+  const output = document.getElementById('pred-output');
+
+  // Find consensus / winner
+  let winner = null;
+  if (task==='Classification') {
+    const votes = {};
+    names.forEach(n=>{ const l=preds[n].label; votes[l]=(votes[l]||0)+1; });
+    winner = Object.entries(votes).sort((a,b)=>b[1]-a[1])[0][0];
+  } else if (task==='Regression') {
+    const values = names.map(n=>preds[n].value);
+    const mean = values.reduce((a,b)=>a+b,0)/values.length;
+    winner = mean;
+  }
+
+  let consensusHTML = '';
+  if (task==='Classification' && winner) {
+    const count = names.filter(n=>preds[n].label===winner).length;
+    consensusHTML = `<div class="alert alert-success mb-16">🗳️ Consensus prediction: <strong>${winner}</strong> — ${count}/${names.length} models agree</div>`;
+  } else if (task==='Regression') {
+    consensusHTML = `<div class="alert alert-info mb-16">📊 Mean prediction across models: <strong>${winner.toFixed(4)}</strong></div>`;
+  }
+
+  const cardsHTML = names.map((name,i)=>{
+    const p = preds[name];
+    const color = COLORS[i%COLORS.length];
+    let valHTML = '';
+    if (task==='Classification') {
+      const conf = p.probabilities ? Math.max(...Object.values(p.probabilities)) : null;
+      valHTML = `<div class="pred-val" style="color:${color}">${p.label}</div><div class="pred-conf">${conf!==null?'Confidence: '+(conf*100).toFixed(1)+'%':''}</div>`;
+    } else if (task==='Regression') {
+      valHTML = `<div class="pred-val" style="color:${color}">${p.value.toFixed(4)}</div>`;
+    } else {
+      valHTML = `<div class="pred-val" style="color:${color}">Cluster ${p.cluster}</div>`;
+    }
+    return `<div class="pred-card" style="border-color:${color}22">
+      <div class="pred-model">${name}</div>
+      ${valHTML}
+    </div>`;
+  }).join('');
+
+  // Probability bars for classification
+  let probsHTML = '';
+  const withProbs = names.filter(n=>preds[n].probabilities);
+  if (task==='Classification' && withProbs.length) {
+    probsHTML = `<div class="section-title mt-24 mb-8">Prediction Probabilities</div>
+    <div class="grid-2">${withProbs.map((name,i)=>{
+      const probs = preds[name].probabilities;
+      const sorted = Object.entries(probs).sort((a,b)=>b[1]-a[1]);
+      const color = COLORS[i%COLORS.length];
+      const rows = sorted.map(([cls,v])=>`
+        <div class="prob-row">
+          <div class="prob-class"><span>${cls}</span><span>${(v*100).toFixed(1)}%</span></div>
+          <div class="prob-bar"><div class="prob-fill" style="width:${(v*100).toFixed(1)}%;background:${color}"></div></div>
+        </div>`).join('');
+      return `<div class="card2"><div class="cm-title" style="color:${color};margin-bottom:10px">${name}</div>${rows}</div>`;
+    }).join('')}</div>`;
+  }
+
+  output.innerHTML = `${consensusHTML}<div class="section-title mb-8">All Model Predictions</div><div class="pred-cards">${cardsHTML}</div>${probsHTML}`;
+}
+
+// ═══════════════════════════════════════════
+//  UTILITIES
+// ═══════════════════════════════════════════
+let alertTimer;
+function showAlert(type, msg) {
+  let el = document.getElementById('global-alert');
+  if (!el) { el = document.createElement('div'); el.id='global-alert'; el.style.cssText='position:fixed;top:16px;right:16px;z-index:9999;max-width:380px'; document.body.appendChild(el); }
+  el.innerHTML = `<div class="alert alert-${type}">${type==='error'?'⚠️':'✅'} ${msg}</div>`;
+  clearTimeout(alertTimer);
+  alertTimer = setTimeout(()=>el.innerHTML='', 4000);
+}
+
+// ═══════════════════════════════════════════
+//  INIT
+// ═══════════════════════════════════════════
+document.addEventListener('DOMContentLoaded', async () => {
+  await initSampleGrid();
+  await loadModelCards('Classification');
+});
+</script>
+</body>
+</html>

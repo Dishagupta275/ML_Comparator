@@ -1,0 +1,1001 @@
+age,gender,senior_citizen,has_partner,has_dependents,tenure_months,contract_type,payment_method,internet_service,monthly_charges,total_charges,num_products,online_security,tech_support,support_calls,satisfaction_score,customer_lifetime_value,churn
+56,Female,0,0,0,15,Month-to-Month,Credit Card,DSL,55.16,740.45,1,0,1,5,3,798.46,0
+69,Male,0,1,0,64,Month-to-Month,Electronic Check,DSL,30.14,1743.41,1,0,0,1,2,1967.72,0
+46,Male,0,1,0,28,One Year,Electronic Check,Fiber Optic,68.59,1864.18,1,0,1,1,4,1947.9,0
+32,Male,0,0,1,39,One Year,Mailed Check,Fiber Optic,45.68,1588.78,1,0,0,1,2,1688.28,0
+60,Female,0,0,0,57,One Year,Electronic Check,Fiber Optic,48.49,2436.7,4,0,0,3,1,2673.34,0
+25,Male,0,1,0,17,One Year,Bank Transfer,Fiber Optic,50.73,856.91,3,0,0,0,3,923.55,1
+38,Female,0,1,0,44,Month-to-Month,Credit Card,None,100.3,3757.09,4,1,1,0,7,4048.74,0
+56,Female,1,1,0,25,Month-to-Month,Mailed Check,DSL,73.92,1847.4,2,1,0,1,1,1976.26,1
+36,Female,0,0,1,17,Month-to-Month,Credit Card,Fiber Optic,51.13,827.07,1,1,1,1,2,888.63,0
+40,Male,0,0,1,13,Month-to-Month,Mailed Check,DSL,81.03,1026.29,3,1,1,2,1,1085.37,1
+28,Male,0,1,0,25,Two Year,Mailed Check,DSL,91.62,2048.15,2,1,1,4,8,2188.15,0
+28,Male,1,0,0,68,Two Year,Mailed Check,Fiber Optic,47.26,2738.53,1,1,1,2,5,2895.05,0
+41,Female,0,0,0,10,Month-to-Month,Mailed Check,None,61.35,589.38,1,1,0,6,8,674.06,0
+53,Female,1,0,0,67,One Year,Credit Card,Fiber Optic,32.19,2103.07,1,0,1,1,3,2344.34,1
+57,Male,0,1,1,18,Two Year,Electronic Check,Fiber Optic,38.11,659.28,1,1,1,2,7,904.76,0
+41,Female,1,1,1,34,Month-to-Month,Mailed Check,DSL,88.11,2610.57,2,0,1,1,8,2850.02,0
+20,Female,0,0,0,8,Month-to-Month,Bank Transfer,DSL,38.14,293.83,2,1,1,3,6,460.56,0
+39,Female,0,0,0,40,Month-to-Month,Mailed Check,Fiber Optic,72.52,2800.25,1,1,1,3,7,2947.62,1
+19,Male,0,0,0,42,One Year,Credit Card,DSL,90.9,3622.26,1,0,1,2,2,3662.59,1
+41,Female,0,0,0,41,Two Year,Mailed Check,DSL,30.69,1214.15,3,1,0,4,8,1540.21,0
+61,Female,0,0,0,6,One Year,Bank Transfer,Fiber Optic,76.73,449.74,1,0,1,2,5,522.94,0
+47,Male,0,1,0,52,Month-to-Month,Credit Card,DSL,45.66,2236.71,2,0,1,3,7,2504.46,0
+55,Male,0,0,0,26,Month-to-Month,Mailed Check,DSL,116.29,2610.19,3,0,1,2,1,2753.53,0
+19,Male,0,0,0,64,One Year,Bank Transfer,Fiber Optic,68.35,4038.2,1,1,0,2,5,4290.98,0
+38,Male,0,1,0,59,Two Year,Credit Card,Fiber Optic,100.6,5114.22,1,1,1,1,1,5305.38,0
+50,Male,0,0,1,56,One Year,Mailed Check,None,75.02,3827.77,2,1,1,3,8,4100.88,0
+29,Male,0,1,1,59,One Year,Bank Transfer,Fiber Optic,24.34,1308.35,2,0,0,3,4,1531.86,0
+39,Female,0,0,0,70,Month-to-Month,Credit Card,Fiber Optic,83.32,5015.29,2,1,1,2,4,5303.79,0
+61,Female,0,0,0,33,Two Year,Mailed Check,None,115.14,3428.48,3,1,0,0,2,3598.09,0
+42,Female,0,1,0,53,One Year,Credit Card,Fiber Optic,80.16,3681.94,1,0,1,1,5,3945.16,0
+66,Female,0,1,0,22,Month-to-Month,Bank Transfer,DSL,101.92,2177.74,2,1,0,1,1,2258.43,0
+44,Male,0,0,0,21,One Year,Mailed Check,DSL,108.42,2258.95,2,0,0,5,9,2449.01,0
+59,Female,0,1,1,70,Month-to-Month,Mailed Check,Fiber Optic,42.81,2579.7,1,0,0,1,5,2839.87,0
+45,Male,0,1,0,70,Month-to-Month,Mailed Check,Fiber Optic,41.2,2864.58,2,1,1,3,6,3059.42,0
+33,Male,0,0,0,4,Month-to-Month,Bank Transfer,Fiber Optic,81.1,301.17,1,1,0,2,2,404.44,0
+32,Female,1,1,0,62,Month-to-Month,Electronic Check,Fiber Optic,61.1,3390.19,2,0,1,3,10,3713.23,0
+64,Female,0,1,1,62,Month-to-Month,Mailed Check,Fiber Optic,103.99,5554.61,1,0,1,4,10,5950.65,1
+68,Male,0,0,1,24,Month-to-Month,Bank Transfer,None,110.0,2442.25,2,0,1,3,1,2618.48,1
+61,Male,0,1,0,55,One Year,Credit Card,Fiber Optic,55.34,2949.89,2,0,0,3,4,3149.45,0
+69,Male,0,1,0,9,Month-to-Month,Credit Card,DSL,43.69,375.93,3,0,1,2,7,640.35,0
+20,Male,0,1,0,3,Month-to-Month,Bank Transfer,None,98.05,252.24,1,0,1,3,6,382.13,0
+54,Female,0,0,0,31,Month-to-Month,Electronic Check,DSL,47.48,1267.19,2,1,0,2,10,1528.43,1
+68,Male,1,0,0,40,One Year,Bank Transfer,Fiber Optic,102.26,3724.03,2,0,0,2,1,3792.66,1
+24,Female,1,1,0,36,Month-to-Month,Credit Card,None,62.37,2007.98,3,1,0,5,1,2078.04,1
+38,Male,0,0,0,24,Month-to-Month,Credit Card,Fiber Optic,86.75,1842.27,2,1,1,4,8,2030.44,0
+26,Male,0,0,0,6,Two Year,Mailed Check,Fiber Optic,29.55,158.18,2,0,0,1,4,260.37,0
+56,Male,0,0,0,66,One Year,Electronic Check,Fiber Optic,82.39,5277.45,3,0,0,2,5,5563.46,0
+35,Female,0,0,1,4,Two Year,Bank Transfer,DSL,65.18,257.95,3,1,1,3,7,485.84,0
+21,Male,1,1,0,6,Month-to-Month,Credit Card,DSL,78.66,429.84,2,0,1,2,8,636.44,0
+42,Female,0,0,0,51,Month-to-Month,Credit Card,Fiber Optic,36.8,1850.37,2,0,1,2,10,2114.52,0
+31,Female,0,1,0,62,One Year,Credit Card,Fiber Optic,93.69,5217.59,3,0,1,0,7,5573.59,0
+67,Female,0,0,0,57,Month-to-Month,Bank Transfer,Fiber Optic,106.28,5582.2,4,1,0,3,2,5779.64,0
+26,Male,0,1,0,66,Month-to-Month,Bank Transfer,DSL,41.67,2430.93,3,1,1,2,4,2647.24,0
+43,Female,1,0,0,8,Month-to-Month,Electronic Check,Fiber Optic,29.57,223.8,2,1,0,3,10,435.07,0
+19,Female,0,1,0,26,Two Year,Mailed Check,Fiber Optic,22.36,579.53,1,1,1,2,1,623.95,0
+37,Male,0,1,0,51,Month-to-Month,Mailed Check,Fiber Optic,84.2,4038.8,2,0,1,3,10,4295.13,1
+45,Male,0,0,0,45,Two Year,Mailed Check,Fiber Optic,80.71,3282.09,3,0,0,2,9,3616.85,1
+64,Female,1,1,0,44,Two Year,Credit Card,Fiber Optic,74.67,3111.92,2,0,1,2,3,3311.23,0
+24,Female,0,0,1,5,Month-to-Month,Mailed Check,Fiber Optic,43.19,187.54,2,0,0,2,3,267.67,0
+61,Male,1,1,0,70,One Year,Credit Card,Fiber Optic,59.09,4067.22,3,0,0,3,10,4352.22,0
+25,Female,0,1,0,26,One Year,Electronic Check,None,79.45,1911.73,2,0,1,2,9,2109.32,0
+64,Female,1,1,0,68,Two Year,Credit Card,DSL,69.68,4346.87,3,0,1,1,10,4790.55,0
+52,Female,0,1,1,19,Month-to-Month,Electronic Check,None,118.78,2116.63,2,0,1,1,3,2288.29,0
+31,Male,0,0,0,20,One Year,Electronic Check,DSL,33.64,634.93,2,0,1,3,8,881.87,0
+34,Female,0,0,1,12,Month-to-Month,Mailed Check,DSL,89.51,924.57,2,1,1,0,2,1048.81,0
+53,Male,0,0,1,47,Two Year,Mailed Check,None,60.43,2704.99,3,1,0,0,3,2919.95,0
+67,Male,0,1,0,1,Month-to-Month,Credit Card,DSL,62.82,55.68,1,1,0,3,2,123.89,1
+57,Male,1,1,0,14,Month-to-Month,Bank Transfer,Fiber Optic,91.76,1229.52,1,0,0,2,1,1333.79,1
+21,Female,0,0,0,64,One Year,Mailed Check,None,89.24,5559.32,4,1,0,2,2,5798.13,0
+19,Male,0,1,1,38,Two Year,Mailed Check,None,119.13,4393.82,1,0,1,0,8,4591.29,1
+23,Female,0,0,0,37,One Year,Bank Transfer,None,32.84,1133.52,2,0,0,2,9,1321.67,0
+59,Male,0,0,0,11,Month-to-Month,Bank Transfer,DSL,30.41,310.43,2,0,0,1,2,382.89,0
+21,Female,1,1,0,3,Month-to-Month,Mailed Check,Fiber Optic,92.43,241.64,2,1,0,2,7,419.4,0
+46,Female,0,0,0,33,Two Year,Bank Transfer,DSL,77.84,2482.16,2,1,1,3,5,2629.31,0
+35,Female,1,1,0,6,One Year,Credit Card,Fiber Optic,47.42,253.43,1,0,1,1,3,367.7,0
+43,Male,1,0,0,50,Two Year,Electronic Check,None,27.94,1291.53,2,0,0,5,9,1615.22,0
+61,Female,0,1,0,10,Month-to-Month,Electronic Check,DSL,28.57,255.03,2,0,1,1,6,416.02,1
+51,Female,0,0,0,5,Month-to-Month,Mailed Check,Fiber Optic,109.42,476.02,2,0,0,2,1,540.37,0
+27,Male,1,0,0,23,One Year,Mailed Check,Fiber Optic,39.19,851.28,1,0,1,2,5,1004.22,1
+53,Male,0,1,1,10,Two Year,Credit Card,Fiber Optic,52.34,449.16,2,0,0,1,7,601.18,1
+31,Female,0,1,0,44,Month-to-Month,Bank Transfer,None,42.67,1806.69,1,1,0,3,4,1928.8,0
+48,Male,0,0,1,2,Two Year,Mailed Check,DSL,55.5,99.64,1,0,1,1,8,218.94,1
+65,Male,0,0,0,13,One Year,Electronic Check,Fiber Optic,26.94,297.69,1,0,1,1,10,447.87,0
+32,Male,0,1,0,40,Month-to-Month,Credit Card,None,71.91,2665.47,1,0,0,1,5,2876.46,0
+25,Female,0,0,1,2,Month-to-Month,Credit Card,Fiber Optic,26.76,45.87,3,0,1,1,9,245.01,0
+31,Male,0,1,0,65,Month-to-Month,Bank Transfer,DSL,100.04,5796.58,1,1,1,4,9,6096.04,1
+40,Female,1,1,1,63,One Year,Mailed Check,Fiber Optic,43.37,2612.22,4,0,1,0,9,3014.39,0
+57,Male,0,0,1,17,Month-to-Month,Mailed Check,DSL,74.0,1081.13,4,1,0,1,1,1239.22,1
+38,Male,0,0,0,9,Month-to-Month,Credit Card,DSL,108.01,948.66,2,1,0,1,2,1079.05,0
+33,Female,0,1,0,15,Two Year,Electronic Check,None,85.09,1085.63,1,1,1,1,3,1142.89,0
+62,Male,0,0,0,24,Month-to-Month,Mailed Check,Fiber Optic,73.3,1560.45,2,1,0,1,4,1687.23,1
+35,Male,0,1,0,38,Month-to-Month,Electronic Check,None,52.43,1914.91,3,1,0,1,10,2249.45,0
+64,Male,0,0,0,35,Month-to-Month,Credit Card,None,53.3,1674.18,2,1,0,0,9,1851.35,0
+41,Male,0,1,0,49,One Year,Mailed Check,Fiber Optic,86.95,3686.59,1,0,1,3,10,3935.17,1
+43,Female,0,0,0,69,One Year,Electronic Check,DSL,119.41,7448.61,2,1,0,0,6,7760.23,0
+42,Female,0,1,0,62,Month-to-Month,Credit Card,Fiber Optic,86.18,4758.4,3,1,1,3,1,5009.84,0
+62,Female,1,0,1,60,One Year,Electronic Check,DSL,75.78,4439.53,3,1,0,1,9,4835.15,0
+58,Female,0,0,1,50,One Year,Mailed Check,None,93.07,4174.2,1,1,0,6,6,4328.99,0
+46,Female,1,1,0,9,Month-to-Month,Bank Transfer,DSL,66.52,579.73,2,1,0,1,4,738.54,1
+32,Female,1,0,1,34,Month-to-Month,Electronic Check,DSL,26.01,870.0,1,1,0,2,4,975.83,0
+62,Female,0,0,0,35,Month-to-Month,Bank Transfer,Fiber Optic,76.23,2441.46,1,1,1,1,3,2558.72,0
+18,Male,0,0,0,1,Month-to-Month,Mailed Check,DSL,115.76,114.2,3,1,1,1,7,355.91,0
+42,Female,0,0,0,40,One Year,Bank Transfer,DSL,37.53,1360.98,1,1,0,4,3,1474.38,0
+24,Female,1,1,0,64,One Year,Credit Card,Fiber Optic,89.0,5665.31,1,1,0,1,2,5849.7,1
+26,Female,0,1,0,22,Month-to-Month,Bank Transfer,DSL,40.09,761.5,1,1,1,2,10,924.17,0
+41,Male,0,0,1,60,Month-to-Month,Electronic Check,DSL,73.58,4207.54,3,1,1,3,8,4524.44,0
+18,Female,0,1,1,64,Month-to-Month,Electronic Check,DSL,29.67,1754.7,3,1,1,0,4,2062.86,0
+61,Female,0,1,0,11,One Year,Bank Transfer,Fiber Optic,65.04,649.72,2,0,1,1,8,870.64,0
+25,Female,0,1,1,14,Month-to-Month,Credit Card,Fiber Optic,95.62,1264.93,3,0,0,1,1,1339.48,0
+41,Male,0,0,0,60,One Year,Mailed Check,Fiber Optic,54.76,3139.65,1,1,1,1,5,3394.65,0
+28,Female,0,1,0,30,Month-to-Month,Bank Transfer,Fiber Optic,86.49,2207.19,2,1,0,3,9,2392.27,0
+68,Male,0,1,1,35,One Year,Electronic Check,DSL,99.54,3048.56,2,0,0,1,1,3182.5,0
+34,Male,0,0,0,37,Two Year,Electronic Check,None,112.72,3991.12,1,0,1,2,4,4070.4,0
+25,Male,0,0,0,5,Month-to-Month,Bank Transfer,DSL,43.46,206.43,2,1,1,3,6,329.25,0
+52,Male,0,0,0,26,Month-to-Month,Bank Transfer,Fiber Optic,59.93,1550.24,4,1,1,1,10,1822.1,0
+52,Female,0,1,0,62,Two Year,Bank Transfer,None,35.24,2106.56,1,1,0,2,8,2342.61,0
+50,Male,1,0,0,4,Month-to-Month,Mailed Check,None,119.25,473.48,1,1,0,3,3,528.88,0
+22,Male,1,1,0,42,One Year,Electronic Check,DSL,112.7,4522.2,1,0,0,1,5,4734.29,0
+59,Female,0,0,0,18,Month-to-Month,Electronic Check,DSL,74.0,1191.75,1,0,1,2,7,1374.47,1
+56,Male,0,1,0,40,One Year,Electronic Check,Fiber Optic,104.2,3608.67,4,0,0,3,1,3700.18,0
+58,Male,0,1,0,39,Month-to-Month,Mailed Check,DSL,72.1,2719.88,2,1,1,2,7,2970.01,0
+45,Male,0,1,0,14,Two Year,Credit Card,None,82.36,1091.49,2,0,0,0,8,1307.74,0
+24,Male,0,1,1,32,One Year,Electronic Check,Fiber Optic,28.91,793.04,3,1,1,3,8,1014.63,0
+26,Male,0,1,0,51,One Year,Electronic Check,Fiber Optic,95.53,4404.35,1,1,1,2,9,4616.13,0
+25,Male,0,0,0,38,One Year,Credit Card,DSL,32.77,1237.19,2,1,0,2,6,1440.69,0
+29,Female,0,1,0,23,One Year,Mailed Check,Fiber Optic,102.61,2183.17,2,1,0,0,6,2388.39,0
+51,Female,0,0,0,63,Month-to-Month,Credit Card,Fiber Optic,98.2,5660.18,2,0,1,1,2,5881.3,0
+50,Female,0,1,0,15,Two Year,Credit Card,None,90.87,1252.17,4,1,1,0,3,1439.28,1
+65,Female,0,0,0,25,Two Year,Credit Card,DSL,23.62,520.43,3,0,1,1,4,609.46,0
+40,Male,0,1,1,17,Month-to-Month,Credit Card,DSL,50.31,774.28,2,0,1,1,4,898.47,0
+41,Male,0,1,0,66,Two Year,Mailed Check,DSL,46.31,2767.54,3,0,0,2,8,3042.19,0
+54,Male,1,0,0,53,One Year,Mailed Check,DSL,56.01,2546.56,1,0,1,3,1,2749.77,0
+52,Female,0,0,0,51,One Year,Credit Card,Fiber Optic,28.76,1415.62,1,1,0,3,10,1669.99,0
+61,Female,1,1,0,39,Month-to-Month,Bank Transfer,None,113.7,4046.19,1,1,1,2,4,4223.83,0
+57,Male,0,0,0,51,Month-to-Month,Bank Transfer,DSL,75.38,3741.84,2,0,0,2,4,3969.25,0
+39,Male,0,0,0,70,Month-to-Month,Bank Transfer,None,50.55,3459.07,2,0,1,4,1,3646.48,1
+44,Female,0,0,1,6,Month-to-Month,Bank Transfer,DSL,59.7,315.86,2,1,0,1,3,406.21,1
+52,Female,0,1,0,67,One Year,Electronic Check,DSL,64.72,4113.37,4,1,0,3,5,4390.62,0
+18,Female,0,1,1,7,Month-to-Month,Mailed Check,DSL,80.06,516.06,2,0,0,3,6,569.24,0
+52,Female,0,1,0,51,Month-to-Month,Mailed Check,DSL,71.57,3584.45,2,1,1,4,9,3847.14,0
+54,Male,0,1,0,42,Two Year,Credit Card,None,111.94,4148.4,1,1,1,2,9,4389.42,0
+64,Female,0,0,0,64,Month-to-Month,Electronic Check,DSL,69.7,4245.22,1,1,1,4,9,4496.31,0
+31,Female,0,1,0,15,Month-to-Month,Credit Card,Fiber Optic,119.22,1683.08,2,0,0,3,1,1763.82,0
+20,Male,0,0,1,29,Month-to-Month,Credit Card,Fiber Optic,105.14,2726.76,2,1,1,2,9,2911.5,0
+18,Male,0,0,0,33,Month-to-Month,Mailed Check,None,40.85,1173.46,3,1,1,3,8,1407.7,0
+22,Male,1,0,0,27,One Year,Electronic Check,DSL,113.06,2893.11,1,1,0,2,2,2961.12,0
+43,Female,0,1,1,36,One Year,Bank Transfer,DSL,31.64,1094.38,1,1,0,2,1,1217.98,0
+31,Female,0,1,1,29,One Year,Mailed Check,DSL,101.74,2647.58,2,1,0,4,1,2742.22,0
+56,Female,0,0,1,38,Month-to-Month,Electronic Check,Fiber Optic,58.06,2088.74,1,0,0,4,6,2219.15,1
+44,Female,0,1,1,57,One Year,Electronic Check,DSL,107.8,5587.1,1,1,0,1,9,5849.7,0
+26,Male,0,0,0,27,Month-to-Month,Mailed Check,None,106.81,2759.81,3,1,1,1,7,2957.23,0
+32,Male,1,0,1,55,Month-to-Month,Mailed Check,Fiber Optic,100.59,4867.9,1,1,0,0,5,5069.77,1
+32,Female,0,0,0,33,Month-to-Month,Credit Card,Fiber Optic,99.0,3213.2,2,0,1,3,2,3362.51,0
+43,Female,1,1,1,68,Month-to-Month,Credit Card,Fiber Optic,50.47,3065.12,1,0,1,1,1,3182.83,0
+59,Female,0,1,1,66,Month-to-Month,Credit Card,DSL,28.09,1678.13,1,1,1,6,2,1807.68,0
+30,Male,0,0,0,10,Month-to-Month,Bank Transfer,Fiber Optic,60.3,517.8,2,1,1,1,1,572.8,1
+68,Female,0,1,1,5,Two Year,Mailed Check,None,37.35,161.86,3,0,0,1,3,243.6,0
+49,Male,0,0,0,38,Month-to-Month,Electronic Check,None,89.5,3154.02,2,1,1,3,6,3424.63,0
+56,Female,0,1,0,13,Month-to-Month,Mailed Check,None,54.61,631.94,3,0,0,3,8,888.09,0
+66,Male,0,1,0,31,Month-to-Month,Electronic Check,None,117.56,3554.42,1,1,1,0,3,3667.5,1
+69,Male,0,0,1,47,One Year,Bank Transfer,DSL,84.1,3368.51,3,1,1,2,10,3670.92,0
+49,Female,1,1,0,52,Month-to-Month,Mailed Check,DSL,102.25,4821.8,1,0,1,1,9,4999.91,0
+21,Male,0,1,0,56,Two Year,Electronic Check,DSL,33.25,1676.92,2,1,1,3,10,1905.22,0
+47,Male,1,0,0,15,Two Year,Electronic Check,DSL,106.2,1358.67,2,1,0,1,5,1468.55,0
+54,Female,0,1,1,29,Month-to-Month,Credit Card,DSL,112.28,2828.45,4,0,0,3,7,3080.11,0
+40,Male,0,0,0,8,Month-to-Month,Bank Transfer,Fiber Optic,68.71,501.33,2,1,1,5,8,642.74,0
+56,Female,1,0,1,5,Month-to-Month,Mailed Check,Fiber Optic,80.63,372.48,1,0,0,0,3,470.75,0
+62,Male,1,0,1,29,One Year,Credit Card,None,96.48,2547.91,1,1,1,1,2,2683.05,0
+32,Male,0,0,0,47,Month-to-Month,Bank Transfer,Fiber Optic,37.48,1637.62,3,0,0,2,2,1842.74,1
+60,Male,0,1,0,68,Month-to-Month,Credit Card,None,70.26,4487.53,2,0,1,1,5,4705.27,0
+46,Male,0,1,1,45,Month-to-Month,Mailed Check,DSL,59.87,2294.04,3,0,0,5,1,2452.0,1
+53,Female,0,1,1,2,One Year,Electronic Check,DSL,34.64,63.71,1,0,1,1,2,143.12,1
+30,Female,0,0,1,27,Month-to-Month,Mailed Check,Fiber Optic,56.75,1523.86,2,1,1,3,9,1725.77,0
+49,Female,0,0,0,36,Month-to-Month,Bank Transfer,DSL,26.82,895.86,1,0,0,2,7,1009.0,1
+24,Male,1,0,1,36,One Year,Mailed Check,DSL,22.58,773.56,4,0,0,2,6,1082.92,0
+68,Male,1,1,0,26,One Year,Bank Transfer,DSL,33.52,781.56,2,1,0,0,9,1032.09,0
+39,Female,0,1,0,43,Two Year,Credit Card,DSL,116.31,4831.78,4,1,0,2,7,5011.87,0
+45,Female,0,1,1,27,Month-to-Month,Bank Transfer,Fiber Optic,74.95,1954.72,1,1,0,2,5,2176.53,0
+19,Female,1,0,0,69,One Year,Electronic Check,Fiber Optic,116.58,7466.41,2,1,0,4,9,7740.26,0
+59,Female,0,1,1,20,One Year,Electronic Check,Fiber Optic,63.25,1260.45,2,1,1,0,6,1548.01,0
+62,Male,0,1,0,11,Month-to-Month,Electronic Check,Fiber Optic,51.18,489.14,2,0,0,3,6,646.23,1
+23,Female,0,0,1,38,One Year,Credit Card,DSL,70.61,2287.52,3,1,1,3,4,2475.41,0
+45,Male,0,1,0,6,Month-to-Month,Bank Transfer,DSL,63.95,370.47,4,1,1,3,1,494.81,0
+45,Female,1,0,0,23,Two Year,Credit Card,DSL,30.57,682.77,3,0,0,2,5,845.4,0
+61,Male,0,0,1,47,Month-to-Month,Mailed Check,DSL,84.08,3430.25,3,0,0,0,9,3751.7,0
+61,Female,0,0,0,46,One Year,Mailed Check,Fiber Optic,41.6,1702.79,1,0,1,2,8,2005.21,0
+37,Female,0,0,0,12,Month-to-Month,Mailed Check,Fiber Optic,81.96,838.58,1,0,0,2,8,956.64,0
+47,Male,1,0,1,13,Two Year,Mailed Check,Fiber Optic,85.02,988.1,4,1,1,1,5,1220.43,0
+28,Male,1,0,0,62,Month-to-Month,Electronic Check,DSL,35.2,2108.14,1,1,1,0,9,2368.35,0
+45,Female,0,0,1,60,Two Year,Bank Transfer,Fiber Optic,26.13,1454.44,3,1,0,0,3,1702.72,1
+42,Male,0,1,0,43,Two Year,Electronic Check,Fiber Optic,98.08,3805.03,3,1,1,1,3,4095.09,0
+56,Female,0,1,0,68,Month-to-Month,Bank Transfer,Fiber Optic,65.98,4063.82,2,0,0,0,1,4295.88,1
+50,Male,0,1,1,5,Two Year,Bank Transfer,Fiber Optic,25.82,109.76,4,0,0,2,9,384.59,0
+18,Female,0,0,0,37,Two Year,Credit Card,Fiber Optic,119.49,3956.78,2,1,1,1,6,4173.61,0
+44,Female,0,0,0,31,Month-to-Month,Mailed Check,Fiber Optic,25.78,756.8,2,0,1,3,2,986.62,1
+69,Female,0,0,0,9,Month-to-Month,Bank Transfer,Fiber Optic,89.5,802.38,1,0,1,1,8,922.39,0
+30,Female,0,0,1,51,One Year,Mailed Check,DSL,118.37,5898.38,2,1,1,1,9,6122.21,0
+58,Female,0,1,0,29,Month-to-Month,Mailed Check,Fiber Optic,43.92,1087.14,1,1,1,6,9,1317.58,0
+20,Female,1,1,0,40,Month-to-Month,Mailed Check,DSL,34.22,1347.97,2,0,1,3,2,1472.71,1
+56,Female,0,1,0,41,Month-to-Month,Electronic Check,DSL,32.14,1274.89,3,1,0,1,2,1483.3,0
+23,Female,0,1,0,11,Month-to-Month,Mailed Check,None,50.33,535.39,4,1,1,1,7,841.04,0
+25,Male,1,0,0,23,Month-to-Month,Bank Transfer,None,30.1,636.02,1,0,1,4,4,748.96,1
+44,Male,0,0,0,1,Month-to-Month,Electronic Check,DSL,89.22,81.16,2,1,0,3,1,217.39,1
+26,Male,0,1,0,46,Two Year,Mailed Check,Fiber Optic,26.23,1080.42,4,0,1,0,8,1417.87,0
+54,Female,0,0,0,21,One Year,Credit Card,DSL,70.94,1280.96,1,1,0,0,2,1354.63,0
+50,Female,0,0,0,36,Month-to-Month,Mailed Check,Fiber Optic,119.67,3809.39,1,1,1,3,3,3832.25,1
+68,Female,0,0,0,54,One Year,Mailed Check,None,101.4,4856.81,1,1,1,3,5,5051.83,0
+59,Male,0,0,0,57,One Year,Electronic Check,None,81.52,4287.04,2,0,1,4,3,4376.58,0
+61,Male,1,0,1,1,Two Year,Bank Transfer,Fiber Optic,50.63,48.71,1,0,0,2,7,178.7,0
+41,Male,0,1,0,63,Month-to-Month,Mailed Check,DSL,82.39,4780.89,4,0,1,1,7,5180.27,0
+32,Male,0,1,0,54,Month-to-Month,Electronic Check,Fiber Optic,72.7,3370.99,2,1,0,4,2,3528.31,0
+49,Male,0,0,0,55,Two Year,Electronic Check,DSL,62.61,3421.75,2,0,1,2,7,3684.35,0
+49,Female,0,0,0,40,Two Year,Bank Transfer,None,33.07,1311.44,1,0,1,1,6,1538.07,0
+41,Male,0,1,1,15,One Year,Electronic Check,None,108.66,1577.38,2,0,1,2,10,1824.16,0
+58,Female,0,0,1,21,One Year,Bank Transfer,Fiber Optic,64.98,1362.8,2,0,1,2,9,1626.22,0
+69,Female,0,0,0,47,Month-to-Month,Credit Card,DSL,39.46,1727.9,3,0,1,2,9,2026.13,0
+66,Female,0,0,0,53,One Year,Mailed Check,DSL,56.78,2992.53,3,1,0,1,2,3118.48,0
+66,Male,0,0,0,9,Month-to-Month,Electronic Check,DSL,61.41,476.05,2,0,0,0,7,706.09,0
+69,Male,0,1,0,52,Month-to-Month,Credit Card,None,102.75,4834.62,4,0,1,3,5,5094.07,0
+29,Female,1,1,1,57,Two Year,Electronic Check,Fiber Optic,93.36,4703.2,3,1,0,4,6,4922.05,1
+56,Male,0,0,0,26,Month-to-Month,Electronic Check,DSL,96.93,2216.18,3,1,0,6,1,2326.62,1
+19,Male,0,0,0,41,Month-to-Month,Credit Card,Fiber Optic,21.1,753.61,1,0,1,4,7,938.07,1
+20,Female,0,0,0,35,Two Year,Electronic Check,None,61.62,2034.55,1,0,0,2,6,2174.57,0
+66,Female,0,0,1,63,Month-to-Month,Electronic Check,DSL,68.13,4151.4,1,1,0,1,4,4305.98,1
+54,Female,0,1,0,25,Two Year,Credit Card,None,21.92,513.34,2,0,1,4,1,617.08,0
+66,Female,0,1,1,38,Two Year,Electronic Check,None,45.98,1523.67,2,1,0,2,9,1740.68,0
+34,Female,0,1,0,2,One Year,Bank Transfer,None,96.03,186.62,2,0,0,3,4,285.2,1
+66,Male,0,1,0,7,Month-to-Month,Electronic Check,DSL,33.71,223.08,3,0,0,2,2,352.02,1
+19,Female,1,1,1,34,Month-to-Month,Mailed Check,DSL,73.53,2270.58,3,1,1,3,8,2557.31,0
+19,Male,0,1,0,17,Month-to-Month,Electronic Check,DSL,41.52,671.34,4,1,1,0,2,940.1,1
+45,Male,1,0,0,43,Month-to-Month,Mailed Check,DSL,21.21,810.78,2,1,1,2,5,1021.27,0
+40,Female,0,0,0,59,Month-to-Month,Mailed Check,DSL,44.12,2347.4,2,0,0,2,6,2578.39,0
+54,Female,0,1,0,51,Two Year,Electronic Check,Fiber Optic,117.59,5922.86,1,1,1,2,8,6221.2,0
+49,Male,0,0,0,54,Month-to-Month,Credit Card,Fiber Optic,100.15,4832.55,1,0,1,3,1,4997.47,1
+50,Female,1,1,1,24,One Year,Bank Transfer,None,115.96,2561.78,1,1,1,2,1,2641.52,0
+18,Male,1,1,0,25,Month-to-Month,Bank Transfer,DSL,68.79,1691.41,2,1,1,2,4,1850.87,0
+36,Female,0,1,1,71,One Year,Electronic Check,Fiber Optic,30.97,2102.47,2,0,0,3,5,2350.55,0
+19,Female,0,0,0,52,Two Year,Credit Card,Fiber Optic,74.8,3342.45,3,1,0,5,9,3627.94,0
+61,Male,0,1,0,70,Month-to-Month,Credit Card,Fiber Optic,65.44,3994.89,1,1,0,3,7,4235.82,1
+43,Male,0,0,0,33,Month-to-Month,Bank Transfer,None,104.44,2933.6,3,1,0,0,7,3155.61,0
+49,Female,0,1,1,49,One Year,Credit Card,Fiber Optic,29.81,1379.82,2,1,1,2,8,1638.17,0
+23,Female,1,0,1,29,One Year,Electronic Check,None,68.82,1830.43,1,0,1,3,5,2033.72,0
+49,Female,0,1,1,63,One Year,Electronic Check,DSL,35.0,1918.66,2,0,1,2,5,2127.02,0
+21,Male,0,1,0,22,Month-to-Month,Credit Card,Fiber Optic,52.47,1147.06,1,0,0,3,1,1195.21,0
+28,Female,0,0,0,26,Month-to-Month,Electronic Check,DSL,93.74,2265.29,2,0,0,2,9,2456.61,0
+34,Female,0,0,0,28,Two Year,Mailed Check,DSL,67.6,1677.56,2,1,0,0,6,1929.85,0
+55,Female,0,1,1,49,Two Year,Bank Transfer,DSL,57.59,2610.52,1,1,0,2,9,2886.71,0
+41,Female,0,0,0,71,Month-to-Month,Electronic Check,DSL,59.45,4018.1,1,1,0,1,3,4173.97,0
+22,Male,1,1,0,49,Two Year,Credit Card,DSL,65.94,2783.35,2,0,1,2,5,2915.61,0
+69,Male,0,0,0,20,Month-to-Month,Bank Transfer,DSL,98.5,1755.67,4,1,0,2,2,1960.3,1
+51,Male,0,1,0,63,Month-to-Month,Electronic Check,DSL,109.21,6681.01,2,1,1,4,10,6923.44,0
+23,Female,0,1,0,61,Month-to-Month,Bank Transfer,None,115.53,6476.14,3,1,0,0,5,6796.27,0
+39,Female,0,0,1,49,Month-to-Month,Credit Card,DSL,98.69,4506.91,2,0,1,2,8,4739.39,0
+28,Female,0,0,0,71,One Year,Mailed Check,Fiber Optic,51.54,3348.01,4,1,1,0,2,3667.81,0
+65,Male,0,1,1,1,Month-to-Month,Mailed Check,DSL,88.81,76.07,3,0,0,0,8,305.83,0
+33,Male,0,0,1,13,Month-to-Month,Electronic Check,None,63.76,725.16,2,0,1,1,4,839.7,1
+50,Male,1,0,0,51,One Year,Mailed Check,None,45.47,2126.1,2,0,1,2,10,2382.94,0
+26,Male,0,1,0,56,One Year,Electronic Check,Fiber Optic,104.09,5137.59,3,1,1,0,10,5512.62,0
+23,Female,0,0,0,62,One Year,Bank Transfer,Fiber Optic,23.84,1267.45,2,1,1,1,1,1428.75,0
+33,Male,1,0,1,32,Two Year,Electronic Check,DSL,110.18,3443.07,2,1,0,4,5,3646.43,0
+46,Male,0,1,0,30,Month-to-Month,Electronic Check,None,66.15,1978.9,1,1,1,3,1,2020.61,0
+20,Female,1,0,0,29,One Year,Electronic Check,None,83.72,2352.55,3,0,1,4,7,2579.56,0
+37,Male,0,0,0,49,One Year,Mailed Check,None,85.94,4118.7,3,1,0,2,8,4391.09,0
+53,Female,0,0,0,45,One Year,Electronic Check,Fiber Optic,109.51,4367.63,1,1,0,2,3,4512.86,0
+36,Female,1,1,0,30,Month-to-Month,Credit Card,DSL,83.67,2495.28,2,0,1,2,3,2612.26,0
+43,Female,1,1,0,16,Month-to-Month,Electronic Check,None,81.39,1145.37,2,1,0,1,7,1325.23,0
+20,Female,0,1,1,40,Two Year,Bank Transfer,DSL,26.67,1059.03,1,0,1,1,4,1116.56,0
+36,Female,0,0,1,19,Month-to-Month,Credit Card,Fiber Optic,71.84,1363.9,4,1,1,1,3,1524.38,0
+37,Male,0,0,0,18,Two Year,Bank Transfer,DSL,35.02,603.1,1,0,1,1,8,755.6,0
+49,Male,1,0,0,1,One Year,Bank Transfer,None,93.74,93.47,1,0,0,3,3,137.59,1
+24,Female,0,0,1,47,One Year,Bank Transfer,DSL,71.22,3131.21,2,1,0,2,7,3421.94,0
+69,Male,1,1,0,66,Two Year,Credit Card,DSL,88.02,5164.09,3,0,0,2,2,5368.18,0
+58,Female,0,0,1,38,One Year,Credit Card,Fiber Optic,24.17,840.9,1,0,1,2,1,998.46,0
+50,Male,0,0,0,51,Month-to-Month,Mailed Check,Fiber Optic,28.48,1363.93,2,0,1,0,6,1581.47,0
+57,Male,0,0,0,63,One Year,Credit Card,Fiber Optic,91.63,4970.07,2,0,1,1,8,5221.75,0
+56,Male,0,1,0,4,Two Year,Electronic Check,DSL,27.21,102.67,1,1,1,4,1,40.3,0
+35,Male,1,1,0,1,Month-to-Month,Bank Transfer,DSL,27.13,27.05,1,1,0,2,10,213.32,1
+57,Male,0,1,1,8,Month-to-Month,Mailed Check,Fiber Optic,21.21,149.07,2,1,0,4,9,323.51,0
+18,Male,1,1,0,29,Month-to-Month,Credit Card,None,115.65,3249.51,1,1,1,4,3,3364.41,1
+28,Male,0,0,0,55,Two Year,Bank Transfer,None,93.75,5085.02,4,0,0,2,3,5345.28,0
+45,Female,0,0,0,3,Month-to-Month,Credit Card,Fiber Optic,55.33,164.59,3,0,0,1,4,310.22,1
+42,Female,1,0,1,32,One Year,Mailed Check,None,49.65,1579.3,4,1,0,3,1,1759.68,0
+67,Female,0,1,0,10,Month-to-Month,Credit Card,Fiber Optic,54.97,510.24,1,1,0,3,9,751.34,0
+40,Male,0,1,1,34,Month-to-Month,Credit Card,Fiber Optic,97.47,3302.7,4,0,0,1,3,3506.74,0
+48,Male,0,1,0,55,One Year,Bank Transfer,Fiber Optic,86.14,4565.23,2,0,1,1,10,4957.4,0
+47,Female,1,1,0,32,Month-to-Month,Electronic Check,Fiber Optic,38.52,1077.64,2,1,1,4,4,1255.73,0
+59,Female,1,1,1,50,One Year,Credit Card,Fiber Optic,37.41,1723.73,1,1,1,1,1,1873.34,0
+52,Male,0,1,0,7,One Year,Mailed Check,Fiber Optic,29.84,200.05,1,1,1,4,4,286.23,0
+24,Female,1,1,0,8,Two Year,Credit Card,DSL,86.03,610.54,2,0,1,0,1,573.72,0
+33,Female,0,1,0,65,Month-to-Month,Credit Card,DSL,96.44,5930.67,2,1,1,3,5,6155.2,1
+43,Female,0,0,0,57,Two Year,Electronic Check,DSL,46.5,2517.95,1,0,0,3,5,2680.14,0
+65,Female,1,1,0,67,One Year,Bank Transfer,Fiber Optic,22.09,1294.15,2,1,1,3,7,1647.65,0
+69,Male,0,1,0,59,Two Year,Mailed Check,DSL,28.22,1556.36,1,1,0,2,8,1790.7,0
+66,Female,1,0,0,54,Month-to-Month,Bank Transfer,DSL,116.79,6090.62,2,1,0,1,4,6307.43,0
+19,Female,0,1,0,67,One Year,Bank Transfer,Fiber Optic,49.54,3069.69,2,0,0,0,7,3366.85,0
+18,Female,0,1,0,51,Two Year,Bank Transfer,Fiber Optic,96.92,4210.46,3,1,1,2,4,4390.2,0
+65,Female,0,0,0,8,Two Year,Credit Card,Fiber Optic,82.47,561.69,3,1,0,2,3,670.28,0
+29,Male,0,1,1,34,Month-to-Month,Electronic Check,Fiber Optic,58.19,1787.65,2,1,0,2,6,2018.33,0
+22,Female,0,0,1,35,Month-to-Month,Credit Card,None,40.57,1404.23,2,0,0,3,4,1478.96,1
+54,Female,0,1,0,32,Month-to-Month,Mailed Check,None,32.14,909.49,2,0,1,3,3,1060.94,1
+49,Female,0,1,0,46,Month-to-Month,Electronic Check,None,81.5,3543.38,3,1,1,1,9,3814.32,0
+26,Female,0,0,1,16,Month-to-Month,Bank Transfer,Fiber Optic,97.46,1377.4,2,1,1,2,5,1576.4,0
+58,Female,0,0,0,68,Month-to-Month,Electronic Check,DSL,84.39,5154.63,1,1,0,1,7,5431.43,0
+52,Male,0,1,0,37,Two Year,Mailed Check,None,73.03,2640.52,1,0,0,2,6,2753.73,0
+36,Female,0,0,1,54,Month-to-Month,Credit Card,DSL,24.2,1253.65,2,0,1,0,10,1555.0,0
+65,Female,0,0,0,14,One Year,Credit Card,DSL,116.85,1413.92,2,1,0,1,5,1585.06,0
+33,Male,1,1,0,55,Month-to-Month,Bank Transfer,Fiber Optic,99.87,5022.14,3,1,1,1,7,5304.98,0
+20,Female,0,0,1,48,Month-to-Month,Credit Card,DSL,49.28,2020.97,1,0,1,2,6,2222.77,1
+37,Male,1,0,0,7,Month-to-Month,Credit Card,None,118.0,761.68,2,0,1,1,10,974.91,0
+41,Female,0,1,0,7,Month-to-Month,Mailed Check,Fiber Optic,80.19,532.91,3,1,1,1,2,691.58,0
+50,Male,0,1,0,33,One Year,Electronic Check,Fiber Optic,78.24,2240.53,3,0,0,2,3,2439.11,0
+41,Male,1,1,0,23,Two Year,Credit Card,Fiber Optic,94.81,1948.03,2,1,0,4,2,2042.1,0
+69,Female,0,1,1,19,Month-to-Month,Mailed Check,Fiber Optic,101.18,1748.78,2,0,1,0,3,1892.5,0
+28,Male,0,0,0,19,Month-to-Month,Mailed Check,DSL,85.65,1607.71,2,1,0,1,1,1667.4,1
+66,Female,0,0,0,36,Month-to-Month,Bank Transfer,Fiber Optic,32.81,1179.96,4,0,0,4,8,1510.66,0
+25,Male,0,0,1,29,Two Year,Mailed Check,Fiber Optic,53.83,1337.43,1,1,0,2,6,1613.92,0
+53,Male,0,1,0,60,One Year,Bank Transfer,Fiber Optic,112.81,6525.95,4,0,0,1,2,6772.74,0
+55,Female,0,1,0,2,One Year,Credit Card,Fiber Optic,42.46,76.92,2,1,0,1,8,252.83,0
+57,Male,0,1,0,1,One Year,Bank Transfer,DSL,57.22,52.01,2,0,0,3,6,214.61,0
+37,Female,0,1,0,47,Two Year,Mailed Check,DSL,63.21,2861.36,1,1,1,1,7,3120.74,0
+52,Male,1,1,0,69,Month-to-Month,Electronic Check,DSL,63.94,4357.88,2,1,1,3,1,4548.01,0
+65,Male,0,0,1,20,Month-to-Month,Electronic Check,DSL,81.29,1613.83,2,1,1,3,7,1749.78,0
+42,Female,0,0,1,11,Two Year,Credit Card,None,114.31,1177.65,1,1,1,2,3,1327.38,0
+52,Female,1,0,0,2,One Year,Credit Card,None,44.07,79.64,2,1,0,2,8,270.89,0
+42,Male,0,0,0,67,One Year,Electronic Check,DSL,32.15,2085.41,4,1,0,4,6,2398.23,0
+46,Female,0,1,0,12,One Year,Bank Transfer,Fiber Optic,39.75,423.41,2,1,0,1,4,528.5,1
+35,Female,0,0,0,20,Month-to-Month,Credit Card,Fiber Optic,108.69,2031.66,3,1,1,1,8,2273.98,0
+63,Male,0,1,0,5,One Year,Mailed Check,DSL,84.58,382.21,1,0,1,2,9,464.63,0
+35,Male,0,1,1,37,One Year,Credit Card,DSL,48.59,1705.23,2,1,0,1,10,2008.87,0
+19,Female,0,0,0,38,Month-to-Month,Bank Transfer,None,101.59,3420.56,1,0,0,3,2,3565.95,0
+52,Male,1,0,0,9,One Year,Credit Card,Fiber Optic,106.14,839.42,2,0,1,3,6,986.61,0
+33,Female,1,0,0,53,Two Year,Mailed Check,None,104.65,5478.43,4,0,1,4,5,5701.02,0
+58,Female,1,0,0,44,Month-to-Month,Mailed Check,DSL,111.89,4259.87,2,0,1,1,5,4490.95,0
+53,Female,0,1,0,24,Month-to-Month,Mailed Check,Fiber Optic,45.22,1004.85,1,1,0,1,10,1254.34,1
+50,Female,0,0,0,30,Month-to-Month,Bank Transfer,DSL,95.5,2530.16,2,1,0,1,3,2655.43,0
+21,Female,0,1,0,59,One Year,Bank Transfer,DSL,66.05,3335.16,2,1,1,1,8,3660.52,0
+50,Female,0,1,0,14,Month-to-Month,Mailed Check,Fiber Optic,104.2,1247.86,2,1,1,2,8,1456.84,0
+31,Male,0,1,0,9,One Year,Mailed Check,DSL,92.85,732.27,3,1,1,0,5,904.31,0
+38,Female,0,1,0,40,Two Year,Bank Transfer,DSL,97.64,3827.55,3,1,1,1,8,4085.24,0
+65,Male,1,0,0,66,Month-to-Month,Bank Transfer,DSL,85.62,5042.72,2,0,1,2,10,5357.57,0
+37,Female,0,0,1,25,Two Year,Bank Transfer,DSL,37.74,936.49,2,1,1,4,8,1087.66,0
+25,Male,0,0,0,22,Two Year,Electronic Check,Fiber Optic,74.5,1536.14,1,1,0,0,3,1665.55,0
+24,Male,1,0,0,4,Month-to-Month,Bank Transfer,Fiber Optic,118.47,433.83,1,1,0,0,2,524.17,1
+20,Male,0,1,0,26,Month-to-Month,Mailed Check,DSL,113.74,2770.97,2,1,1,1,9,3054.71,0
+34,Female,0,1,1,58,Two Year,Electronic Check,DSL,24.32,1308.3,2,1,0,1,2,1516.2,0
+50,Male,0,0,0,29,Two Year,Bank Transfer,DSL,36.48,1019.64,2,0,1,4,9,1248.29,0
+65,Male,0,0,0,37,Month-to-Month,Mailed Check,Fiber Optic,33.17,1095.2,2,0,1,2,4,1258.48,1
+29,Female,1,0,0,70,Month-to-Month,Credit Card,DSL,92.6,5852.97,1,1,1,2,2,5998.01,1
+68,Male,0,1,0,18,Month-to-Month,Electronic Check,Fiber Optic,101.78,1802.94,2,1,0,2,10,2011.74,0
+39,Male,0,1,0,42,Two Year,Mailed Check,DSL,41.35,1722.75,1,1,0,5,1,1858.87,0
+39,Female,0,1,0,41,Month-to-Month,Credit Card,DSL,70.59,2847.55,1,0,1,3,4,3014.91,0
+63,Male,0,1,1,38,One Year,Mailed Check,None,104.07,3610.28,3,0,1,4,9,3887.58,0
+47,Male,0,0,0,34,Two Year,Bank Transfer,Fiber Optic,93.28,3067.03,1,1,1,3,9,3197.42,0
+55,Female,0,0,0,17,Month-to-Month,Bank Transfer,DSL,74.22,1162.63,2,1,0,0,4,1329.14,0
+55,Male,0,0,0,37,One Year,Credit Card,None,79.03,2703.72,1,1,0,3,9,2859.53,0
+62,Male,0,0,0,25,Month-to-Month,Bank Transfer,Fiber Optic,70.84,1559.72,3,0,1,2,6,1719.39,0
+68,Male,0,1,0,27,Two Year,Mailed Check,None,49.75,1260.87,2,0,1,3,1,1314.02,0
+25,Male,0,1,1,57,Month-to-Month,Credit Card,Fiber Optic,76.5,3828.17,1,1,1,3,10,4061.26,0
+44,Female,0,1,1,31,One Year,Mailed Check,Fiber Optic,88.89,2479.3,2,0,0,1,6,2714.64,0
+44,Female,1,0,0,6,One Year,Mailed Check,None,107.33,629.98,3,1,0,1,9,866.04,0
+51,Female,1,0,0,40,Month-to-Month,Mailed Check,DSL,83.63,2947.33,4,1,0,4,2,3099.6,0
+38,Female,0,0,0,12,Month-to-Month,Bank Transfer,Fiber Optic,96.11,992.63,1,0,1,0,6,1113.4,0
+47,Male,1,1,0,53,Month-to-Month,Bank Transfer,Fiber Optic,36.01,1642.01,3,1,1,2,2,1867.94,1
+50,Female,0,1,0,71,Month-to-Month,Mailed Check,DSL,66.16,4655.64,4,1,0,3,4,4975.55,0
+45,Female,0,0,1,10,Two Year,Electronic Check,DSL,20.93,193.82,4,0,0,1,8,449.17,0
+64,Male,0,1,1,45,Two Year,Mailed Check,DSL,44.67,1832.07,2,0,1,0,7,2041.17,0
+50,Male,0,1,0,17,Month-to-Month,Mailed Check,Fiber Optic,92.65,1530.37,2,0,0,3,9,1712.87,1
+22,Male,0,0,0,26,One Year,Credit Card,Fiber Optic,119.18,3022.37,2,1,1,2,7,3314.61,0
+65,Female,0,1,0,62,One Year,Mailed Check,Fiber Optic,29.92,1669.22,3,1,1,1,1,1839.79,0
+36,Male,1,0,0,46,Two Year,Bank Transfer,DSL,60.15,2639.74,2,1,0,2,2,2816.74,0
+21,Male,1,1,0,64,Month-to-Month,Credit Card,Fiber Optic,100.01,6180.9,2,1,0,1,6,6533.73,1
+52,Male,0,1,0,2,Month-to-Month,Electronic Check,None,40.4,76.61,2,1,1,0,7,234.67,0
+66,Female,0,1,0,54,Month-to-Month,Credit Card,DSL,75.51,3558.63,3,1,0,2,3,3854.98,0
+34,Female,0,0,0,65,One Year,Electronic Check,Fiber Optic,93.31,5952.23,3,1,0,0,9,6279.72,0
+61,Female,0,0,0,51,Month-to-Month,Credit Card,Fiber Optic,81.6,3873.88,1,0,1,3,7,4001.88,0
+45,Female,0,0,1,53,Month-to-Month,Credit Card,Fiber Optic,38.8,1835.07,3,1,1,2,6,2077.9,0
+47,Female,0,0,0,36,Month-to-Month,Electronic Check,Fiber Optic,55.54,1827.06,2,1,1,4,6,1978.75,1
+46,Female,0,1,0,26,One Year,Bank Transfer,None,98.38,2188.61,3,1,0,1,1,2268.8,0
+63,Female,1,1,0,29,Month-to-Month,Bank Transfer,DSL,75.42,1901.05,2,1,0,0,5,2077.35,0
+23,Male,0,0,0,21,Month-to-Month,Bank Transfer,None,20.52,415.77,2,0,0,0,10,707.41,1
+52,Male,0,0,0,11,Month-to-Month,Credit Card,DSL,96.1,898.54,4,1,0,4,3,1021.78,1
+58,Male,0,0,0,40,Month-to-Month,Mailed Check,DSL,23.53,858.83,1,0,1,0,7,1058.79,0
+54,Female,0,0,0,11,One Year,Credit Card,DSL,94.57,965.76,3,1,0,5,10,1232.58,0
+41,Female,1,0,0,36,Month-to-Month,Mailed Check,Fiber Optic,40.25,1243.52,2,1,1,0,3,1390.59,0
+46,Male,0,0,1,59,Month-to-Month,Mailed Check,Fiber Optic,115.81,6805.2,2,1,0,3,5,7052.96,0
+66,Male,1,1,0,39,One Year,Bank Transfer,DSL,56.79,1957.71,2,1,0,2,7,2112.41,0
+63,Female,1,0,0,54,Month-to-Month,Mailed Check,DSL,52.69,2548.3,2,1,1,1,3,2712.65,1
+48,Female,0,1,0,55,Month-to-Month,Credit Card,None,34.89,1718.6,2,0,0,1,10,2020.06,0
+52,Female,0,1,0,24,Two Year,Credit Card,None,50.56,1073.36,1,1,0,1,2,1219.72,1
+50,Female,1,0,1,22,Month-to-Month,Bank Transfer,Fiber Optic,107.67,2013.95,1,1,0,2,6,2121.45,0
+69,Female,1,1,0,69,Month-to-Month,Electronic Check,Fiber Optic,119.63,7919.35,1,1,0,3,8,8140.37,1
+38,Female,0,1,0,56,Month-to-Month,Credit Card,Fiber Optic,56.83,3166.65,4,0,0,2,4,3449.54,0
+49,Female,0,1,0,33,Month-to-Month,Mailed Check,DSL,64.86,1891.33,4,1,0,3,9,2199.65,0
+40,Female,0,0,0,36,One Year,Credit Card,None,92.21,3151.78,2,0,1,3,8,3332.36,0
+50,Male,0,0,1,20,One Year,Credit Card,DSL,108.62,2088.29,3,1,1,1,7,2292.41,0
+20,Female,0,1,0,62,One Year,Credit Card,Fiber Optic,79.3,4804.82,2,0,1,2,7,5117.29,0
+35,Female,1,1,0,26,Month-to-Month,Electronic Check,DSL,59.15,1404.71,2,1,0,2,3,1494.51,0
+42,Female,0,0,1,66,Month-to-Month,Mailed Check,Fiber Optic,61.26,3620.41,3,1,1,2,6,3926.07,0
+59,Male,0,0,1,40,Two Year,Bank Transfer,Fiber Optic,89.56,3219.84,4,0,0,4,5,3434.14,0
+48,Male,0,0,0,17,Two Year,Credit Card,Fiber Optic,20.32,330.55,2,1,1,1,1,485.65,0
+20,Female,0,0,0,1,Month-to-Month,Mailed Check,DSL,81.96,79.71,3,1,1,0,3,239.93,1
+57,Male,0,1,0,61,Month-to-Month,Mailed Check,Fiber Optic,55.55,2972.58,1,0,0,1,1,3164.8,0
+63,Male,1,0,0,43,Month-to-Month,Bank Transfer,DSL,99.42,3871.67,4,1,1,2,4,4096.17,0
+41,Male,0,0,1,42,Month-to-Month,Credit Card,DSL,29.3,1212.5,1,0,1,0,10,1509.48,0
+67,Female,0,1,0,25,Month-to-Month,Electronic Check,DSL,78.82,1913.36,2,0,1,1,3,2090.3,1
+49,Female,0,0,0,39,Month-to-Month,Mailed Check,Fiber Optic,68.1,2649.87,2,0,0,0,4,2868.65,0
+64,Female,0,1,1,35,One Year,Bank Transfer,Fiber Optic,84.23,2839.38,2,1,1,2,9,3073.08,0
+39,Female,0,1,0,3,One Year,Electronic Check,Fiber Optic,26.49,72.24,1,0,1,2,3,139.74,1
+40,Female,0,0,0,44,Month-to-Month,Mailed Check,Fiber Optic,78.0,3221.26,4,1,0,3,6,3415.15,0
+19,Female,0,1,1,51,Month-to-Month,Credit Card,Fiber Optic,76.15,3686.17,1,1,1,0,6,3978.53,0
+44,Female,0,1,1,12,Two Year,Mailed Check,Fiber Optic,76.07,786.66,2,0,0,5,7,901.5,0
+59,Male,0,0,1,19,Month-to-Month,Electronic Check,DSL,80.35,1422.34,1,1,0,5,9,1561.95,1
+19,Female,0,0,0,44,One Year,Electronic Check,DSL,87.65,3688.45,2,0,1,1,7,3878.74,0
+43,Female,1,1,1,59,Month-to-Month,Credit Card,Fiber Optic,100.5,5188.89,2,1,1,4,1,5368.81,1
+34,Female,0,1,0,49,One Year,Credit Card,Fiber Optic,46.98,2226.27,2,0,1,2,8,2505.44,0
+57,Female,0,1,0,61,Month-to-Month,Bank Transfer,None,102.5,5862.13,1,0,1,3,5,6047.31,0
+50,Female,0,0,1,17,Month-to-Month,Credit Card,None,69.83,1178.6,1,1,0,2,9,1264.21,0
+26,Female,0,1,0,57,Month-to-Month,Bank Transfer,DSL,27.71,1352.6,2,1,0,3,10,1618.14,0
+60,Female,0,0,1,55,Month-to-Month,Electronic Check,DSL,25.86,1265.56,3,0,1,2,5,1538.96,0
+65,Female,0,1,0,47,Month-to-Month,Electronic Check,Fiber Optic,53.42,2360.68,3,1,0,2,5,2609.74,0
+56,Male,0,1,0,12,One Year,Mailed Check,DSL,98.49,1057.17,1,0,1,2,2,1119.32,0
+46,Male,0,1,1,62,Month-to-Month,Mailed Check,DSL,90.77,5386.67,2,1,1,2,3,5578.71,0
+59,Female,1,1,0,8,Month-to-Month,Bank Transfer,None,98.86,762.29,1,1,0,0,10,895.15,1
+43,Female,0,1,0,21,One Year,Credit Card,DSL,71.73,1303.54,1,0,0,4,9,1509.09,0
+52,Male,0,1,0,70,One Year,Credit Card,None,64.02,4154.61,2,0,1,4,7,4362.01,0
+67,Female,0,0,1,25,Two Year,Mailed Check,Fiber Optic,34.75,804.75,2,0,1,1,1,911.58,0
+42,Female,1,1,0,12,One Year,Electronic Check,Fiber Optic,52.82,573.87,1,0,1,3,3,601.47,0
+41,Male,1,1,0,15,Month-to-Month,Bank Transfer,DSL,63.4,941.43,1,0,1,0,2,1071.18,0
+30,Female,0,0,0,59,One Year,Electronic Check,DSL,28.86,1658.68,1,1,0,2,1,1824.96,0
+24,Female,0,0,1,26,Two Year,Electronic Check,Fiber Optic,42.06,1043.89,3,1,0,0,9,1306.6,0
+53,Female,0,0,1,26,Two Year,Credit Card,DSL,79.82,1986.39,4,0,0,3,8,2276.04,0
+62,Male,0,1,1,47,Month-to-Month,Bank Transfer,DSL,93.57,4042.7,1,1,0,2,5,4162.03,1
+37,Male,0,1,0,32,Month-to-Month,Electronic Check,DSL,119.83,3789.12,1,1,0,1,2,3899.94,0
+18,Female,0,0,0,10,Month-to-Month,Mailed Check,DSL,113.31,1081.19,3,1,0,0,1,1164.0,0
+25,Male,0,1,0,16,One Year,Mailed Check,DSL,84.26,1293.35,4,1,0,0,7,1591.35,0
+63,Male,1,0,0,71,One Year,Credit Card,Fiber Optic,62.12,4319.02,2,1,0,4,2,4525.99,0
+33,Male,1,1,0,17,One Year,Mailed Check,DSL,83.62,1266.75,1,1,0,2,1,1351.75,0
+31,Female,0,0,1,23,Month-to-Month,Mailed Check,DSL,98.57,2201.5,1,0,1,2,2,2265.37,0
+29,Male,0,0,1,26,One Year,Electronic Check,Fiber Optic,31.83,727.68,2,0,1,3,7,944.47,0
+68,Male,1,0,0,7,Two Year,Mailed Check,None,60.99,385.01,2,0,0,5,7,469.33,0
+40,Male,0,0,0,14,Month-to-Month,Mailed Check,DSL,103.98,1310.65,1,0,1,3,10,1449.71,0
+32,Female,0,1,1,7,One Year,Electronic Check,DSL,58.38,407.34,2,1,0,0,6,564.33,0
+45,Male,0,1,0,9,Month-to-Month,Credit Card,Fiber Optic,77.19,679.76,1,0,1,0,5,765.37,0
+51,Male,0,0,0,48,Two Year,Credit Card,None,78.78,3611.94,3,1,0,2,3,3851.32,0
+19,Female,0,0,0,59,Two Year,Bank Transfer,Fiber Optic,38.45,2175.67,2,0,1,2,3,2359.73,0
+49,Male,0,0,0,39,One Year,Mailed Check,Fiber Optic,56.22,2048.55,1,1,0,2,9,2228.32,0
+40,Male,0,1,1,18,One Year,Electronic Check,DSL,53.45,954.46,2,1,1,3,4,1032.05,0
+39,Male,0,1,0,59,Two Year,Bank Transfer,Fiber Optic,22.62,1233.74,2,0,0,0,9,1574.64,0
+68,Female,0,0,0,17,Month-to-Month,Credit Card,DSL,22.42,345.72,4,0,1,0,4,457.96,0
+42,Female,0,1,0,14,Month-to-Month,Credit Card,Fiber Optic,103.17,1263.05,2,1,0,3,2,1310.61,1
+39,Male,1,0,1,31,One Year,Electronic Check,Fiber Optic,47.31,1419.58,1,0,0,2,4,1607.7,0
+39,Male,0,1,0,24,Month-to-Month,Bank Transfer,None,71.81,1654.79,3,0,1,3,6,1839.02,0
+66,Male,0,1,0,60,Month-to-Month,Bank Transfer,DSL,49.87,2715.88,1,0,0,1,6,2974.54,0
+69,Male,0,1,1,45,Two Year,Electronic Check,DSL,114.07,4382.58,4,1,1,3,5,4654.68,0
+59,Male,0,1,1,3,One Year,Electronic Check,Fiber Optic,45.93,134.46,2,1,0,3,1,177.83,0
+23,Male,0,1,1,37,Month-to-Month,Bank Transfer,Fiber Optic,62.97,1984.4,2,1,0,1,3,2087.04,1
+32,Female,0,1,1,43,Month-to-Month,Credit Card,Fiber Optic,107.27,4407.6,1,1,1,3,5,4515.57,1
+60,Male,0,1,0,40,Month-to-Month,Mailed Check,DSL,104.19,4149.01,2,1,0,4,6,4285.3,0
+54,Male,0,0,0,55,Month-to-Month,Credit Card,DSL,38.61,1944.43,3,1,0,2,1,2158.71,0
+50,Male,0,0,0,39,Month-to-Month,Electronic Check,Fiber Optic,100.26,3461.44,3,1,1,1,9,3781.22,0
+25,Female,0,0,0,15,One Year,Bank Transfer,DSL,65.82,943.59,1,0,1,4,3,973.44,1
+61,Male,0,1,1,4,Month-to-Month,Bank Transfer,None,68.3,265.71,1,0,1,1,10,440.56,0
+61,Female,0,0,1,25,Month-to-Month,Mailed Check,Fiber Optic,33.35,777.03,3,1,0,1,3,952.35,0
+22,Male,0,0,1,13,Month-to-Month,Bank Transfer,Fiber Optic,28.06,362.98,4,1,1,3,2,512.11,0
+56,Male,0,0,0,33,Two Year,Mailed Check,Fiber Optic,92.79,2626.49,1,0,0,1,8,2802.01,0
+21,Male,0,0,1,16,Month-to-Month,Credit Card,Fiber Optic,69.65,1031.62,2,0,0,4,3,1194.14,1
+23,Male,0,1,1,42,Month-to-Month,Credit Card,DSL,63.69,2562.01,2,1,1,3,6,2793.12,0
+62,Male,0,1,0,66,Month-to-Month,Bank Transfer,None,92.95,6008.3,3,1,0,0,2,6263.22,0
+49,Male,0,1,1,55,One Year,Bank Transfer,DSL,96.55,4656.5,1,0,0,2,7,4860.75,0
+69,Female,0,1,0,42,One Year,Electronic Check,Fiber Optic,35.89,1462.16,1,1,0,3,4,1572.82,0
+47,Male,0,1,0,34,Month-to-Month,Electronic Check,DSL,81.02,2569.86,3,1,1,2,9,2858.78,0
+64,Male,0,0,0,30,Month-to-Month,Bank Transfer,Fiber Optic,33.54,915.12,1,1,1,1,10,1126.17,0
+52,Male,1,0,0,13,Month-to-Month,Bank Transfer,DSL,95.14,1075.73,2,0,1,4,9,1262.08,0
+57,Female,1,1,0,13,One Year,Credit Card,DSL,85.7,1091.59,2,0,0,1,7,1196.62,0
+69,Male,0,0,0,18,One Year,Bank Transfer,None,115.66,1818.71,2,0,1,1,8,2003.52,0
+33,Female,0,0,1,32,Month-to-Month,Electronic Check,DSL,26.9,771.68,2,1,1,0,3,936.32,0
+30,Male,0,1,0,39,Month-to-Month,Credit Card,Fiber Optic,25.71,895.91,2,1,0,3,5,1117.62,1
+67,Male,0,0,1,46,Month-to-Month,Mailed Check,None,48.22,2175.34,1,0,0,0,2,2290.45,0
+59,Female,0,0,0,29,Month-to-Month,Electronic Check,DSL,46.17,1273.2,2,1,0,2,10,1461.77,0
+47,Female,0,0,0,62,One Year,Electronic Check,Fiber Optic,44.7,2686.88,3,0,0,1,7,3013.67,0
+36,Male,1,0,0,62,Month-to-Month,Credit Card,DSL,110.63,6087.9,3,0,1,1,8,6409.34,0
+34,Female,0,0,0,57,Month-to-Month,Mailed Check,DSL,44.95,2417.98,1,1,0,2,9,2608.1,0
+36,Female,0,0,0,16,Month-to-Month,Electronic Check,Fiber Optic,47.19,706.54,1,1,0,4,7,766.65,0
+45,Male,0,1,0,56,Two Year,Bank Transfer,None,95.94,5237.92,1,0,1,4,10,5464.04,0
+43,Male,0,1,0,10,Two Year,Electronic Check,DSL,64.97,640.55,2,1,1,3,10,837.2,0
+54,Male,1,0,0,30,Month-to-Month,Credit Card,Fiber Optic,97.67,2495.93,2,1,1,4,8,2751.5,0
+43,Female,1,1,1,25,Month-to-Month,Credit Card,Fiber Optic,26.54,631.06,2,1,0,1,9,822.81,0
+40,Male,1,0,0,5,Month-to-Month,Credit Card,None,68.76,294.9,1,1,0,2,6,426.45,0
+26,Male,0,0,0,65,Month-to-Month,Electronic Check,DSL,23.36,1415.65,1,0,0,1,10,1637.22,0
+29,Female,0,0,0,49,Month-to-Month,Mailed Check,Fiber Optic,26.27,1149.68,2,1,0,1,2,1342.12,1
+18,Female,0,1,0,3,One Year,Bank Transfer,Fiber Optic,110.64,297.41,2,1,0,4,2,413.67,0
+18,Male,0,0,0,45,One Year,Credit Card,Fiber Optic,33.92,1378.25,1,0,1,2,4,1543.92,1
+64,Female,0,1,1,14,Two Year,Mailed Check,None,73.24,967.11,2,0,0,0,9,1163.38,0
+51,Female,0,1,1,30,Month-to-Month,Bank Transfer,None,61.11,1650.17,1,1,0,3,7,1864.47,0
+49,Female,0,1,0,68,Two Year,Credit Card,DSL,54.73,3572.42,3,0,0,1,2,3832.38,0
+65,Male,0,1,0,18,One Year,Bank Transfer,Fiber Optic,109.98,1802.82,3,1,1,2,8,2034.96,0
+42,Male,0,1,0,62,Month-to-Month,Bank Transfer,DSL,22.18,1182.99,1,1,1,2,7,1381.28,0
+57,Male,0,0,1,37,Month-to-Month,Mailed Check,DSL,86.38,3092.39,1,0,1,0,9,3345.94,0
+62,Female,0,0,0,25,Month-to-Month,Bank Transfer,Fiber Optic,116.34,2596.89,2,0,0,2,8,2779.5,0
+18,Male,0,1,0,48,Month-to-Month,Credit Card,DSL,76.02,3338.49,1,1,0,5,3,3471.95,0
+33,Male,0,1,1,65,Month-to-Month,Mailed Check,Fiber Optic,113.68,7040.55,2,1,0,2,1,7227.49,0
+56,Female,0,0,1,53,One Year,Electronic Check,None,25.23,1203.3,3,1,0,3,2,1442.66,0
+22,Female,0,0,1,15,Month-to-Month,Electronic Check,DSL,61.88,796.85,2,1,1,0,2,893.81,0
+39,Male,1,0,1,49,Two Year,Mailed Check,None,46.02,2043.21,3,1,1,2,4,2265.24,0
+46,Female,0,0,1,68,Month-to-Month,Electronic Check,Fiber Optic,93.08,6276.7,2,1,1,1,6,6584.63,0
+20,Male,0,0,0,12,Two Year,Bank Transfer,Fiber Optic,118.13,1341.38,1,0,1,3,4,1415.94,0
+29,Male,0,1,0,59,Month-to-Month,Credit Card,None,45.65,2560.63,3,0,1,2,9,2882.77,0
+43,Male,1,1,1,37,One Year,Bank Transfer,DSL,85.42,2986.21,2,1,0,1,4,3153.94,0
+33,Female,0,0,0,61,Month-to-Month,Mailed Check,Fiber Optic,39.81,2136.63,2,1,1,2,6,2382.08,0
+68,Female,0,1,1,43,Month-to-Month,Credit Card,Fiber Optic,76.53,3003.67,1,1,0,1,6,3226.51,0
+54,Male,0,1,0,70,Two Year,Mailed Check,DSL,66.39,4473.68,1,1,1,2,10,4847.12,0
+39,Male,0,0,0,39,Month-to-Month,Mailed Check,None,117.2,3954.68,4,1,0,5,10,4185.54,1
+46,Male,0,0,0,56,One Year,Mailed Check,None,80.85,4037.16,1,1,0,3,1,4113.56,0
+31,Male,0,1,0,63,One Year,Bank Transfer,DSL,54.95,3086.06,4,0,1,4,8,3406.4,0
+45,Female,1,1,0,46,Month-to-Month,Credit Card,DSL,31.41,1321.76,4,1,0,2,3,1560.75,0
+22,Male,1,0,1,11,Month-to-Month,Credit Card,Fiber Optic,35.12,385.18,3,1,0,2,6,558.47,0
+64,Male,0,1,0,62,One Year,Credit Card,DSL,42.53,2268.03,2,1,0,0,3,2474.9,0
+66,Female,0,0,1,25,Month-to-Month,Bank Transfer,Fiber Optic,45.1,1046.1,2,0,0,2,2,1116.81,0
+47,Male,0,0,0,71,One Year,Electronic Check,DSL,105.06,6541.06,3,1,1,1,5,6813.63,0
+63,Male,1,0,0,52,Two Year,Bank Transfer,Fiber Optic,76.12,3940.83,1,1,1,1,1,4112.52,0
+69,Male,0,0,0,4,Month-to-Month,Bank Transfer,DSL,72.34,250.87,2,0,0,2,9,437.59,1
+22,Male,1,1,0,59,Month-to-Month,Mailed Check,DSL,31.48,1691.16,2,1,0,3,7,1971.18,0
+29,Male,0,1,1,20,One Year,Credit Card,Fiber Optic,106.01,2036.84,2,1,1,1,3,2123.7,0
+33,Female,0,0,1,63,Month-to-Month,Credit Card,Fiber Optic,92.28,5556.0,2,0,0,2,4,5839.77,1
+43,Female,1,1,1,54,Month-to-Month,Electronic Check,None,26.77,1320.41,2,1,0,1,6,1545.93,1
+43,Female,0,1,1,57,Month-to-Month,Electronic Check,None,90.78,4667.25,2,0,0,2,3,4885.26,1
+65,Female,0,0,0,41,One Year,Mailed Check,DSL,74.35,2772.91,3,0,1,1,7,3034.91,0
+38,Male,0,1,1,3,Month-to-Month,Credit Card,DSL,28.17,75.18,1,0,0,1,6,169.58,1
+56,Female,0,0,1,6,Month-to-Month,Electronic Check,None,65.83,347.9,4,1,0,3,9,602.21,0
+53,Female,0,1,1,5,One Year,Electronic Check,None,68.47,315.8,2,1,0,3,5,454.82,0
+50,Female,0,0,0,5,Month-to-Month,Credit Card,None,36.58,162.83,3,1,0,1,4,420.35,0
+47,Female,0,1,1,54,Month-to-Month,Bank Transfer,DSL,114.57,5525.53,2,1,1,0,3,5764.1,0
+54,Female,1,0,0,47,Two Year,Electronic Check,None,105.0,4680.91,3,0,0,3,10,5009.88,0
+40,Female,1,1,1,49,One Year,Credit Card,DSL,86.9,4238.0,1,0,0,3,1,4396.8,0
+27,Female,0,1,0,9,Two Year,Electronic Check,Fiber Optic,66.23,560.63,3,1,0,3,3,704.9,0
+22,Female,0,0,0,20,Month-to-Month,Mailed Check,None,61.18,1054.19,1,0,0,0,3,1167.64,1
+53,Male,0,0,0,61,One Year,Electronic Check,DSL,85.1,4471.29,3,1,1,0,7,4801.32,0
+51,Female,0,0,0,35,Month-to-Month,Credit Card,None,74.54,2589.89,4,1,1,0,7,2919.08,0
+69,Male,0,1,0,50,Month-to-Month,Electronic Check,DSL,26.23,1173.26,1,1,0,4,1,1333.89,1
+48,Female,1,0,1,62,Month-to-Month,Mailed Check,None,71.25,3815.88,1,0,0,1,3,3944.45,0
+27,Female,1,1,0,17,Month-to-Month,Mailed Check,DSL,100.64,1607.98,3,1,0,3,8,1746.37,0
+36,Female,0,0,0,3,Two Year,Electronic Check,None,65.92,186.6,1,1,1,0,9,411.54,0
+49,Male,0,0,0,32,Month-to-Month,Electronic Check,DSL,25.2,763.88,3,0,1,0,7,990.98,0
+18,Male,0,0,0,13,One Year,Mailed Check,Fiber Optic,98.63,1141.29,1,1,0,4,7,1195.97,0
+22,Female,0,0,0,68,One Year,Mailed Check,Fiber Optic,40.14,2326.28,1,0,1,1,8,2532.2,1
+62,Male,0,1,0,14,One Year,Bank Transfer,Fiber Optic,45.86,638.67,4,0,1,2,6,928.74,0
+21,Female,0,1,0,11,Month-to-Month,Bank Transfer,DSL,36.47,356.09,2,0,1,4,3,478.19,1
+33,Male,0,0,0,56,One Year,Mailed Check,Fiber Optic,53.02,2824.83,3,0,0,1,1,3000.03,0
+41,Male,0,1,0,67,Month-to-Month,Electronic Check,DSL,95.68,6128.46,2,1,0,0,7,6397.31,0
+33,Male,1,0,0,29,Month-to-Month,Credit Card,Fiber Optic,71.94,1964.22,2,0,0,1,1,2089.41,1
+19,Female,0,1,0,9,Two Year,Electronic Check,DSL,40.49,326.85,2,0,1,2,1,434.23,0
+66,Male,0,0,1,67,Month-to-Month,Electronic Check,None,107.78,6431.72,2,0,1,1,9,6738.96,0
+45,Male,0,1,0,25,Month-to-Month,Bank Transfer,DSL,107.96,2536.12,2,0,1,1,10,2754.68,1
+49,Female,1,1,0,42,Two Year,Bank Transfer,DSL,107.06,4406.2,2,0,0,1,7,4690.6,0
+44,Male,0,0,0,9,Month-to-Month,Bank Transfer,DSL,43.88,391.76,2,0,0,3,4,498.73,1
+37,Female,0,1,0,40,One Year,Mailed Check,Fiber Optic,65.12,2255.46,1,1,0,1,6,2437.79,0
+41,Female,1,0,0,25,Month-to-Month,Mailed Check,DSL,118.5,2586.93,3,1,1,1,1,2755.61,1
+29,Male,0,0,0,5,Month-to-Month,Electronic Check,Fiber Optic,97.2,481.97,1,1,0,3,7,511.52,1
+67,Female,0,0,0,11,Month-to-Month,Electronic Check,None,22.72,240.04,2,1,0,1,6,421.01,0
+52,Male,0,0,0,59,Month-to-Month,Credit Card,Fiber Optic,26.52,1537.22,1,1,1,2,4,1741.66,0
+50,Male,1,0,0,38,Month-to-Month,Electronic Check,Fiber Optic,66.39,2221.08,2,1,0,0,7,2406.92,1
+50,Female,0,0,0,5,One Year,Electronic Check,DSL,110.92,520.29,3,1,0,1,3,577.64,0
+68,Male,1,0,1,48,One Year,Bank Transfer,Fiber Optic,73.87,3386.81,1,0,0,3,1,3475.24,0
+60,Male,0,0,0,18,Two Year,Bank Transfer,DSL,69.78,1195.77,1,1,1,1,4,1319.09,0
+54,Female,0,1,0,70,Month-to-Month,Bank Transfer,Fiber Optic,30.55,1948.65,1,0,1,4,3,2135.04,1
+29,Female,0,1,1,37,One Year,Bank Transfer,DSL,85.68,2701.96,2,0,1,2,1,2899.12,0
+20,Male,0,0,1,60,One Year,Bank Transfer,Fiber Optic,102.21,5748.94,3,1,0,0,2,5996.28,0
+18,Female,0,0,0,48,Two Year,Credit Card,DSL,58.04,2473.8,1,0,1,4,5,2578.85,1
+50,Female,0,0,1,28,Month-to-Month,Credit Card,None,97.56,2506.42,3,0,1,2,8,2742.38,0
+57,Female,0,1,0,69,One Year,Credit Card,DSL,116.45,7983.92,2,0,1,1,1,8134.97,0
+27,Female,0,1,0,40,Two Year,Bank Transfer,Fiber Optic,40.38,1469.6,2,0,1,1,4,1652.44,0
+60,Male,1,0,0,45,Month-to-Month,Mailed Check,DSL,72.33,3176.64,4,0,0,2,4,3483.0,0
+61,Male,0,0,0,62,Two Year,Bank Transfer,Fiber Optic,48.71,2652.43,2,1,0,1,5,2919.8,0
+46,Female,1,0,0,58,Month-to-Month,Bank Transfer,None,99.29,5475.88,2,1,0,2,7,5708.05,0
+30,Male,0,0,0,67,One Year,Credit Card,Fiber Optic,77.76,5191.95,1,1,1,2,8,5479.64,0
+29,Female,1,1,0,56,Two Year,Bank Transfer,Fiber Optic,83.46,4044.13,1,0,1,1,6,4235.02,0
+48,Female,1,1,0,40,One Year,Credit Card,None,99.79,3397.84,1,1,1,1,1,3402.3,0
+63,Male,0,0,0,40,Month-to-Month,Bank Transfer,Fiber Optic,59.6,2181.45,1,1,0,5,7,2297.11,1
+19,Male,1,1,0,33,Month-to-Month,Electronic Check,Fiber Optic,111.51,3178.98,2,0,0,1,3,3358.32,1
+68,Male,0,0,0,6,Two Year,Mailed Check,Fiber Optic,73.3,423.2,2,1,0,6,6,556.09,0
+67,Male,1,0,0,19,Month-to-Month,Mailed Check,Fiber Optic,35.8,671.48,2,1,1,4,8,918.19,1
+52,Female,1,1,1,40,Month-to-Month,Credit Card,DSL,89.59,3279.36,1,1,0,2,7,3488.01,0
+40,Female,0,1,0,59,One Year,Electronic Check,None,99.33,5208.83,1,0,1,1,10,5550.72,0
+34,Male,0,0,0,59,Month-to-Month,Mailed Check,Fiber Optic,51.68,2790.43,2,1,0,1,6,3073.63,0
+43,Female,0,0,1,48,Month-to-Month,Credit Card,DSL,105.72,4864.05,4,1,0,3,9,5222.55,0
+25,Male,0,1,0,41,Month-to-Month,Bank Transfer,Fiber Optic,110.61,3860.92,1,1,1,2,9,4131.99,0
+46,Male,0,1,1,13,Month-to-Month,Bank Transfer,DSL,47.69,581.79,3,1,0,1,1,722.27,1
+43,Male,0,0,0,45,One Year,Electronic Check,DSL,118.35,5016.82,2,1,0,4,1,5184.81,0
+27,Female,0,0,0,53,One Year,Mailed Check,Fiber Optic,34.07,1707.58,2,1,0,2,1,1840.64,0
+43,Female,1,0,0,42,One Year,Bank Transfer,None,40.2,1496.43,2,0,0,1,8,1653.37,0
+51,Male,0,1,0,63,Two Year,Credit Card,None,38.42,2316.64,1,1,1,3,10,2618.67,0
+68,Male,1,1,0,27,Two Year,Bank Transfer,None,109.4,2551.22,1,0,1,2,7,2735.21,0
+58,Male,1,0,1,38,One Year,Bank Transfer,None,85.43,2856.42,2,1,0,4,3,2962.41,0
+24,Male,0,1,1,60,Month-to-Month,Mailed Check,DSL,35.21,2073.77,2,1,1,4,2,2193.27,1
+21,Female,0,1,0,7,One Year,Mailed Check,DSL,64.03,430.64,4,0,0,1,4,619.87,0
+67,Female,0,0,1,5,Month-to-Month,Credit Card,None,81.53,347.34,2,1,1,4,3,451.02,0
+62,Male,0,0,0,45,One Year,Electronic Check,DSL,28.35,1131.92,1,0,1,0,7,1377.72,0
+28,Male,0,1,0,58,One Year,Electronic Check,Fiber Optic,108.24,5538.14,3,0,1,3,10,5823.35,0
+46,Female,0,1,0,31,Month-to-Month,Bank Transfer,Fiber Optic,100.36,2770.86,1,0,0,3,8,2921.04,0
+53,Male,1,1,1,23,Two Year,Credit Card,DSL,70.52,1438.9,2,0,0,2,6,1641.68,0
+42,Female,0,1,0,42,Month-to-Month,Electronic Check,None,116.71,4212.52,2,0,0,3,3,4374.43,0
+38,Female,0,0,0,10,One Year,Electronic Check,Fiber Optic,61.78,567.66,4,0,1,1,6,830.07,1
+53,Male,0,0,1,32,Month-to-Month,Bank Transfer,Fiber Optic,118.41,3637.21,3,1,1,4,2,3768.28,0
+27,Female,1,1,0,53,Two Year,Credit Card,None,86.79,4328.52,2,1,0,3,7,4599.1,0
+54,Female,1,0,0,30,Month-to-Month,Electronic Check,Fiber Optic,83.47,2381.23,2,1,1,0,10,2649.64,0
+26,Female,1,1,0,39,Month-to-Month,Mailed Check,DSL,36.6,1230.66,4,0,0,2,7,1484.75,1
+41,Female,0,1,0,31,Month-to-Month,Mailed Check,Fiber Optic,108.19,3329.49,1,1,0,1,4,3508.62,1
+52,Male,0,1,0,2,Month-to-Month,Bank Transfer,None,62.75,122.46,1,1,0,0,8,236.76,0
+66,Female,1,0,1,12,Month-to-Month,Bank Transfer,Fiber Optic,36.22,421.93,1,0,0,3,4,508.9,1
+52,Female,0,1,0,39,One Year,Bank Transfer,Fiber Optic,21.26,807.12,1,1,0,1,7,1017.22,0
+65,Female,0,1,0,66,Month-to-Month,Bank Transfer,Fiber Optic,75.98,4964.06,2,0,1,1,4,5201.25,0
+53,Male,0,1,0,13,Month-to-Month,Electronic Check,DSL,72.74,880.98,2,1,0,1,5,1071.61,0
+35,Male,0,0,0,46,Month-to-Month,Credit Card,None,91.94,3721.91,2,1,0,4,7,3961.81,0
+66,Male,0,0,0,27,Two Year,Bank Transfer,None,109.03,2774.59,1,0,1,3,10,2996.73,0
+56,Female,0,0,1,17,One Year,Bank Transfer,DSL,27.94,456.66,3,1,0,0,3,628.4,0
+49,Male,0,0,0,60,One Year,Electronic Check,DSL,93.15,5369.28,2,0,1,1,10,5763.53,0
+41,Male,0,0,0,64,One Year,Bank Transfer,None,38.74,2301.38,2,0,0,4,5,2582.97,0
+40,Male,0,1,0,35,Month-to-Month,Bank Transfer,None,105.82,3186.18,2,1,1,2,3,3377.96,1
+49,Female,0,1,0,70,Month-to-Month,Credit Card,None,101.91,6460.76,2,1,1,1,5,6755.96,0
+54,Male,0,1,1,30,Month-to-Month,Mailed Check,None,74.08,2195.99,1,1,0,2,3,2286.9,0
+29,Male,0,1,1,71,Two Year,Bank Transfer,Fiber Optic,91.02,6059.6,1,1,1,1,10,6369.64,0
+66,Male,0,0,0,63,Two Year,Electronic Check,Fiber Optic,51.44,3016.3,3,0,1,3,7,3332.73,1
+30,Female,0,1,1,28,Month-to-Month,Credit Card,Fiber Optic,67.12,1673.25,4,1,1,3,1,1876.31,0
+40,Female,0,0,0,60,Month-to-Month,Electronic Check,DSL,102.16,5548.93,2,0,0,6,9,5839.61,0
+42,Male,0,0,0,37,Month-to-Month,Credit Card,Fiber Optic,65.93,2401.12,1,0,0,1,9,2653.36,0
+52,Male,0,0,0,22,Month-to-Month,Credit Card,Fiber Optic,55.78,1165.76,2,1,1,3,5,1394.79,1
+58,Male,1,1,0,68,One Year,Bank Transfer,Fiber Optic,69.42,4570.01,3,0,1,1,9,4915.59,0
+47,Female,0,1,1,20,Month-to-Month,Bank Transfer,Fiber Optic,102.82,1888.09,3,0,0,4,10,2168.62,0
+34,Female,0,0,0,68,Two Year,Bank Transfer,Fiber Optic,53.52,3437.51,1,0,0,2,6,3709.17,0
+66,Male,0,1,0,64,Month-to-Month,Mailed Check,DSL,37.38,2122.6,1,0,0,3,5,2343.36,0
+37,Female,1,0,1,17,Two Year,Mailed Check,DSL,91.2,1481.9,3,0,0,1,3,1660.12,1
+65,Male,0,0,0,12,One Year,Electronic Check,DSL,102.6,1125.49,2,0,0,2,8,1327.9,0
+42,Female,0,1,1,22,One Year,Bank Transfer,DSL,30.06,606.02,1,0,0,2,4,691.69,0
+39,Male,0,1,0,17,One Year,Mailed Check,None,43.99,708.49,1,1,0,2,10,918.52,0
+30,Female,0,1,0,10,One Year,Bank Transfer,DSL,34.2,338.73,2,1,0,1,3,483.66,0
+36,Male,0,1,1,65,One Year,Mailed Check,DSL,54.79,3061.34,3,1,1,4,6,3344.22,0
+66,Female,0,1,0,22,One Year,Mailed Check,Fiber Optic,65.04,1393.26,4,1,0,1,8,1593.58,0
+53,Male,0,1,1,50,One Year,Credit Card,Fiber Optic,94.88,4240.46,2,0,0,1,9,4462.01,0
+29,Male,0,1,0,14,Two Year,Bank Transfer,DSL,85.11,1092.15,2,0,0,2,6,1217.42,1
+58,Male,1,1,1,64,One Year,Bank Transfer,Fiber Optic,82.09,4482.97,1,0,1,2,5,4691.49,0
+36,Male,0,1,0,47,One Year,Mailed Check,Fiber Optic,55.24,2324.08,2,1,1,5,2,2427.5,0
+29,Female,0,1,0,29,Two Year,Bank Transfer,DSL,104.14,2794.75,2,1,1,0,2,2968.59,0
+26,Male,1,0,1,36,Month-to-Month,Mailed Check,DSL,67.13,2074.54,2,1,0,0,9,2389.22,1
+24,Female,1,1,0,52,Month-to-Month,Bank Transfer,None,117.91,5663.28,2,0,1,2,2,5890.63,1
+45,Female,1,0,1,7,Month-to-Month,Credit Card,None,83.41,577.49,1,0,0,1,2,654.96,1
+31,Male,1,0,1,29,One Year,Bank Transfer,Fiber Optic,32.63,819.29,1,1,0,4,3,955.66,0
+48,Male,1,1,1,11,Two Year,Credit Card,DSL,87.62,929.76,2,0,1,4,3,994.26,1
+69,Male,0,0,1,33,Month-to-Month,Electronic Check,Fiber Optic,52.51,1579.39,1,1,1,2,4,1709.32,0
+36,Male,1,1,0,6,One Year,Bank Transfer,Fiber Optic,88.63,504.27,1,1,1,1,7,594.59,0
+64,Female,1,1,0,32,One Year,Bank Transfer,DSL,26.96,766.99,4,1,1,1,9,1124.27,0
+33,Female,0,0,0,51,Month-to-Month,Bank Transfer,Fiber Optic,37.49,1670.93,2,1,1,4,2,1901.57,1
+22,Female,0,0,0,58,One Year,Credit Card,Fiber Optic,105.57,5351.98,2,1,0,1,4,5564.04,0
+52,Female,1,1,0,26,Two Year,Bank Transfer,DSL,42.72,955.86,3,1,0,8,9,1066.05,0
+29,Male,0,0,0,46,Month-to-Month,Bank Transfer,Fiber Optic,103.7,4187.51,4,1,0,0,2,4391.29,0
+42,Female,1,0,0,29,One Year,Mailed Check,None,47.93,1319.96,2,0,1,1,10,1551.95,0
+69,Male,0,0,0,4,One Year,Electronic Check,DSL,84.29,331.18,3,1,0,3,1,361.13,0
+38,Male,0,1,0,13,Month-to-Month,Credit Card,None,89.42,1130.05,2,1,1,1,10,1314.84,0
+53,Female,0,1,1,39,Month-to-Month,Mailed Check,DSL,71.27,2648.25,2,0,0,3,8,2884.43,1
+40,Female,0,1,0,15,Two Year,Credit Card,None,50.53,656.81,2,0,0,2,9,888.2,0
+33,Female,0,0,0,29,Month-to-Month,Mailed Check,DSL,41.26,1068.96,2,0,0,2,7,1189.38,0
+56,Female,0,1,1,29,Month-to-Month,Electronic Check,DSL,23.32,606.27,2,1,0,1,8,812.98,0
+62,Female,0,1,0,32,Month-to-Month,Mailed Check,Fiber Optic,50.39,1431.07,2,1,1,2,4,1596.58,1
+59,Female,0,0,1,2,One Year,Credit Card,Fiber Optic,85.32,158.23,1,0,0,0,4,209.56,1
+56,Male,0,1,0,47,One Year,Bank Transfer,None,113.83,4977.29,2,0,0,1,2,5160.74,0
+31,Male,0,1,0,22,One Year,Bank Transfer,DSL,107.12,2129.3,1,1,0,0,8,2318.59,0
+48,Male,0,1,0,27,Month-to-Month,Electronic Check,DSL,96.61,2355.63,2,1,0,5,2,2431.69,1
+22,Female,0,0,1,67,Two Year,Credit Card,Fiber Optic,98.84,6451.98,2,1,0,4,9,6706.4,0
+52,Male,0,0,0,56,Month-to-Month,Credit Card,Fiber Optic,86.5,4690.9,3,0,0,3,4,4933.84,0
+40,Male,0,0,1,21,Month-to-Month,Credit Card,DSL,46.03,866.26,3,1,1,1,1,972.72,0
+46,Male,0,0,0,47,Month-to-Month,Electronic Check,Fiber Optic,110.72,5136.55,3,1,0,2,4,5291.23,0
+60,Male,0,1,0,59,Month-to-Month,Bank Transfer,Fiber Optic,87.07,5100.77,2,0,0,1,3,5314.65,1
+28,Male,0,0,0,6,Two Year,Mailed Check,None,76.04,410.16,3,0,1,4,6,512.6,0
+35,Male,1,1,0,19,Two Year,Electronic Check,None,31.1,533.68,2,0,0,1,7,660.83,0
+64,Female,1,0,0,57,Month-to-Month,Mailed Check,DSL,64.71,3414.95,1,0,0,0,8,3684.13,0
+29,Female,1,0,1,69,Two Year,Bank Transfer,Fiber Optic,66.04,4516.52,1,1,1,3,2,4678.0,1
+26,Female,0,1,0,3,One Year,Electronic Check,DSL,106.46,313.45,1,0,0,1,6,394.8,0
+27,Male,0,0,0,1,Two Year,Bank Transfer,Fiber Optic,74.66,64.61,2,0,1,3,6,195.77,0
+61,Female,0,1,0,58,Month-to-Month,Mailed Check,Fiber Optic,58.04,3059.68,2,1,0,0,10,3402.64,1
+34,Female,0,0,1,38,One Year,Credit Card,None,117.68,4172.25,3,0,1,2,5,4402.84,0
+55,Male,1,0,1,15,Month-to-Month,Credit Card,Fiber Optic,31.07,431.32,1,1,1,2,10,629.46,0
+24,Female,0,1,1,34,Two Year,Mailed Check,None,62.25,1860.57,1,0,0,1,10,2034.35,0
+63,Male,0,1,1,61,Month-to-Month,Credit Card,None,24.2,1444.94,4,1,0,3,7,1813.67,0
+30,Female,0,0,1,35,One Year,Mailed Check,None,93.99,3130.24,1,0,0,3,3,3267.54,0
+57,Male,1,0,1,64,Month-to-Month,Electronic Check,None,111.81,6981.85,2,1,0,1,4,7181.82,0
+59,Male,1,1,1,25,Month-to-Month,Electronic Check,Fiber Optic,48.0,1174.58,2,1,1,1,10,1424.11,0
+26,Female,0,1,0,24,One Year,Electronic Check,DSL,105.83,2444.05,2,1,1,3,9,2664.18,0
+67,Male,1,1,0,12,Two Year,Credit Card,DSL,49.22,540.96,1,1,0,1,4,643.39,0
+44,Female,0,0,0,18,One Year,Bank Transfer,DSL,111.08,1882.64,1,1,1,0,3,2065.36,0
+19,Male,1,1,0,15,Two Year,Credit Card,Fiber Optic,95.4,1250.77,1,0,0,1,2,1252.96,0
+22,Female,1,0,0,27,Month-to-Month,Credit Card,Fiber Optic,100.49,2580.41,2,1,1,3,5,2680.36,0
+46,Female,1,0,0,60,One Year,Bank Transfer,Fiber Optic,21.8,1146.97,2,1,1,4,4,1255.01,0
+54,Male,0,1,1,46,Month-to-Month,Bank Transfer,None,116.28,5103.33,1,1,1,2,8,5328.53,0
+55,Female,0,0,0,17,Month-to-Month,Bank Transfer,None,92.67,1393.34,2,0,0,0,7,1614.1,0
+36,Female,0,0,1,53,One Year,Bank Transfer,DSL,50.48,2321.3,3,0,1,2,6,2601.76,0
+25,Female,0,0,1,8,One Year,Credit Card,DSL,102.94,720.41,1,1,0,1,2,774.85,0
+65,Male,1,0,1,27,One Year,Mailed Check,Fiber Optic,48.15,1105.43,2,0,1,3,3,1250.69,0
+62,Male,0,1,1,46,One Year,Electronic Check,DSL,107.28,4726.68,2,0,0,2,10,4996.82,0
+18,Female,0,1,1,50,One Year,Mailed Check,Fiber Optic,31.26,1500.26,1,0,0,2,9,1774.89,0
+39,Female,0,0,0,71,Month-to-Month,Credit Card,Fiber Optic,90.37,5949.42,2,1,1,2,9,6310.71,0
+69,Male,0,1,0,3,Month-to-Month,Bank Transfer,Fiber Optic,74.07,194.26,2,1,1,0,5,298.01,1
+34,Male,0,1,0,64,One Year,Electronic Check,None,29.65,1636.74,3,1,0,3,3,1858.23,0
+24,Female,0,1,1,44,Month-to-Month,Electronic Check,None,44.19,1658.29,3,0,1,2,2,1841.26,0
+42,Male,0,0,1,53,Month-to-Month,Mailed Check,DSL,21.24,984.85,2,0,1,0,8,1327.87,0
+62,Male,0,1,1,24,Month-to-Month,Credit Card,Fiber Optic,66.88,1578.84,3,0,1,2,6,1754.3,1
+21,Female,1,1,0,60,One Year,Credit Card,Fiber Optic,50.13,2665.6,2,1,1,2,10,3019.51,0
+53,Male,0,0,0,3,Month-to-Month,Credit Card,DSL,79.84,216.32,2,1,0,2,7,308.68,1
+23,Male,1,0,0,20,One Year,Electronic Check,DSL,49.72,860.95,2,0,1,2,1,1005.69,0
+48,Male,0,0,0,46,One Year,Mailed Check,Fiber Optic,49.99,2031.31,1,1,0,3,1,2172.39,1
+36,Female,0,1,0,15,Month-to-Month,Electronic Check,DSL,94.32,1312.77,3,1,0,1,10,1566.54,0
+61,Male,0,0,0,25,One Year,Electronic Check,DSL,24.81,583.76,2,0,1,2,2,740.43,0
+56,Female,0,1,1,71,One Year,Bank Transfer,Fiber Optic,110.29,6944.19,2,0,1,2,10,7256.15,0
+44,Male,0,0,0,17,One Year,Mailed Check,Fiber Optic,105.23,1536.07,4,1,1,3,3,1668.16,0
+27,Male,0,1,0,9,One Year,Bank Transfer,DSL,86.78,709.68,1,0,1,2,1,820.94,0
+43,Female,0,0,1,38,Month-to-Month,Credit Card,DSL,79.32,2667.92,2,1,1,4,5,2817.27,0
+36,Female,0,1,0,48,One Year,Electronic Check,None,109.23,4629.25,1,1,0,2,3,4807.33,1
+56,Female,0,1,0,60,Month-to-Month,Mailed Check,DSL,38.53,2297.88,3,1,1,1,1,2557.23,0
+20,Female,0,0,0,63,Two Year,Credit Card,None,27.9,1656.54,3,1,0,1,8,2014.79,0
+62,Male,0,0,0,2,Two Year,Mailed Check,Fiber Optic,43.95,82.06,2,1,1,0,6,260.03,0
+30,Female,1,0,0,11,One Year,Electronic Check,DSL,99.46,998.18,2,1,1,2,9,1222.39,0
+67,Female,0,1,0,64,Month-to-Month,Mailed Check,DSL,23.47,1373.41,2,1,1,4,3,1608.71,1
+45,Female,0,1,0,21,Month-to-Month,Credit Card,DSL,78.28,1530.68,3,1,0,1,9,1800.39,0
+37,Male,1,0,0,18,Month-to-Month,Bank Transfer,DSL,119.54,2053.74,2,0,1,0,9,2283.15,0
+45,Male,0,0,0,64,Month-to-Month,Electronic Check,DSL,105.57,6454.61,2,0,1,2,1,6582.85,1
+25,Female,1,0,1,38,Month-to-Month,Bank Transfer,Fiber Optic,72.14,2400.72,4,1,1,0,3,2654.45,1
+58,Female,0,1,0,32,One Year,Electronic Check,DSL,26.36,780.27,1,1,0,0,6,1005.4,0
+56,Female,1,1,1,11,Month-to-Month,Credit Card,Fiber Optic,103.14,1034.47,1,0,1,3,8,1132.44,0
+18,Female,0,1,0,45,Two Year,Electronic Check,Fiber Optic,79.9,3525.67,2,0,1,2,4,3706.51,0
+20,Male,1,0,0,33,Month-to-Month,Bank Transfer,DSL,31.49,981.72,4,1,1,3,5,1229.73,0
+30,Female,0,0,1,41,Two Year,Electronic Check,DSL,29.39,1120.49,2,0,1,1,9,1447.98,0
+45,Male,0,1,0,8,Two Year,Credit Card,DSL,110.96,769.89,1,1,0,1,6,849.55,0
+66,Female,0,0,0,11,One Year,Electronic Check,DSL,86.92,899.56,2,1,0,2,7,1098.3,0
+42,Female,0,1,0,51,One Year,Bank Transfer,Fiber Optic,102.93,4554.3,2,1,0,4,7,4766.99,0
+50,Male,0,0,0,41,Month-to-Month,Credit Card,DSL,107.9,3984.08,1,0,0,3,4,4099.13,0
+55,Female,0,0,1,17,One Year,Bank Transfer,Fiber Optic,77.18,1143.36,2,0,1,1,4,1250.64,0
+23,Female,1,1,1,46,Month-to-Month,Electronic Check,Fiber Optic,71.74,3147.61,4,0,0,4,4,3353.39,0
+61,Female,0,1,0,32,Month-to-Month,Mailed Check,Fiber Optic,63.04,1777.1,2,0,0,1,5,1986.06,0
+62,Female,1,1,0,54,One Year,Bank Transfer,Fiber Optic,51.69,2536.64,2,1,0,3,5,2740.53,0
+49,Male,0,0,0,20,Month-to-Month,Electronic Check,Fiber Optic,63.46,1249.34,2,1,1,1,8,1487.91,0
+62,Female,1,0,1,33,One Year,Mailed Check,DSL,97.39,2830.29,1,0,0,1,9,3006.42,0
+64,Female,1,1,1,40,Month-to-Month,Mailed Check,DSL,80.19,2970.79,3,0,0,2,2,3178.67,0
+38,Male,0,1,1,32,Month-to-Month,Credit Card,Fiber Optic,109.25,3191.47,2,0,0,3,7,3407.82,0
+33,Female,1,1,0,2,Month-to-Month,Mailed Check,DSL,64.34,109.73,2,1,0,1,1,118.42,0
+38,Male,1,0,1,33,Month-to-Month,Bank Transfer,Fiber Optic,80.71,2580.63,2,1,1,3,1,2751.88,1
+28,Female,0,1,0,30,Month-to-Month,Bank Transfer,Fiber Optic,83.13,2145.64,2,1,0,2,4,2319.24,1
+54,Female,0,1,0,33,Month-to-Month,Mailed Check,Fiber Optic,79.17,2406.58,2,1,1,2,10,2693.2,0
+53,Female,0,1,1,26,Month-to-Month,Electronic Check,Fiber Optic,90.26,2192.11,1,1,1,2,7,2405.36,1
+52,Male,1,1,0,22,Two Year,Bank Transfer,Fiber Optic,43.74,908.65,3,1,1,0,2,1111.39,1
+36,Male,0,0,1,66,Month-to-Month,Bank Transfer,Fiber Optic,71.24,4482.24,4,0,1,5,2,4709.2,0
+37,Female,0,1,0,38,One Year,Credit Card,Fiber Optic,30.42,1026.48,2,1,1,2,1,1186.49,0
+35,Male,0,1,1,46,Month-to-Month,Electronic Check,Fiber Optic,58.45,2289.42,4,0,0,2,10,2559.02,0
+64,Female,0,1,0,15,Two Year,Mailed Check,Fiber Optic,68.77,988.76,1,1,1,0,2,1094.51,0
+58,Male,1,1,0,44,Month-to-Month,Electronic Check,None,85.22,3488.51,2,0,0,4,7,3770.81,0
+66,Female,1,1,0,49,Month-to-Month,Credit Card,Fiber Optic,115.05,5498.87,2,1,0,1,9,5754.05,1
+31,Male,0,1,0,61,One Year,Credit Card,Fiber Optic,80.07,4753.41,2,0,1,1,6,5052.03,0
+32,Female,0,0,0,67,Month-to-Month,Electronic Check,Fiber Optic,94.36,6173.54,2,1,1,5,10,6538.46,0
+48,Male,0,0,0,6,One Year,Credit Card,Fiber Optic,70.63,391.05,2,0,1,0,2,520.62,0
+18,Male,0,0,0,9,Month-to-Month,Credit Card,DSL,83.41,675.65,1,1,1,2,10,894.67,0
+20,Male,0,0,0,6,Two Year,Credit Card,None,27.09,157.46,2,1,0,1,10,306.68,0
+33,Male,0,0,0,32,Month-to-Month,Electronic Check,DSL,45.44,1334.4,1,0,1,3,9,1496.0,0
+40,Female,0,0,0,41,Month-to-Month,Credit Card,Fiber Optic,56.19,2021.61,3,1,0,2,7,2335.8,0
+28,Female,0,0,1,8,One Year,Mailed Check,Fiber Optic,67.25,526.3,1,1,0,5,1,575.71,0
+29,Male,0,0,1,50,Month-to-Month,Mailed Check,None,24.56,1206.37,1,0,1,3,9,1461.21,0
+27,Female,0,0,0,62,Two Year,Bank Transfer,DSL,34.0,1939.25,2,1,0,2,2,2122.67,0
+49,Male,1,0,0,62,Month-to-Month,Mailed Check,Fiber Optic,47.68,2546.3,2,1,1,2,4,2781.68,0
+33,Female,0,1,1,7,One Year,Bank Transfer,Fiber Optic,117.15,744.75,3,1,1,1,9,1043.28,0
+25,Male,0,1,0,4,Month-to-Month,Electronic Check,DSL,53.13,206.26,2,0,0,0,4,330.18,1
+55,Female,1,0,0,6,Two Year,Credit Card,DSL,68.2,403.17,2,1,1,1,3,538.14,1
+29,Female,0,1,0,58,One Year,Mailed Check,Fiber Optic,39.61,2022.89,3,1,1,3,1,2240.81,0
+41,Male,0,1,0,22,Month-to-Month,Bank Transfer,Fiber Optic,81.08,1534.12,2,0,0,1,7,1706.49,0
+45,Male,0,0,0,26,Month-to-Month,Electronic Check,DSL,48.07,1226.83,1,1,0,1,6,1365.28,0
+25,Male,0,1,0,3,Month-to-Month,Bank Transfer,Fiber Optic,40.7,110.92,2,0,1,0,10,388.0,0
+45,Male,1,1,0,41,Two Year,Credit Card,Fiber Optic,71.66,2736.11,4,0,0,2,4,3000.92,0
+53,Male,0,1,0,60,Month-to-Month,Mailed Check,Fiber Optic,20.55,1227.09,2,1,1,3,6,1439.88,0
+43,Female,0,0,0,14,Month-to-Month,Electronic Check,None,20.77,250.07,1,1,0,4,6,345.62,1
+25,Male,0,1,0,12,Month-to-Month,Bank Transfer,Fiber Optic,41.91,476.39,1,1,1,2,4,530.97,0
+67,Female,0,0,0,12,Month-to-Month,Electronic Check,None,23.67,244.59,1,0,1,3,6,401.25,0
+45,Male,1,1,0,13,One Year,Bank Transfer,None,30.8,362.89,2,0,0,3,10,558.82,0
+45,Female,1,1,1,25,Two Year,Bank Transfer,DSL,53.89,1307.6,2,0,1,2,8,1508.06,0
+54,Female,0,1,0,45,One Year,Credit Card,DSL,100.26,4128.3,1,1,1,3,3,4296.94,0
+58,Male,0,1,0,19,Two Year,Credit Card,Fiber Optic,77.2,1466.18,4,1,1,0,4,1617.0,0
+53,Male,0,0,0,55,One Year,Bank Transfer,Fiber Optic,71.27,3660.59,3,1,1,2,10,3989.11,0
+44,Female,0,1,0,45,Month-to-Month,Mailed Check,Fiber Optic,49.35,1994.62,2,0,1,2,1,2139.18,1
+34,Female,0,1,0,8,Month-to-Month,Electronic Check,Fiber Optic,113.18,799.52,3,1,1,4,4,914.1,1
+26,Male,0,0,0,53,One Year,Electronic Check,Fiber Optic,59.7,2855.85,1,1,1,2,10,3099.87,0
+50,Female,0,1,1,55,Two Year,Credit Card,Fiber Optic,28.71,1430.43,2,1,1,2,10,1702.03,0
+37,Female,1,0,0,32,Two Year,Mailed Check,DSL,81.71,2249.46,2,0,0,2,9,2499.76,0
+30,Female,0,0,1,51,Month-to-Month,Bank Transfer,None,31.38,1449.04,3,1,1,2,8,1700.64,0
+45,Female,0,1,0,44,Month-to-Month,Credit Card,DSL,54.52,2206.1,3,0,0,1,4,2440.55,0
+65,Female,0,0,1,70,Month-to-Month,Bank Transfer,None,70.74,4745.86,1,0,0,2,7,4978.74,1
+46,Female,1,1,1,18,Two Year,Bank Transfer,DSL,107.42,1834.0,4,0,0,3,10,2090.54,0
+30,Male,0,0,1,22,Two Year,Credit Card,None,69.35,1459.05,1,0,0,1,3,1575.93,0
+63,Male,0,0,0,37,One Year,Mailed Check,DSL,90.23,2841.92,3,0,0,3,9,3091.02,0
+52,Male,0,1,0,56,Month-to-Month,Electronic Check,DSL,119.28,5895.82,4,0,0,3,10,6298.5,1
+23,Male,1,0,1,59,One Year,Credit Card,DSL,33.15,1856.6,1,0,0,1,4,2049.0,0
+35,Female,0,1,1,3,Month-to-Month,Mailed Check,Fiber Optic,47.47,131.39,3,1,1,1,2,289.26,0
+68,Male,0,1,1,28,Month-to-Month,Bank Transfer,None,59.46,1416.47,1,0,0,4,10,1581.99,0
+22,Female,1,1,0,35,One Year,Credit Card,Fiber Optic,62.18,2112.48,2,1,0,2,5,2266.12,0
+64,Female,1,1,1,61,Month-to-Month,Electronic Check,None,61.1,3600.09,2,0,0,1,2,3735.57,0
+42,Male,0,1,0,54,Month-to-Month,Electronic Check,Fiber Optic,110.76,5575.9,2,1,0,1,10,5864.21,0
+19,Male,0,0,0,63,Two Year,Bank Transfer,Fiber Optic,91.4,4951.88,4,1,0,0,6,5278.58,0
+27,Female,0,1,0,7,One Year,Credit Card,None,80.79,545.72,2,0,1,2,10,752.8,0
+47,Male,0,0,0,49,Month-to-Month,Electronic Check,DSL,50.94,2340.2,2,1,1,3,1,2511.09,0
+67,Male,1,1,1,31,One Year,Credit Card,DSL,102.38,3069.98,3,0,1,2,6,3316.97,0
+62,Female,0,1,0,58,Month-to-Month,Electronic Check,None,115.51,6450.1,4,1,1,1,4,6781.53,0
+22,Female,1,1,0,61,One Year,Bank Transfer,None,102.12,6045.25,1,1,0,1,3,6196.76,0
+50,Female,0,1,0,24,One Year,Bank Transfer,None,20.16,448.86,4,0,0,4,2,608.09,1
+18,Female,0,1,0,20,One Year,Credit Card,None,83.64,1457.09,1,0,0,1,7,1582.08,0
+35,Female,0,1,0,37,One Year,Mailed Check,DSL,25.11,883.24,3,0,1,1,9,1188.81,0
+49,Female,0,1,0,4,Month-to-Month,Mailed Check,None,45.76,172.62,1,0,0,3,3,297.79,0
+64,Male,0,0,0,20,Month-to-Month,Bank Transfer,Fiber Optic,25.95,498.93,1,1,1,1,6,601.07,0
+66,Male,0,0,1,60,Month-to-Month,Electronic Check,None,80.38,4222.28,2,1,0,1,9,4554.78,0
+28,Male,0,0,1,24,Month-to-Month,Mailed Check,Fiber Optic,88.66,1870.9,2,0,0,3,2,2020.85,1
+38,Female,0,1,0,50,One Year,Bank Transfer,Fiber Optic,31.45,1546.65,2,0,1,2,7,1755.94,0
+43,Female,0,0,0,49,Month-to-Month,Electronic Check,Fiber Optic,58.38,2753.34,1,0,1,2,5,2953.79,0
+42,Male,0,0,0,51,Month-to-Month,Electronic Check,DSL,65.62,3300.55,2,0,1,2,5,3503.15,0
+39,Male,0,0,1,36,Month-to-Month,Mailed Check,DSL,56.91,1974.61,4,1,1,2,7,2246.76,0
+44,Male,0,1,0,66,Two Year,Bank Transfer,None,32.1,1990.58,2,0,1,3,9,2271.86,0
+66,Female,0,1,0,34,Month-to-Month,Electronic Check,None,61.89,1995.09,1,1,1,3,4,2114.09,0
+30,Male,0,0,0,36,One Year,Electronic Check,DSL,95.12,3367.37,2,0,1,5,9,3630.59,0
+50,Male,0,0,1,6,Month-to-Month,Credit Card,Fiber Optic,27.1,152.33,1,0,0,1,10,331.16,1
+51,Male,0,0,0,39,Month-to-Month,Credit Card,Fiber Optic,28.02,1032.52,3,1,1,3,9,1281.45,0
+58,Female,0,0,0,42,Month-to-Month,Mailed Check,Fiber Optic,55.48,2035.33,3,1,1,1,4,2262.09,0
+52,Male,1,0,1,58,One Year,Credit Card,DSL,114.17,6099.32,2,0,0,0,3,6235.43,0
+18,Male,0,1,0,12,One Year,Bank Transfer,None,86.86,997.98,2,1,1,2,2,1059.3,0
+38,Female,0,1,1,3,Two Year,Mailed Check,Fiber Optic,87.87,234.78,3,1,1,3,9,485.72,0
+65,Female,0,0,0,18,Month-to-Month,Mailed Check,Fiber Optic,56.19,890.39,2,0,0,1,2,1000.58,0
+23,Female,1,0,1,40,Month-to-Month,Credit Card,Fiber Optic,79.37,2848.03,3,1,0,4,6,3048.91,1
+45,Female,0,0,0,21,Two Year,Electronic Check,DSL,21.01,391.01,2,1,0,1,5,564.93,0
+34,Female,0,0,1,15,Month-to-Month,Bank Transfer,Fiber Optic,83.61,1106.46,3,0,1,0,5,1330.92,1
+22,Male,0,0,0,26,One Year,Bank Transfer,DSL,111.33,2644.86,2,1,1,2,4,2850.01,0
+48,Male,0,0,1,8,One Year,Bank Transfer,DSL,81.26,641.09,2,0,0,0,6,789.05,0
+22,Female,1,0,0,42,Month-to-Month,Mailed Check,Fiber Optic,107.37,4176.1,4,0,1,4,5,4397.98,0
+55,Female,0,1,0,44,One Year,Bank Transfer,None,92.4,3570.36,2,1,0,1,4,3759.43,0
+20,Female,0,1,1,14,Month-to-Month,Electronic Check,Fiber Optic,32.06,386.7,2,1,1,2,9,630.87,1
+40,Female,1,1,0,2,Month-to-Month,Electronic Check,DSL,110.25,210.45,1,1,0,1,6,326.73,0
+54,Male,0,0,0,37,Month-to-Month,Credit Card,Fiber Optic,26.64,894.43,2,0,0,1,10,1255.07,0
+54,Male,0,1,0,69,Two Year,Bank Transfer,None,73.4,4929.25,2,0,1,1,10,5260.81,0
+27,Female,0,1,1,38,Month-to-Month,Mailed Check,Fiber Optic,34.21,1233.59,1,1,0,2,10,1540.13,0
+27,Female,0,0,0,41,One Year,Credit Card,None,21.17,841.44,1,0,0,1,3,952.72,0
+36,Female,0,0,1,62,Two Year,Electronic Check,Fiber Optic,62.2,3435.25,2,1,0,2,10,3693.66,0
+34,Female,0,1,0,60,One Year,Bank Transfer,Fiber Optic,49.5,2832.95,3,1,0,3,6,3098.89,0
+38,Male,0,0,0,14,One Year,Electronic Check,DSL,68.6,854.38,2,1,0,4,1,962.96,0
+31,Female,1,0,0,2,Month-to-Month,Credit Card,DSL,77.72,154.02,1,0,1,2,5,223.94,0
+26,Female,1,1,0,70,Month-to-Month,Electronic Check,DSL,24.37,1612.85,2,0,1,2,10,1918.19,0
+63,Male,0,1,0,17,Month-to-Month,Bank Transfer,Fiber Optic,32.3,493.46,1,1,1,3,6,658.46,0
+18,Female,0,0,0,28,One Year,Bank Transfer,None,75.86,1891.34,2,1,1,3,8,2125.54,0
+68,Male,1,1,0,66,Two Year,Credit Card,None,54.32,3150.03,1,1,0,2,9,3395.33,0
+62,Female,0,1,1,35,Two Year,Bank Transfer,DSL,92.92,3103.24,1,0,0,3,3,3184.2,0
+30,Female,0,0,0,5,Two Year,Electronic Check,DSL,85.23,376.21,1,1,0,1,2,469.38,0
+21,Male,0,1,0,65,Two Year,Electronic Check,DSL,104.56,6383.83,2,1,1,4,4,6528.56,0
+18,Female,0,0,0,40,Month-to-Month,Mailed Check,DSL,89.25,3176.21,1,0,1,0,8,3449.39,0
+66,Male,0,0,0,56,One Year,Mailed Check,Fiber Optic,62.99,3348.58,2,1,0,5,8,3618.25,0
+57,Male,1,1,0,36,Two Year,Mailed Check,None,87.3,3055.56,2,1,0,2,3,3121.32,0
+49,Male,0,0,0,45,Month-to-Month,Electronic Check,None,47.54,2068.07,2,0,1,1,4,2268.69,0
+51,Female,1,0,1,23,Two Year,Electronic Check,Fiber Optic,50.63,1122.72,2,0,1,1,3,1184.57,0
+45,Female,0,0,0,47,Month-to-Month,Credit Card,None,98.9,4081.94,3,1,1,1,10,4357.74,0
+48,Male,1,1,0,31,One Year,Mailed Check,Fiber Optic,64.64,1729.83,1,1,0,2,2,1811.71,0
+25,Female,0,1,0,11,One Year,Electronic Check,DSL,99.84,1048.65,2,1,1,1,4,1129.94,0
+56,Female,0,0,0,10,Two Year,Credit Card,Fiber Optic,102.24,925.53,1,0,0,4,6,1114.26,0
+43,Female,0,1,0,67,Month-to-Month,Electronic Check,Fiber Optic,105.76,6482.57,1,0,1,3,5,6726.13,0
+51,Male,0,0,0,14,One Year,Credit Card,Fiber Optic,111.66,1336.06,2,1,1,0,3,1523.76,1
+20,Male,0,1,0,10,One Year,Mailed Check,DSL,63.1,560.92,2,1,1,2,2,645.31,0
+67,Female,0,0,0,1,Month-to-Month,Mailed Check,DSL,51.89,44.37,3,0,0,0,9,272.59,0
+29,Male,0,1,1,5,One Year,Mailed Check,DSL,78.22,384.01,2,1,0,0,1,532.24,0
+18,Female,0,1,0,20,One Year,Electronic Check,None,57.12,1012.75,4,0,0,2,9,1305.1,0
+61,Female,0,1,0,8,One Year,Electronic Check,Fiber Optic,80.11,598.33,1,0,0,3,1,653.82,0
+22,Female,0,0,0,43,Month-to-Month,Credit Card,Fiber Optic,90.56,3332.74,1,0,1,2,7,3497.29,0
+47,Male,0,1,0,1,Month-to-Month,Bank Transfer,Fiber Optic,88.84,84.4,1,0,1,2,6,149.77,0
+47,Male,1,0,0,57,One Year,Bank Transfer,DSL,57.46,2942.63,1,1,0,1,7,3192.07,0
+34,Female,0,1,0,64,Month-to-Month,Mailed Check,Fiber Optic,36.69,2312.2,2,1,0,0,3,2560.12,0
+65,Male,1,0,1,28,Month-to-Month,Bank Transfer,None,63.05,1735.77,2,1,0,2,3,1836.89,0
+64,Female,0,0,0,37,Two Year,Mailed Check,Fiber Optic,34.26,1139.33,1,1,1,3,1,1242.67,0
+40,Male,0,0,0,47,One Year,Credit Card,None,109.01,5047.36,4,0,1,3,4,5242.49,0
+32,Male,0,0,0,37,One Year,Bank Transfer,DSL,54.59,2018.67,3,1,0,3,2,2183.22,0
+54,Male,0,1,0,49,Month-to-Month,Bank Transfer,DSL,35.45,1691.56,1,1,0,3,10,1882.06,0
+38,Female,0,1,0,44,Month-to-Month,Mailed Check,None,22.54,968.68,1,1,1,0,8,1259.8,0
+31,Female,0,1,0,56,Month-to-Month,Credit Card,None,84.58,4202.92,1,1,1,1,3,4367.47,1
+19,Female,0,1,0,28,Month-to-Month,Bank Transfer,None,83.69,2194.53,1,1,0,2,7,2337.79,0
+28,Male,0,1,0,6,One Year,Bank Transfer,Fiber Optic,54.06,278.98,1,0,1,1,7,370.15,0
+68,Female,0,0,0,61,One Year,Bank Transfer,None,27.17,1432.36,2,1,1,4,9,1659.68,0
+56,Female,0,0,1,20,Month-to-Month,Credit Card,None,60.96,1219.0,1,1,1,0,6,1396.46,0
+55,Female,0,0,0,2,Month-to-Month,Credit Card,None,51.12,91.91,2,1,1,1,1,201.06,0
+51,Female,0,0,0,37,Month-to-Month,Bank Transfer,Fiber Optic,87.71,3122.69,4,0,0,4,8,3432.84,0
+55,Male,0,0,1,20,Month-to-Month,Mailed Check,DSL,80.58,1564.86,2,1,1,1,1,1725.72,0
+67,Male,0,0,1,26,Month-to-Month,Mailed Check,None,56.46,1436.7,4,1,0,2,3,1703.63,1
+51,Female,0,0,1,29,Two Year,Bank Transfer,Fiber Optic,41.79,1211.48,1,0,0,4,5,1372.8,0
+35,Male,0,0,0,1,One Year,Credit Card,Fiber Optic,118.8,105.28,2,1,0,2,8,247.16,0
+47,Male,0,1,1,35,One Year,Bank Transfer,Fiber Optic,65.4,1959.5,2,0,0,3,9,2201.28,0
+32,Male,0,0,0,70,Month-to-Month,Credit Card,Fiber Optic,88.83,5668.91,1,0,0,1,7,5843.63,1
+44,Male,0,1,0,59,Two Year,Bank Transfer,Fiber Optic,34.06,1747.32,1,0,1,2,9,2035.82,0
+68,Male,0,1,0,69,One Year,Credit Card,DSL,68.56,4036.96,2,1,1,1,3,4275.93,0
+51,Female,0,1,1,33,One Year,Electronic Check,None,22.75,678.73,2,0,1,3,5,913.54,0
+69,Male,0,0,0,51,Month-to-Month,Mailed Check,Fiber Optic,70.55,3481.33,2,1,0,3,10,3733.6,0
+55,Female,0,0,0,12,Two Year,Electronic Check,Fiber Optic,116.4,1305.91,2,0,0,1,8,1520.53,0
+50,Female,0,0,0,20,Two Year,Mailed Check,DSL,58.42,1047.96,2,0,1,3,1,1092.83,0
+41,Female,1,0,0,53,Two Year,Credit Card,DSL,23.9,1201.02,1,0,0,3,8,1422.62,0
+32,Male,0,0,1,43,Month-to-Month,Electronic Check,DSL,23.1,878.87,2,0,1,3,7,1034.46,0
+47,Male,0,1,0,50,Month-to-Month,Mailed Check,Fiber Optic,58.8,2505.34,1,1,0,2,1,2684.58,0
+59,Male,0,1,0,29,Month-to-Month,Bank Transfer,DSL,36.0,1007.1,1,1,1,0,10,1287.21,0
+68,Male,0,1,1,57,Month-to-Month,Credit Card,None,22.34,1201.51,4,0,0,4,10,1526.6,0
+34,Female,1,0,0,39,Two Year,Credit Card,DSL,95.62,3596.22,2,0,1,1,6,3824.69,0
+22,Female,0,0,0,56,Month-to-Month,Bank Transfer,DSL,65.85,3156.0,3,1,1,2,1,3354.54,1
+46,Female,1,1,1,43,Month-to-Month,Bank Transfer,DSL,48.92,2052.17,2,0,1,2,2,2183.67,1
+21,Male,0,0,1,50,Month-to-Month,Mailed Check,DSL,110.01,5186.58,2,1,1,1,5,5416.51,1
+27,Female,0,1,1,23,Month-to-Month,Credit Card,Fiber Optic,31.61,679.42,1,1,0,2,2,747.71,0
+34,Female,0,1,0,44,Month-to-Month,Mailed Check,None,115.59,4799.58,1,0,1,6,10,5046.79,0
+27,Female,0,0,0,38,One Year,Bank Transfer,Fiber Optic,51.4,1913.48,1,0,0,0,1,2026.05,0
+34,Male,0,0,0,23,One Year,Credit Card,DSL,108.84,2348.22,3,1,1,4,6,2629.84,0
+37,Female,0,0,0,45,Month-to-Month,Bank Transfer,DSL,80.29,3385.94,2,0,0,2,8,3632.83,0
+41,Female,0,0,0,52,Month-to-Month,Mailed Check,Fiber Optic,102.67,5331.38,2,0,1,1,8,5609.89,0
+22,Male,1,0,0,50,Month-to-Month,Mailed Check,None,118.4,5703.98,2,0,1,2,8,5985.11,0
+51,Female,0,0,1,8,Month-to-Month,Mailed Check,DSL,48.84,358.03,4,1,0,4,6,577.51,0
+23,Male,0,0,0,1,One Year,Credit Card,Fiber Optic,116.11,111.01,1,1,0,1,3,181.13,0
+19,Female,0,1,0,8,One Year,Bank Transfer,Fiber Optic,58.95,428.39,1,0,0,2,1,489.65,1
+30,Male,0,1,0,29,One Year,Bank Transfer,DSL,58.55,1501.55,2,1,1,2,2,1636.86,0
+60,Male,0,0,0,5,One Year,Mailed Check,Fiber Optic,54.04,253.86,3,0,0,5,5,347.72,0
+60,Male,0,1,1,47,Month-to-Month,Mailed Check,DSL,74.14,3447.04,4,1,1,1,10,3759.11,0
+65,Female,0,1,0,34,Two Year,Mailed Check,Fiber Optic,35.41,1191.14,1,0,1,0,5,1392.11,1
+28,Female,0,1,0,65,Two Year,Mailed Check,DSL,75.37,4415.44,3,1,1,2,10,4826.13,0
+68,Male,0,1,0,55,Two Year,Electronic Check,Fiber Optic,74.17,3790.33,3,1,1,1,1,3930.09,0
+64,Male,0,0,0,43,Month-to-Month,Electronic Check,DSL,96.19,3647.05,1,0,0,0,1,3720.67,0
+40,Male,1,0,0,30,Two Year,Electronic Check,None,103.36,3098.77,2,0,1,1,9,3286.0,0
+33,Male,0,1,1,17,Two Year,Mailed Check,DSL,64.04,1085.6,2,0,1,1,2,1230.61,0
+48,Male,0,1,0,26,Two Year,Mailed Check,None,50.23,1237.32,4,0,1,2,7,1528.66,0
+28,Male,0,1,0,8,Month-to-Month,Bank Transfer,None,45.93,356.66,1,0,1,2,10,493.61,0
+33,Male,1,1,0,47,One Year,Credit Card,None,39.46,1775.36,3,1,1,2,4,2087.59,0
+25,Male,0,1,1,46,Two Year,Bank Transfer,Fiber Optic,25.76,1112.65,2,1,0,0,7,1354.25,0
+21,Male,0,0,1,68,One Year,Electronic Check,Fiber Optic,54.24,3164.59,3,0,1,3,8,3538.02,0
+57,Male,0,0,0,33,One Year,Bank Transfer,DSL,47.02,1424.76,2,1,1,1,5,1648.1,0
+21,Male,0,0,0,1,Two Year,Mailed Check,DSL,116.64,110.95,2,1,1,1,1,139.63,0
+42,Male,0,1,1,19,Month-to-Month,Electronic Check,Fiber Optic,75.77,1369.99,3,1,1,3,4,1511.27,0
+20,Female,0,1,1,31,One Year,Electronic Check,DSL,54.73,1537.09,3,0,0,1,10,1794.19,0
+49,Male,0,1,1,14,Month-to-Month,Credit Card,None,78.05,1083.14,3,0,1,0,3,1192.37,1
+20,Female,0,1,1,53,Two Year,Credit Card,DSL,33.92,1573.23,1,1,1,1,10,1839.1,0
+44,Female,0,1,0,48,Month-to-Month,Electronic Check,Fiber Optic,64.4,2859.53,2,0,0,2,5,3022.59,0
+46,Female,1,1,0,69,One Year,Electronic Check,Fiber Optic,82.62,5436.45,1,1,1,2,10,5727.45,0
+49,Male,0,1,1,62,One Year,Bank Transfer,Fiber Optic,68.89,4077.14,2,1,0,1,10,4478.46,0
+67,Female,0,0,1,66,One Year,Electronic Check,Fiber Optic,60.18,3762.55,2,0,1,1,6,4062.42,0
+68,Male,0,1,0,64,One Year,Mailed Check,DSL,119.38,6809.77,2,0,0,4,2,6965.48,0
+36,Female,0,1,0,70,Two Year,Bank Transfer,Fiber Optic,108.03,6604.97,2,1,1,3,7,6854.42,0
+38,Male,0,0,1,63,Two Year,Mailed Check,DSL,82.34,4904.14,4,1,0,0,3,5179.1,0
+22,Male,1,0,0,33,Month-to-Month,Mailed Check,None,76.94,2386.41,1,1,0,1,1,2570.26,0
+35,Female,1,1,1,41,Month-to-Month,Mailed Check,Fiber Optic,82.07,2950.67,2,0,0,3,10,3169.14,1
+45,Female,0,0,0,48,Month-to-Month,Electronic Check,None,40.13,1841.04,2,1,0,3,3,2011.97,0
+59,Male,0,0,0,13,Month-to-Month,Credit Card,DSL,59.51,710.41,1,1,1,1,9,910.02,0
+39,Female,0,0,0,31,One Year,Credit Card,DSL,23.95,705.45,1,1,0,2,10,976.07,0
+38,Male,0,1,0,68,Two Year,Mailed Check,DSL,67.55,4481.34,4,0,1,3,6,4784.03,0
+23,Male,0,1,0,4,Two Year,Electronic Check,DSL,74.3,260.19,3,0,1,1,6,399.68,0
+18,Male,0,0,0,19,Month-to-Month,Bank Transfer,DSL,42.77,693.07,4,0,1,0,4,922.65,1
+22,Female,0,0,1,70,Month-to-Month,Mailed Check,Fiber Optic,116.4,7878.02,4,1,1,2,8,8290.61,1
+58,Male,0,1,1,13,One Year,Bank Transfer,DSL,110.95,1357.91,1,1,0,3,5,1447.99,0
+29,Male,0,1,0,23,One Year,Bank Transfer,Fiber Optic,92.21,2025.28,2,1,0,2,7,2182.7,0
+43,Male,0,1,0,1,Month-to-Month,Electronic Check,None,73.34,71.56,2,1,1,3,9,242.97,0
+63,Male,0,0,0,54,Two Year,Electronic Check,Fiber Optic,107.0,5607.1,2,0,0,0,5,5785.16,0
+51,Female,0,0,0,71,Two Year,Credit Card,DSL,33.07,2334.21,2,0,1,2,5,2582.46,0
+66,Female,0,0,0,15,Month-to-Month,Credit Card,DSL,99.05,1382.33,2,0,0,4,4,1539.45,0
+31,Female,0,1,0,65,Two Year,Electronic Check,Fiber Optic,32.48,1949.22,2,0,1,4,6,2224.21,0
+43,Female,0,0,0,71,Month-to-Month,Mailed Check,DSL,99.42,6425.52,2,1,0,2,2,6631.77,0
+62,Male,0,0,0,15,One Year,Credit Card,Fiber Optic,47.58,623.1,1,1,1,2,3,774.47,1
+44,Male,0,0,0,21,Month-to-Month,Bank Transfer,DSL,107.71,2116.9,2,0,0,1,1,2300.29,0
+26,Male,1,0,1,19,Month-to-Month,Mailed Check,None,114.4,1937.88,2,1,0,1,2,2082.44,0
+43,Male,0,1,0,60,Two Year,Bank Transfer,Fiber Optic,34.88,2068.1,2,1,1,0,2,2219.39,0
+64,Male,0,0,1,33,Month-to-Month,Electronic Check,Fiber Optic,66.27,2050.18,1,1,0,2,8,2170.98,0
+39,Male,0,1,1,49,One Year,Bank Transfer,DSL,118.1,5433.47,3,0,1,0,8,5796.81,0
+64,Female,1,1,1,35,Month-to-Month,Mailed Check,DSL,68.34,2160.46,1,1,1,1,2,2290.25,0
+47,Male,0,0,1,44,Month-to-Month,Electronic Check,Fiber Optic,106.35,4013.98,2,0,0,3,6,4287.4,1
+60,Male,1,1,0,11,Month-to-Month,Mailed Check,Fiber Optic,78.87,741.57,3,1,1,0,5,875.02,0
+65,Male,0,1,0,66,Month-to-Month,Bank Transfer,DSL,57.53,3468.54,2,0,0,2,3,3679.09,0
+34,Female,1,1,0,46,One Year,Mailed Check,DSL,48.58,1927.82,1,0,1,1,5,2155.99,0
+43,Male,0,0,1,9,Month-to-Month,Electronic Check,DSL,40.32,341.48,2,1,1,2,5,445.29,1
+53,Male,0,0,1,3,One Year,Bank Transfer,Fiber Optic,96.18,283.39,2,1,1,0,5,464.98,0
+18,Male,1,0,1,26,One Year,Bank Transfer,DSL,58.65,1498.12,3,1,0,2,3,1660.21,0
+25,Female,1,1,0,48,One Year,Credit Card,Fiber Optic,71.13,3239.62,3,1,0,1,3,3461.74,0
+66,Male,0,1,1,66,Month-to-Month,Credit Card,Fiber Optic,69.23,4028.58,2,0,1,3,4,4203.23,0
+52,Male,0,1,0,70,Two Year,Mailed Check,Fiber Optic,77.73,5329.28,2,0,0,3,7,5614.34,0
+69,Female,0,0,0,28,Month-to-Month,Credit Card,None,106.56,2932.7,1,1,0,2,2,3116.41,1
+32,Male,0,0,1,26,Month-to-Month,Credit Card,None,118.07,2699.9,1,0,1,2,10,2927.42,0
+64,Female,0,1,0,25,Month-to-Month,Credit Card,Fiber Optic,60.76,1459.17,2,1,1,2,4,1577.5,0
+39,Male,1,0,1,12,Month-to-Month,Credit Card,DSL,102.75,1101.04,2,0,0,0,4,1300.86,0
+31,Female,0,1,0,5,Month-to-Month,Electronic Check,Fiber Optic,96.45,467.97,2,0,0,2,1,502.51,1
+43,Male,0,0,1,48,One Year,Electronic Check,Fiber Optic,77.35,3711.26,1,1,0,2,10,4036.1,0
+45,Male,0,0,0,37,Month-to-Month,Credit Card,Fiber Optic,115.6,3654.88,1,0,0,1,8,3817.88,0
+40,Female,0,0,1,44,Month-to-Month,Mailed Check,Fiber Optic,40.05,1735.07,2,1,0,3,1,1878.98,1
+31,Male,0,0,1,15,One Year,Electronic Check,DSL,30.93,437.69,1,1,0,1,8,668.74,0
+41,Male,0,0,1,43,Month-to-Month,Credit Card,Fiber Optic,105.4,4514.1,3,1,1,1,7,4750.43,0
+19,Female,0,0,0,48,Month-to-Month,Electronic Check,DSL,63.91,2821.5,1,1,1,2,9,3065.83,1
+62,Male,0,0,1,70,Month-to-Month,Bank Transfer,Fiber Optic,104.7,7161.23,2,0,0,1,8,7517.52,0
+43,Female,0,0,0,46,One Year,Electronic Check,DSL,109.31,4321.08,4,1,0,1,5,4507.86,0
+31,Male,1,0,0,43,Month-to-Month,Electronic Check,Fiber Optic,26.25,1016.2,1,1,1,0,8,1289.28,0
+68,Female,1,1,0,21,Month-to-Month,Mailed Check,DSL,108.35,1956.92,2,1,0,3,10,2175.4,0
+24,Male,0,0,1,23,One Year,Electronic Check,Fiber Optic,64.83,1485.58,1,1,1,2,3,1644.26,0
+20,Male,0,1,0,47,One Year,Mailed Check,Fiber Optic,71.04,3247.21,2,1,1,2,10,3498.11,0
+64,Female,0,1,1,15,One Year,Bank Transfer,DSL,82.66,1212.48,2,1,1,4,7,1312.01,0
+40,Male,0,1,1,25,Two Year,Credit Card,Fiber Optic,112.64,2789.8,2,1,0,1,4,2928.08,0
+63,Female,0,1,0,36,Month-to-Month,Mailed Check,Fiber Optic,21.91,680.51,2,0,1,3,5,834.95,1
+60,Female,0,0,1,51,Month-to-Month,Electronic Check,Fiber Optic,67.68,3133.57,3,0,1,2,9,3432.31,0
+64,Female,0,1,0,15,Month-to-Month,Electronic Check,DSL,88.77,1146.01,1,1,1,2,7,1272.27,0
+62,Male,0,1,1,68,Month-to-Month,Mailed Check,Fiber Optic,92.27,5531.59,1,0,1,1,4,5667.27,1
+35,Male,0,1,0,21,Month-to-Month,Bank Transfer,Fiber Optic,89.25,1657.6,3,0,0,3,6,1845.8,0
+55,Male,1,0,0,13,Month-to-Month,Credit Card,Fiber Optic,33.44,400.1,2,0,0,1,10,635.37,0
